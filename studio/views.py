@@ -9,6 +9,7 @@ from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 
+from catalog.media import absolute_media_url
 from catalog.models import Chapter, Item, Variant
 from catalog.queries import PHOTO_LYRICS
 
@@ -22,7 +23,7 @@ def _premium(user):
     return user.plan == "premium" and user.parent_consent_ok
 
 
-def _song_payload(song):
+def _song_payload(request, song):
     return {
         "id": song.id,
         "title": song.title,
@@ -34,7 +35,7 @@ def _song_payload(song):
         "words": song.words,
         "status": song.status,
         "detail": song.detail,
-        "audio_url": song.audio.url if song.audio else "",
+        "audio_url": absolute_media_url(request, song.audio),
         "source": song.source_notes[:180],
         "created_at": song.created_at,
     }
@@ -45,7 +46,7 @@ def _song_payload(song):
 def songify(request):
     if request.method == "GET":
         songs = SongifySong.objects.filter(user=request.user)[:40]
-        return Response([_song_payload(s) for s in songs])
+        return Response([_song_payload(request, s) for s in songs])
     if not _premium(request.user):
         return Response({"detail": "Songify is a Premium feature."}, status=403)
     start = timezone.now().replace(day=1, hour=0, minute=0, second=0, microsecond=0)
@@ -102,7 +103,7 @@ def songify(request):
         if "ElevenLabs" not in song.detail:
             song.detail = "No ElevenLabs audio yet. Lyrics and an estimated highlight are ready."
     song.save()
-    return Response(_song_payload(song))
+    return Response(_song_payload(request, song))
 
 
 def _even_words(lines):
@@ -135,11 +136,11 @@ def render_variant(request, item_id):
         return Response({"detail": "Basic includes the original voice plus Leo and Aria."}, status=403)
     existing = Variant.objects.filter(item=item, voice=voice, style=style).first()
     if existing and existing.audio:
-        return Response({"audio_url": existing.audio.url, "words": existing.words or item.words, "cached": True})
+        return Response({"audio_url": absolute_media_url(request, existing.audio), "words": existing.words or item.words, "cached": True})
     if item.audio:
         return Response(
             {
-                "audio_url": item.audio.url,
+                "audio_url": absolute_media_url(request, item.audio),
                 "words": item.words,
                 "cached": True,
                 "detail": "This recording stays. Sound and voice colour are applied while it plays.",
@@ -159,7 +160,7 @@ def render_variant(request, item_id):
         words = align_words(dest) or item.words
         variant.words = words
         variant.save()
-        return Response({"audio_url": variant.audio.url, "words": words, "cached": False})
+        return Response({"audio_url": absolute_media_url(request, variant.audio), "words": words, "cached": False})
     variant.words = item.words
     variant.save()
     return Response(

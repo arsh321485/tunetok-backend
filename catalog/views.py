@@ -8,6 +8,7 @@ from accounts.views import user_payload
 from studio.models import DrawEntry
 
 from .headings import clean_heading, clean_unit
+from .media import absolute_media_url
 from .models import Chapter, Item, PalaceRequest, Play, Star, Subject
 from .queries import subjects_for_track
 
@@ -141,7 +142,7 @@ def item_detail(request, item_id):
             "words": item.words,
             "full_play": full,
             "sample_seconds": None if full else 30,
-            "audio_url": item.audio.url if item.audio else "",
+            "audio_url": absolute_media_url(request, item.audio),
             "premium": bool(user and user.plan == "premium"),
             "plan": user.plan if user else "free",
         }
