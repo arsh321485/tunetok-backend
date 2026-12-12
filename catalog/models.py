@@ -55,6 +55,8 @@ class Item(models.Model):
     words = models.JSONField(default=list, blank=True)
     audio = models.FileField(upload_to="audio/", blank=True)
     source_key = models.CharField(max_length=40, blank=True, db_index=True)
+    genre = models.CharField(max_length=40, blank=True)
+    genre_bpm = models.PositiveSmallIntegerField(null=True, blank=True)
 
     class Meta:
         ordering = ["id"]

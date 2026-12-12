@@ -6,7 +6,7 @@ from django.contrib.auth import get_user_model
 from django.utils import timezone
 from rest_framework import status
 from rest_framework.authtoken.models import Token
-from rest_framework.decorators import api_view, permission_classes
+from rest_framework.decorators import api_view, authentication_classes, permission_classes
 from rest_framework.permissions import AllowAny, IsAuthenticated
 from rest_framework.response import Response
 
@@ -89,6 +89,7 @@ def issue_token(user):
 
 
 @api_view(["POST"])
+@authentication_classes([])
 @permission_classes([AllowAny])
 def request_otp(request):
     email = (request.data.get("email") or "").strip().lower()
@@ -111,6 +112,7 @@ def request_otp(request):
 
 
 @api_view(["POST"])
+@authentication_classes([])
 @permission_classes([AllowAny])
 def verify_otp(request):
     email = (request.data.get("email") or "").strip().lower()
@@ -195,6 +197,7 @@ def me(request):
 
 
 @api_view(["POST"])
+@authentication_classes([])
 @permission_classes([AllowAny])
 def accept_consent(request, token):
     row = ParentConsent.objects.filter(token=token).select_related("user").first()

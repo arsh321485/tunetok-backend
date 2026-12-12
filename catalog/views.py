@@ -7,6 +7,8 @@ from rest_framework.response import Response
 from accounts.views import user_payload
 from studio.models import DrawEntry
 
+from studio.genre_plans import describe
+
 from .headings import clean_heading, clean_unit
 from .media import absolute_media_url
 from .models import Chapter, Item, PalaceRequest, Play, Star, Subject
@@ -30,6 +32,9 @@ def item_card(item, user=None):
         "starred": starred,
         "has_audio": bool(item.audio),
         "hook": next((line.strip() for line in (item.lyrics or "").splitlines() if line.strip()), "")[:160],
+        "genre": item.genre,
+        "genre_label": describe(item.genre)["name"],
+        "genre_bpm": item.genre_bpm,
     }
 
 

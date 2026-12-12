@@ -103,10 +103,30 @@ def _music_chunk(text: str, duration_ms: int) -> dict:
     }
 
 
-def compose_song(lyrics: str, dest: Path, duration_ms: int = 40000) -> bool:
-    """Sing the lyric lines as a rhythmic study song of about 40 seconds."""
+def render_plan(plan: dict, dest: Path) -> bool:
+    """Render one music_v2_5 composition plan. The plan's chunks already name the genre."""
     key = settings.ELEVENLABS_API_KEY
-    if not key or not lyrics.strip():
+    chunks = (plan or {}).get("chunks") or []
+    if not key or not chunks:
+        return False
+    response = requests.post(
+        "https://api.elevenlabs.io/v1/music",
+        params={"output_format": "mp3_44100_128"},
+        headers={"xi-api-key": key, "accept": "audio/mpeg", "content-type": "application/json"},
+        json={"model_id": "music_v2_5", "composition_plan": {"chunks": chunks}},
+        timeout=180,
+    )
+    if response.status_code >= 400:
+        detail = response.text[:500].replace("\n", " ")
+        raise requests.HTTPError(f"ElevenLabs music {response.status_code}: {detail}", response=response)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_bytes(response.content)
+    return dest.exists() and dest.stat().st_size > 1000
+
+
+def compose_song(lyrics: str, dest: Path, duration_ms: int = 40000) -> bool:
+    """Sing lyric lines with one shared style. Study songs use render_plan instead."""
+    if not lyrics.strip():
         return False
     sung = lyrics.strip()
     if "[Chorus]" in sung:
@@ -122,19 +142,7 @@ def compose_song(lyrics: str, dest: Path, duration_ms: int = 40000) -> bool:
         if not sung.startswith("["):
             sung = "[Verse]\n" + sung
         chunks = [_music_chunk(sung, max(10000, duration_ms))]
-    response = requests.post(
-        "https://api.elevenlabs.io/v1/music",
-        params={"output_format": "mp3_44100_128"},
-        headers={"xi-api-key": key, "accept": "audio/mpeg", "content-type": "application/json"},
-        json={"model_id": "music_v2_5", "composition_plan": {"chunks": chunks}},
-        timeout=180,
-    )
-    if response.status_code >= 400:
-        detail = response.text[:500].replace("\n", " ")
-        raise requests.HTTPError(f"ElevenLabs music {response.status_code}: {detail}", response=response)
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_bytes(response.content)
-    return dest.exists() and dest.stat().st_size > 1000
+    return render_plan({"chunks": chunks}, dest)
 
 
 def synthesize(text: str, voice_key: str, dest: Path) -> bool:
