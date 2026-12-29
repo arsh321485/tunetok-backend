@@ -186,8 +186,6 @@ def me(request):
             user.save()
             payload = user_payload(user)
             payload["consent_sent"] = sent
-            if settings.DEBUG and not sent:
-                payload["consent_url"] = link
             return Response(payload)
         user.parent_consent_ok = True
     if user.name and user.country and user.age_band and user.step in {"about", "where", "terms", "track"}:
