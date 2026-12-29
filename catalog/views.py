@@ -11,7 +11,7 @@ from studio.genre_plans import describe
 
 from .headings import clean_heading, clean_unit
 from .media import absolute_media_url
-from .models import Chapter, Item, PalaceRequest, Play, Star, Subject
+from .models import Chapter, HookRule, Item, Mnemonic, Palace, PalaceRequest, Play, Star, Subject
 from .queries import subjects_for_track
 
 
@@ -150,6 +150,83 @@ def item_detail(request, item_id):
             "audio_url": absolute_media_url(request, item.audio),
             "premium": bool(user and user.plan == "premium"),
             "plan": user.plan if user else "free",
+            "mnemonic": mnemonic_payload(item),
+        }
+    )
+
+
+def mnemonic_payload(item):
+    """The hook, its notes, and the stops before and after it in the same palace wing."""
+    row = Mnemonic.objects.select_related("palace").filter(item=item).first()
+    if not row:
+        return None
+    # The sheet says never to mix the History and Politics wings in one walk.
+    walk = list(
+        Mnemonic.objects.filter(palace=row.palace, wing=row.wing)
+        .select_related("item").order_by("station_order")
+    )
+    at = next(index for index, stop in enumerate(walk) if stop.pk == row.pk)
+    fields = [
+        "code", "wing", "station", "hook", "remember", "decode_key", "pairs", "understand", "explain", "gaps",
+        "reference", "spot", "scene", "builds_on", "hook_type", "priority", "priority_basis", "example",
+    ]
+    return {
+        **{field: getattr(row, field) for field in fields},
+        "palace": row.palace.name,
+        "palace_slug": row.palace.slug,
+        "stop": at + 1,
+        "stops": len(walk),
+        "previous": _stop(walk[at - 1]) if at else None,
+        "next": _stop(walk[at + 1]) if at + 1 < len(walk) else None,
+    }
+
+
+def _stop(row):
+    return {
+        "item_id": row.item_id,
+        "code": row.code,
+        "title": row.item.title,
+        "station": row.station,
+        "spot": row.spot,
+        "wing": row.wing,
+        "hook": row.hook,
+        "priority": row.priority,
+        "has_audio": bool(row.item.audio),
+    }
+
+
+@api_view(["GET"])
+@permission_classes([IsAuthenticated])
+def palaces(request):
+    counted = Palace.objects.annotate(
+        stops=Count("mnemonics"),
+        recorded=Count("mnemonics", filter=Q(mnemonics__item__audio__gt="")),
+    )
+    return Response(
+        {
+            "palaces": [
+                {"slug": p.slug, "name": p.name, "subjects": p.subjects, "spine": p.spine, "stops": p.stops, "recorded": p.recorded}
+                for p in counted
+            ],
+            "rules": list(HookRule.objects.values_list("text", flat=True)),
+        }
+    )
+
+
+@api_view(["GET"])
+@permission_classes([IsAuthenticated])
+def palace_detail(request, slug):
+    palace = get_object_or_404(Palace, slug=slug)
+    return Response(
+        {
+            "slug": palace.slug,
+            "name": palace.name,
+            "subjects": palace.subjects,
+            "spine": palace.spine,
+            "walk": palace.walk,
+            "route": palace.route,
+            "landmarks": palace.landmarks,
+            "stops": [_stop(row) for row in palace.mnemonics.select_related("item").order_by("station_order")],
         }
     )
 

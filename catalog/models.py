@@ -96,3 +96,58 @@ class PalaceRequest(models.Model):
     user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
     note = models.CharField(max_length=240)
     created_at = models.DateTimeField(auto_now_add=True)
+
+
+class HookRule(models.Model):
+    """One line of the "Rule" sheet: how a memory hook has to be written."""
+
+    order = models.PositiveIntegerField(unique=True)
+    text = models.TextField()
+
+    class Meta:
+        ordering = ["order"]
+
+
+class Palace(models.Model):
+    """A row of the "Palaces" sheet joined with its row in "Environments"."""
+
+    slug = models.SlugField(max_length=80, unique=True)
+    name = models.CharField(max_length=80)
+    subjects = models.TextField(blank=True)
+    spine = models.TextField(blank=True)
+    walk = models.TextField(blank=True)
+    route = models.TextField(blank=True)
+    landmarks = models.TextField(blank=True)
+    order = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering = ["order"]
+
+
+class Mnemonic(models.Model):
+    """The memory hook behind an item, and the stop where it lives in its palace."""
+
+    item = models.OneToOneField(Item, on_delete=models.CASCADE, related_name="mnemonic")
+    palace = models.ForeignKey(Palace, on_delete=models.CASCADE, related_name="mnemonics")
+    code = models.CharField(max_length=20, unique=True)
+    wing = models.CharField(max_length=60, blank=True)
+    station = models.CharField(max_length=120, blank=True)
+    station_order = models.PositiveIntegerField(default=0)
+    hook = models.TextField()
+    remember = models.TextField(blank=True)
+    decode_key = models.TextField(blank=True)
+    pairs = models.JSONField(default=list, blank=True)
+    understand = models.TextField(blank=True)
+    explain = models.TextField(blank=True)
+    gaps = models.TextField(blank=True)
+    reference = models.TextField(blank=True)
+    spot = models.CharField(max_length=160, blank=True)
+    scene = models.TextField(blank=True)
+    builds_on = models.TextField(blank=True)
+    hook_type = models.CharField(max_length=40, blank=True)
+    priority = models.CharField(max_length=20, blank=True)
+    priority_basis = models.TextField(blank=True)
+    example = models.TextField(blank=True)
+
+    class Meta:
+        ordering = ["palace__order", "station_order"]

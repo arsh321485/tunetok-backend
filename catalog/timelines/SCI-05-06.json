@@ -1,0 +1,456 @@
+{
+ "lyrics": "Catch light, split water, cook carbs.\nCatch light: chlorophyll absorbs it,\nSplit water: into hydrogen and oxygen,\nCook carbs: carbon dioxide becomes carbohydrate.\nCatch light, split water, cook carbs.",
+ "duration": 51.342,
+ "marks": [
+  {
+   "t": 0.0,
+   "end": 4.52,
+   "section": "place",
+   "line": "Farm. Greenhouse bench, leaf in sunlight.",
+   "parts": [],
+   "words": [
+    {
+     "t": 0.0,
+     "word": "Farm."
+    },
+    {
+     "t": 1.29,
+     "word": "Greenhouse"
+    },
+    {
+     "t": 2.02,
+     "word": "bench,"
+    },
+    {
+     "t": 3.08,
+     "word": "leaf"
+    },
+    {
+     "t": 3.54,
+     "word": "in"
+    },
+    {
+     "t": 4.0,
+     "word": "sunlight."
+    }
+   ]
+  },
+  {
+   "t": 5.217,
+   "end": 8.987,
+   "section": "hook",
+   "line": "Catch light, split water, cook carbs.",
+   "parts": [],
+   "words": [
+    {
+     "t": 5.217,
+     "word": "Catch"
+    },
+    {
+     "t": 5.617,
+     "word": "light,"
+    },
+    {
+     "t": 6.327,
+     "word": "split"
+    },
+    {
+     "t": 6.877,
+     "word": "water,"
+    },
+    {
+     "t": 7.857,
+     "word": "cook"
+    },
+    {
+     "t": 8.237,
+     "word": "carbs."
+    }
+   ]
+  },
+  {
+   "t": 9.783,
+   "end": 13.043,
+   "section": "verse",
+   "line": "Catch light: chlorophyll absorbs it,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 9.783,
+     "word": "Catch"
+    },
+    {
+     "t": 10.263,
+     "word": "light:"
+    },
+    {
+     "t": 11.343,
+     "word": "chlorophyll"
+    },
+    {
+     "t": 12.163,
+     "word": "absorbs"
+    },
+    {
+     "t": 12.663,
+     "word": "it,"
+    }
+   ]
+  },
+  {
+   "t": 13.696,
+   "end": 16.816,
+   "section": "verse",
+   "line": "Split water: into hydrogen and oxygen,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      1
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 13.696,
+     "word": "Split"
+    },
+    {
+     "t": 14.176,
+     "word": "water:"
+    },
+    {
+     "t": 14.846,
+     "word": "into"
+    },
+    {
+     "t": 15.156,
+     "word": "hydrogen"
+    },
+    {
+     "t": 15.676,
+     "word": "and"
+    },
+    {
+     "t": 16.336,
+     "word": "oxygen,"
+    }
+   ]
+  },
+  {
+   "t": 16.956,
+   "end": 20.887,
+   "section": "verse",
+   "line": "Cook carbs: carbon dioxide becomes carbohydrate.",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      2
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 16.956,
+     "word": "Cook"
+    },
+    {
+     "t": 17.317,
+     "word": "carbs:"
+    },
+    {
+     "t": 17.895,
+     "word": "carbon"
+    },
+    {
+     "t": 18.677,
+     "word": "dioxide"
+    },
+    {
+     "t": 19.357,
+     "word": "becomes"
+    },
+    {
+     "t": 19.877,
+     "word": "carbohydrate."
+    }
+   ]
+  },
+  {
+   "t": 21.522,
+   "end": 25.292,
+   "section": "hook",
+   "line": "Catch light, split water, cook carbs.",
+   "parts": [],
+   "words": [
+    {
+     "t": 21.522,
+     "word": "Catch"
+    },
+    {
+     "t": 21.922,
+     "word": "light,"
+    },
+    {
+     "t": 22.632,
+     "word": "split"
+    },
+    {
+     "t": 23.182,
+     "word": "water,"
+    },
+    {
+     "t": 24.162,
+     "word": "cook"
+    },
+    {
+     "t": 24.542,
+     "word": "carbs."
+    }
+   ]
+  },
+  {
+   "t": 25.742,
+   "end": 33.382,
+   "section": "scene",
+   "line": "A leaf on the sunny bench takes in CO₂ through its stomata and water from the roots.",
+   "parts": [],
+   "words": [
+    {
+     "t": 25.742,
+     "word": "A"
+    },
+    {
+     "t": 25.874,
+     "word": "leaf"
+    },
+    {
+     "t": 26.402,
+     "word": "on"
+    },
+    {
+     "t": 27.182,
+     "word": "the"
+    },
+    {
+     "t": 27.442,
+     "word": "sunny"
+    },
+    {
+     "t": 27.722,
+     "word": "bench"
+    },
+    {
+     "t": 28.102,
+     "word": "takes"
+    },
+    {
+     "t": 28.942,
+     "word": "in"
+    },
+    {
+     "t": 29.322,
+     "word": "CO₂"
+    },
+    {
+     "t": 29.982,
+     "word": "through"
+    },
+    {
+     "t": 30.442,
+     "word": "its"
+    },
+    {
+     "t": 30.782,
+     "word": "stomata"
+    },
+    {
+     "t": 31.442,
+     "word": "and"
+    },
+    {
+     "t": 32.002,
+     "word": "water"
+    },
+    {
+     "t": 32.322,
+     "word": "from"
+    },
+    {
+     "t": 32.802,
+     "word": "the"
+    },
+    {
+     "t": 33.102,
+     "word": "roots."
+    }
+   ]
+  },
+  {
+   "t": 33.832,
+   "end": 40.632,
+   "section": "scene",
+   "line": "Its chlorophyll catches light, splits the water, builds sugar and lets oxygen bubble out.",
+   "parts": [],
+   "words": [
+    {
+     "t": 33.832,
+     "word": "Its"
+    },
+    {
+     "t": 34.272,
+     "word": "chlorophyll"
+    },
+    {
+     "t": 35.112,
+     "word": "catches"
+    },
+    {
+     "t": 35.492,
+     "word": "light,"
+    },
+    {
+     "t": 36.232,
+     "word": "splits"
+    },
+    {
+     "t": 36.712,
+     "word": "the"
+    },
+    {
+     "t": 36.952,
+     "word": "water,"
+    },
+    {
+     "t": 37.3,
+     "word": "builds"
+    },
+    {
+     "t": 37.952,
+     "word": "sugar"
+    },
+    {
+     "t": 38.332,
+     "word": "and"
+    },
+    {
+     "t": 38.932,
+     "word": "lets"
+    },
+    {
+     "t": 39.212,
+     "word": "oxygen"
+    },
+    {
+     "t": 39.812,
+     "word": "bubble"
+    },
+    {
+     "t": 40.172,
+     "word": "out."
+    }
+   ]
+  },
+  {
+   "t": 41.082,
+   "end": 50.542,
+   "section": "explain",
+   "line": "A leaf uses sunlight to split water, keeps the hydrogen to turn carbon dioxide into sugar, and breathes out the oxygen.",
+   "parts": [],
+   "words": [
+    {
+     "t": 41.082,
+     "word": "A"
+    },
+    {
+     "t": 41.206,
+     "word": "leaf"
+    },
+    {
+     "t": 41.702,
+     "word": "uses"
+    },
+    {
+     "t": 42.322,
+     "word": "sunlight"
+    },
+    {
+     "t": 42.742,
+     "word": "to"
+    },
+    {
+     "t": 43.262,
+     "word": "split"
+    },
+    {
+     "t": 43.422,
+     "word": "water,"
+    },
+    {
+     "t": 43.942,
+     "word": "keeps"
+    },
+    {
+     "t": 44.702,
+     "word": "the"
+    },
+    {
+     "t": 44.982,
+     "word": "hydrogen"
+    },
+    {
+     "t": 45.322,
+     "word": "to"
+    },
+    {
+     "t": 45.942,
+     "word": "turn"
+    },
+    {
+     "t": 46.202,
+     "word": "carbon"
+    },
+    {
+     "t": 46.642,
+     "word": "dioxide"
+    },
+    {
+     "t": 47.242,
+     "word": "into"
+    },
+    {
+     "t": 47.622,
+     "word": "sugar,"
+    },
+    {
+     "t": 48.482,
+     "word": "and"
+    },
+    {
+     "t": 48.842,
+     "word": "breathes"
+    },
+    {
+     "t": 49.342,
+     "word": "out"
+    },
+    {
+     "t": 49.622,
+     "word": "the"
+    },
+    {
+     "t": 50.162,
+     "word": "oxygen."
+    }
+   ]
+  }
+ ]
+}

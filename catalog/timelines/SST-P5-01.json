@@ -1,0 +1,396 @@
+{
+ "lyrics": "A gentle island draws friends.\nA: accountable government,\nGentle: growth,\nIsland: inequality reduced,\nDraws: diversity accommodated,\nFriends: freedom and dignity.\nA gentle island draws friends.",
+ "duration": 53.665,
+ "marks": [
+  {
+   "t": 0.0,
+   "end": 3.29,
+   "section": "place",
+   "line": "University campus. Convocation hall.",
+   "parts": [],
+   "words": [
+    {
+     "t": 0.0,
+     "word": "University"
+    },
+    {
+     "t": 0.82,
+     "word": "campus."
+    },
+    {
+     "t": 2.14,
+     "word": "Convocation"
+    },
+    {
+     "t": 2.96,
+     "word": "hall."
+    }
+   ]
+  },
+  {
+   "t": 3.913,
+   "end": 8.373,
+   "section": "hook",
+   "line": "A gentle island draws friends.",
+   "parts": [],
+   "words": [
+    {
+     "t": 3.913,
+     "word": "A"
+    },
+    {
+     "t": 4.233,
+     "word": "gentle"
+    },
+    {
+     "t": 4.653,
+     "word": "island"
+    },
+    {
+     "t": 5.213,
+     "word": "draws"
+    },
+    {
+     "t": 6.113,
+     "word": "friends."
+    }
+   ]
+  },
+  {
+   "t": 9.13,
+   "end": 11.22,
+   "section": "verse",
+   "line": "A: accountable government,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 9.13,
+     "word": "A:"
+    },
+    {
+     "t": 9.85,
+     "word": "accountable"
+    },
+    {
+     "t": 10.63,
+     "word": "government,"
+    }
+   ]
+  },
+  {
+   "t": 11.739,
+   "end": 13.679,
+   "section": "verse",
+   "line": "Gentle: growth,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      1
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 11.739,
+     "word": "Gentle:"
+    },
+    {
+     "t": 12.499,
+     "word": "growth,"
+    }
+   ]
+  },
+  {
+   "t": 14.348,
+   "end": 17.168,
+   "section": "verse",
+   "line": "Island: inequality reduced,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      2
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 14.348,
+     "word": "Island:"
+    },
+    {
+     "t": 15.298,
+     "word": "inequality"
+    },
+    {
+     "t": 16.088,
+     "word": "reduced,"
+    }
+   ]
+  },
+  {
+   "t": 17.609,
+   "end": 20.769,
+   "section": "verse",
+   "line": "Draws: diversity accommodated,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 17.609,
+     "word": "Draws:"
+    },
+    {
+     "t": 18.469,
+     "word": "diversity"
+    },
+    {
+     "t": 19.809,
+     "word": "accommodated,"
+    }
+   ]
+  },
+  {
+   "t": 21.522,
+   "end": 24.472,
+   "section": "verse",
+   "line": "Friends: freedom and dignity.",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      4
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 21.522,
+     "word": "Friends:"
+    },
+    {
+     "t": 22.199,
+     "word": "freedom"
+    },
+    {
+     "t": 23.222,
+     "word": "and"
+    },
+    {
+     "t": 24.022,
+     "word": "dignity."
+    }
+   ]
+  },
+  {
+   "t": 25.435,
+   "end": 29.895,
+   "section": "hook",
+   "line": "A gentle island draws friends.",
+   "parts": [],
+   "words": [
+    {
+     "t": 25.435,
+     "word": "A"
+    },
+    {
+     "t": 25.755,
+     "word": "gentle"
+    },
+    {
+     "t": 26.175,
+     "word": "island"
+    },
+    {
+     "t": 26.735,
+     "word": "draws"
+    },
+    {
+     "t": 27.635,
+     "word": "friends."
+    }
+   ]
+  },
+  {
+   "t": 30.345,
+   "end": 39.505,
+   "section": "scene",
+   "line": "Banners: accountable government, economic growth, less inequality, diversity accommodated, freedom and dignity.",
+   "parts": [],
+   "words": [
+    {
+     "t": 30.345,
+     "word": "Banners:"
+    },
+    {
+     "t": 31.027,
+     "word": "accountable"
+    },
+    {
+     "t": 32.051,
+     "word": "government,"
+    },
+    {
+     "t": 32.99,
+     "word": "economic"
+    },
+    {
+     "t": 33.758,
+     "word": "growth,"
+    },
+    {
+     "t": 34.725,
+     "word": "less"
+    },
+    {
+     "t": 35.165,
+     "word": "inequality,"
+    },
+    {
+     "t": 35.871,
+     "word": "diversity"
+    },
+    {
+     "t": 37.045,
+     "word": "accommodated,"
+    },
+    {
+     "t": 38.165,
+     "word": "freedom"
+    },
+    {
+     "t": 38.625,
+     "word": "and"
+    },
+    {
+     "t": 39.145,
+     "word": "dignity."
+    }
+   ]
+  },
+  {
+   "t": 39.955,
+   "end": 44.425,
+   "section": "scene",
+   "line": "A gentle island scene draws friends on the backdrop.",
+   "parts": [],
+   "words": [
+    {
+     "t": 39.955,
+     "word": "A"
+    },
+    {
+     "t": 40.275,
+     "word": "gentle"
+    },
+    {
+     "t": 40.795,
+     "word": "island"
+    },
+    {
+     "t": 41.395,
+     "word": "scene"
+    },
+    {
+     "t": 41.935,
+     "word": "draws"
+    },
+    {
+     "t": 42.755,
+     "word": "friends"
+    },
+    {
+     "t": 43.335,
+     "word": "on"
+    },
+    {
+     "t": 43.655,
+     "word": "the"
+    },
+    {
+     "t": 43.775,
+     "word": "backdrop."
+    }
+   ]
+  },
+  {
+   "t": 44.875,
+   "end": 52.865,
+   "section": "explain",
+   "line": "The banners judge a democracy by accountability, growth, less inequality, accepting differences, and dignity.",
+   "parts": [],
+   "words": [
+    {
+     "t": 44.875,
+     "word": "The"
+    },
+    {
+     "t": 45.135,
+     "word": "banners"
+    },
+    {
+     "t": 45.535,
+     "word": "judge"
+    },
+    {
+     "t": 46.075,
+     "word": "a"
+    },
+    {
+     "t": 46.275,
+     "word": "democracy"
+    },
+    {
+     "t": 46.795,
+     "word": "by"
+    },
+    {
+     "t": 47.195,
+     "word": "accountability,"
+    },
+    {
+     "t": 48.085,
+     "word": "growth,"
+    },
+    {
+     "t": 49.175,
+     "word": "less"
+    },
+    {
+     "t": 49.555,
+     "word": "inequality,"
+    },
+    {
+     "t": 50.505,
+     "word": "accepting"
+    },
+    {
+     "t": 51.135,
+     "word": "differences,"
+    },
+    {
+     "t": 52.115,
+     "word": "and"
+    },
+    {
+     "t": 52.535,
+     "word": "dignity."
+    }
+   ]
+  }
+ ]
+}

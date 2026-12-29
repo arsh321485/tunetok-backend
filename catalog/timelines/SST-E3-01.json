@@ -1,0 +1,375 @@
+{
+ "lyrics": "I can do repayments.\nI: interest rate,\nCan: collateral,\nDo: documents,\nRepayments: how you pay back.\nI can do repayments.",
+ "duration": 38.894,
+ "marks": [
+  {
+   "t": 0.0,
+   "end": 2.43,
+   "section": "place",
+   "line": "Food court. Bank kiosk.",
+   "parts": [],
+   "words": [
+    {
+     "t": 0.0,
+     "word": "Food"
+    },
+    {
+     "t": 0.56,
+     "word": "court."
+    },
+    {
+     "t": 1.23,
+     "word": "Bank"
+    },
+    {
+     "t": 1.76,
+     "word": "kiosk."
+    }
+   ]
+  },
+  {
+   "t": 3.261,
+   "end": 5.291,
+   "section": "hook",
+   "line": "I can do repayments.",
+   "parts": [],
+   "words": [
+    {
+     "t": 3.261,
+     "word": "I"
+    },
+    {
+     "t": 3.461,
+     "word": "can"
+    },
+    {
+     "t": 3.761,
+     "word": "do"
+    },
+    {
+     "t": 4.221,
+     "word": "repayments."
+    }
+   ]
+  },
+  {
+   "t": 5.87,
+   "end": 7.7,
+   "section": "verse",
+   "line": "I: interest rate,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 5.87,
+     "word": "I:"
+    },
+    {
+     "t": 6.74,
+     "word": "interest"
+    },
+    {
+     "t": 7.21,
+     "word": "rate,"
+    }
+   ]
+  },
+  {
+   "t": 7.826,
+   "end": 9.516,
+   "section": "verse",
+   "line": "Can: collateral,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      1
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 7.826,
+     "word": "Can:"
+    },
+    {
+     "t": 8.326,
+     "word": "collateral,"
+    }
+   ]
+  },
+  {
+   "t": 9.783,
+   "end": 11.893,
+   "section": "verse",
+   "line": "Do: documents,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      2
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 9.783,
+     "word": "Do:"
+    },
+    {
+     "t": 10.423,
+     "word": "documents,"
+    }
+   ]
+  },
+  {
+   "t": 12.391,
+   "end": 15.431,
+   "section": "verse",
+   "line": "Repayments: how you pay back.",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 12.391,
+     "word": "Repayments:"
+    },
+    {
+     "t": 13.941,
+     "word": "how"
+    },
+    {
+     "t": 14.271,
+     "word": "you"
+    },
+    {
+     "t": 14.631,
+     "word": "pay"
+    },
+    {
+     "t": 14.931,
+     "word": "back."
+    }
+   ]
+  },
+  {
+   "t": 16.304,
+   "end": 18.334,
+   "section": "hook",
+   "line": "I can do repayments.",
+   "parts": [],
+   "words": [
+    {
+     "t": 16.304,
+     "word": "I"
+    },
+    {
+     "t": 16.504,
+     "word": "can"
+    },
+    {
+     "t": 16.804,
+     "word": "do"
+    },
+    {
+     "t": 17.264,
+     "word": "repayments."
+    }
+   ]
+  },
+  {
+   "t": 18.784,
+   "end": 29.554,
+   "section": "scene",
+   "line": "A stall owner signs for a loan: the clerk sets the interest rate, holds the stall's papers as collateral, checks the documents and fixes the monthly repayments.",
+   "parts": [],
+   "words": [
+    {
+     "t": 18.784,
+     "word": "A"
+    },
+    {
+     "t": 18.888,
+     "word": "stall"
+    },
+    {
+     "t": 19.404,
+     "word": "owner"
+    },
+    {
+     "t": 19.884,
+     "word": "signs"
+    },
+    {
+     "t": 20.304,
+     "word": "for"
+    },
+    {
+     "t": 20.604,
+     "word": "a"
+    },
+    {
+     "t": 20.84,
+     "word": "loan:"
+    },
+    {
+     "t": 21.634,
+     "word": "the"
+    },
+    {
+     "t": 21.844,
+     "word": "clerk"
+    },
+    {
+     "t": 22.044,
+     "word": "sets"
+    },
+    {
+     "t": 22.384,
+     "word": "the"
+    },
+    {
+     "t": 22.664,
+     "word": "interest"
+    },
+    {
+     "t": 22.924,
+     "word": "rate,"
+    },
+    {
+     "t": 23.317,
+     "word": "holds"
+    },
+    {
+     "t": 24.004,
+     "word": "the"
+    },
+    {
+     "t": 24.404,
+     "word": "stall's"
+    },
+    {
+     "t": 24.919,
+     "word": "papers"
+    },
+    {
+     "t": 25.004,
+     "word": "as"
+    },
+    {
+     "t": 25.304,
+     "word": "collateral,"
+    },
+    {
+     "t": 25.765,
+     "word": "checks"
+    },
+    {
+     "t": 26.584,
+     "word": "the"
+    },
+    {
+     "t": 27.102,
+     "word": "documents"
+    },
+    {
+     "t": 27.324,
+     "word": "and"
+    },
+    {
+     "t": 27.964,
+     "word": "fixes"
+    },
+    {
+     "t": 28.244,
+     "word": "the"
+    },
+    {
+     "t": 28.669,
+     "word": "monthly"
+    },
+    {
+     "t": 28.844,
+     "word": "repayments."
+    }
+   ]
+  },
+  {
+   "t": 30.004,
+   "end": 38.094,
+   "section": "explain",
+   "line": "Every loan at the kiosk comes with four terms: interest, collateral, documents and repayment.",
+   "parts": [],
+   "words": [
+    {
+     "t": 30.004,
+     "word": "Every"
+    },
+    {
+     "t": 30.564,
+     "word": "loan"
+    },
+    {
+     "t": 30.944,
+     "word": "at"
+    },
+    {
+     "t": 31.224,
+     "word": "the"
+    },
+    {
+     "t": 31.544,
+     "word": "kiosk"
+    },
+    {
+     "t": 32.024,
+     "word": "comes"
+    },
+    {
+     "t": 32.604,
+     "word": "with"
+    },
+    {
+     "t": 32.904,
+     "word": "four"
+    },
+    {
+     "t": 33.244,
+     "word": "terms:"
+    },
+    {
+     "t": 34.254,
+     "word": "interest,"
+    },
+    {
+     "t": 34.515,
+     "word": "collateral,"
+    },
+    {
+     "t": 35.204,
+     "word": "documents"
+    },
+    {
+     "t": 36.804,
+     "word": "and"
+    },
+    {
+     "t": 37.424,
+     "word": "repayment."
+    }
+   ]
+  }
+ ]
+}

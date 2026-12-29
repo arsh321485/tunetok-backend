@@ -1,0 +1,515 @@
+{
+ "lyrics": "Vicky and Vani argue.\nVicky: vein brings blood in,\nAnd: atrium receives it,\nVani: ventricle pumps it; argue: artery carries it out,\nRight side to the lungs, left side to the body.\nVicky and Vani argue.",
+ "duration": 50.56,
+ "marks": [
+  {
+   "t": 0.0,
+   "end": 2.5,
+   "section": "place",
+   "line": "Gym. Treadmill heart monitor.",
+   "parts": [],
+   "words": [
+    {
+     "t": 0.0,
+     "word": "Gym."
+    },
+    {
+     "t": 0.97,
+     "word": "Treadmill"
+    },
+    {
+     "t": 1.6,
+     "word": "heart"
+    },
+    {
+     "t": 2.0,
+     "word": "monitor."
+    }
+   ]
+  },
+  {
+   "t": 3.261,
+   "end": 5.361,
+   "section": "hook",
+   "line": "Vicky and Vani argue.",
+   "parts": [],
+   "words": [
+    {
+     "t": 3.261,
+     "word": "Vicky"
+    },
+    {
+     "t": 3.721,
+     "word": "and"
+    },
+    {
+     "t": 4.121,
+     "word": "Vani"
+    },
+    {
+     "t": 4.521,
+     "word": "argue."
+    }
+   ]
+  },
+  {
+   "t": 5.87,
+   "end": 8.41,
+   "section": "verse",
+   "line": "Vicky: vein brings blood in,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 5.87,
+     "word": "Vicky:"
+    },
+    {
+     "t": 6.81,
+     "word": "vein"
+    },
+    {
+     "t": 7.29,
+     "word": "brings"
+    },
+    {
+     "t": 7.65,
+     "word": "blood"
+    },
+    {
+     "t": 7.99,
+     "word": "in,"
+    }
+   ]
+  },
+  {
+   "t": 9.13,
+   "end": 11.84,
+   "section": "verse",
+   "line": "And: atrium receives it,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      1
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 9.13,
+     "word": "And:"
+    },
+    {
+     "t": 10.15,
+     "word": "atrium"
+    },
+    {
+     "t": 10.79,
+     "word": "receives"
+    },
+    {
+     "t": 11.51,
+     "word": "it,"
+    }
+   ]
+  },
+  {
+   "t": 12.391,
+   "end": 16.691,
+   "section": "verse",
+   "line": "Vani: ventricle pumps it; argue: artery carries it out,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 12.391,
+     "word": "Vani:"
+    },
+    {
+     "t": 13.171,
+     "word": "ventricle"
+    },
+    {
+     "t": 13.811,
+     "word": "pumps"
+    },
+    {
+     "t": 14.071,
+     "word": "it;"
+    },
+    {
+     "t": 14.621,
+     "word": "argue:"
+    },
+    {
+     "t": 15.431,
+     "word": "artery"
+    },
+    {
+     "t": 15.811,
+     "word": "carries"
+    },
+    {
+     "t": 16.231,
+     "word": "it"
+    },
+    {
+     "t": 16.431,
+     "word": "out,"
+    }
+   ]
+  },
+  {
+   "t": 16.956,
+   "end": 20.396,
+   "section": "verse",
+   "line": "Right side to the lungs, left side to the body.",
+   "parts": [],
+   "words": [
+    {
+     "t": 16.956,
+     "word": "Right"
+    },
+    {
+     "t": 17.497,
+     "word": "side"
+    },
+    {
+     "t": 17.817,
+     "word": "to"
+    },
+    {
+     "t": 17.976,
+     "word": "the"
+    },
+    {
+     "t": 18.482,
+     "word": "lungs,"
+    },
+    {
+     "t": 19.036,
+     "word": "left"
+    },
+    {
+     "t": 19.417,
+     "word": "side"
+    },
+    {
+     "t": 19.776,
+     "word": "to"
+    },
+    {
+     "t": 19.956,
+     "word": "the"
+    },
+    {
+     "t": 20.204,
+     "word": "body."
+    }
+   ]
+  },
+  {
+   "t": 20.87,
+   "end": 22.97,
+   "section": "hook",
+   "line": "Vicky and Vani argue.",
+   "parts": [],
+   "words": [
+    {
+     "t": 20.87,
+     "word": "Vicky"
+    },
+    {
+     "t": 21.33,
+     "word": "and"
+    },
+    {
+     "t": 21.73,
+     "word": "Vani"
+    },
+    {
+     "t": 22.13,
+     "word": "argue."
+    }
+   ]
+  },
+  {
+   "t": 23.42,
+   "end": 31.46,
+   "section": "scene",
+   "line": "Veins bring blood to the atrium; the ventricle pumps it into arteries: right side to the lungs, left side to the body.",
+   "parts": [],
+   "words": [
+    {
+     "t": 23.42,
+     "word": "Veins"
+    },
+    {
+     "t": 23.9,
+     "word": "bring"
+    },
+    {
+     "t": 24.3,
+     "word": "blood"
+    },
+    {
+     "t": 24.62,
+     "word": "to"
+    },
+    {
+     "t": 24.86,
+     "word": "the"
+    },
+    {
+     "t": 25.2,
+     "word": "atrium;"
+    },
+    {
+     "t": 26.04,
+     "word": "the"
+    },
+    {
+     "t": 26.28,
+     "word": "ventricle"
+    },
+    {
+     "t": 26.82,
+     "word": "pumps"
+    },
+    {
+     "t": 27.1,
+     "word": "it"
+    },
+    {
+     "t": 27.36,
+     "word": "into"
+    },
+    {
+     "t": 27.66,
+     "word": "arteries:"
+    },
+    {
+     "t": 28.65,
+     "word": "right"
+    },
+    {
+     "t": 28.97,
+     "word": "side"
+    },
+    {
+     "t": 29.236,
+     "word": "to"
+    },
+    {
+     "t": 29.396,
+     "word": "the"
+    },
+    {
+     "t": 29.61,
+     "word": "lungs,"
+    },
+    {
+     "t": 30.35,
+     "word": "left"
+    },
+    {
+     "t": 30.62,
+     "word": "side"
+    },
+    {
+     "t": 30.9,
+     "word": "to"
+    },
+    {
+     "t": 31.06,
+     "word": "the"
+    },
+    {
+     "t": 31.278,
+     "word": "body."
+    }
+   ]
+  },
+  {
+   "t": 31.91,
+   "end": 35.67,
+   "section": "scene",
+   "line": "Vicky and Vani argue on the treadmills.",
+   "parts": [],
+   "words": [
+    {
+     "t": 31.91,
+     "word": "Vicky"
+    },
+    {
+     "t": 32.43,
+     "word": "and"
+    },
+    {
+     "t": 33.09,
+     "word": "Vani"
+    },
+    {
+     "t": 33.51,
+     "word": "argue"
+    },
+    {
+     "t": 34.43,
+     "word": "on"
+    },
+    {
+     "t": 34.85,
+     "word": "the"
+    },
+    {
+     "t": 35.05,
+     "word": "treadmills."
+    }
+   ]
+  },
+  {
+   "t": 36.12,
+   "end": 49.76,
+   "section": "explain",
+   "line": "The treadmill monitor shows blood entering by veins, waiting in an atrium, pushed by a ventricle, leaving by arteries: right side to the lungs, left side to the body.",
+   "parts": [],
+   "words": [
+    {
+     "t": 36.12,
+     "word": "The"
+    },
+    {
+     "t": 36.42,
+     "word": "treadmill"
+    },
+    {
+     "t": 36.96,
+     "word": "monitor"
+    },
+    {
+     "t": 37.58,
+     "word": "shows"
+    },
+    {
+     "t": 38.28,
+     "word": "blood"
+    },
+    {
+     "t": 38.78,
+     "word": "entering"
+    },
+    {
+     "t": 39.32,
+     "word": "by"
+    },
+    {
+     "t": 39.78,
+     "word": "veins,"
+    },
+    {
+     "t": 40.217,
+     "word": "waiting"
+    },
+    {
+     "t": 41.04,
+     "word": "in"
+    },
+    {
+     "t": 41.24,
+     "word": "an"
+    },
+    {
+     "t": 41.5,
+     "word": "atrium,"
+    },
+    {
+     "t": 41.874,
+     "word": "pushed"
+    },
+    {
+     "t": 42.72,
+     "word": "by"
+    },
+    {
+     "t": 42.98,
+     "word": "a"
+    },
+    {
+     "t": 43.28,
+     "word": "ventricle,"
+    },
+    {
+     "t": 44.22,
+     "word": "leaving"
+    },
+    {
+     "t": 44.64,
+     "word": "by"
+    },
+    {
+     "t": 45.12,
+     "word": "arteries:"
+    },
+    {
+     "t": 46.3,
+     "word": "right"
+    },
+    {
+     "t": 46.637,
+     "word": "side"
+    },
+    {
+     "t": 46.918,
+     "word": "to"
+    },
+    {
+     "t": 47.087,
+     "word": "the"
+    },
+    {
+     "t": 47.312,
+     "word": "lungs,"
+    },
+    {
+     "t": 48.38,
+     "word": "left"
+    },
+    {
+     "t": 48.7,
+     "word": "side"
+    },
+    {
+     "t": 49.02,
+     "word": "to"
+    },
+    {
+     "t": 49.26,
+     "word": "the"
+    },
+    {
+     "t": 49.552,
+     "word": "body."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "lyrics": "Heart, brain, sword, crown.\nHeart: Mazzini, the dream,\nBrain: Cavour, the diplomat,\nSword: Garibaldi, the Red Shirts,\nCrown: Victor Emmanuel the Second, 1861.\nHeart, brain, sword, crown.",
+ "duration": 55.863,
+ "marks": [
+  {
+   "t": 0.0,
+   "end": 3.84,
+   "section": "place",
+   "line": "University campus. History wing, Italy portraits.",
+   "parts": [],
+   "words": [
+    {
+     "t": 0.0,
+     "word": "University"
+    },
+    {
+     "t": 0.72,
+     "word": "campus."
+    },
+    {
+     "t": 1.272,
+     "word": "History"
+    },
+    {
+     "t": 2.1,
+     "word": "wing,"
+    },
+    {
+     "t": 2.84,
+     "word": "Italy"
+    },
+    {
+     "t": 3.2,
+     "word": "portraits."
+    }
+   ]
+  },
+  {
+   "t": 4.565,
+   "end": 7.815,
+   "section": "hook",
+   "line": "Heart, brain, sword, crown.",
+   "parts": [],
+   "words": [
+    {
+     "t": 4.565,
+     "word": "Heart,"
+    },
+    {
+     "t": 5.375,
+     "word": "brain,"
+    },
+    {
+     "t": 6.245,
+     "word": "sword,"
+    },
+    {
+     "t": 7.165,
+     "word": "crown."
+    }
+   ]
+  },
+  {
+   "t": 8.478,
+   "end": 11.618,
+   "section": "verse",
+   "line": "Heart: Mazzini, the dream,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 8.478,
+     "word": "Heart:"
+    },
+    {
+     "t": 9.588,
+     "word": "Mazzini,"
+    },
+    {
+     "t": 10.848,
+     "word": "the"
+    },
+    {
+     "t": 11.118,
+     "word": "dream,"
+    }
+   ]
+  },
+  {
+   "t": 11.739,
+   "end": 14.759,
+   "section": "verse",
+   "line": "Brain: Cavour, the diplomat,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      1
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 11.739,
+     "word": "Brain:"
+    },
+    {
+     "t": 12.465,
+     "word": "Cavour,"
+    },
+    {
+     "t": 13.909,
+     "word": "the"
+    },
+    {
+     "t": 14.199,
+     "word": "diplomat,"
+    }
+   ]
+  },
+  {
+   "t": 15.0,
+   "end": 18.23,
+   "section": "verse",
+   "line": "Sword: Garibaldi, the Red Shirts,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      2
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 15.0,
+     "word": "Sword:"
+    },
+    {
+     "t": 16.0,
+     "word": "Garibaldi,"
+    },
+    {
+     "t": 17.17,
+     "word": "the"
+    },
+    {
+     "t": 17.5,
+     "word": "Red"
+    },
+    {
+     "t": 17.7,
+     "word": "Shirts,"
+    }
+   ]
+  },
+  {
+   "t": 18.913,
+   "end": 24.193,
+   "section": "verse",
+   "line": "Crown: Victor Emmanuel the Second, 1861.",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 18.913,
+     "word": "Crown:"
+    },
+    {
+     "t": 19.509,
+     "word": "Victor"
+    },
+    {
+     "t": 20.205,
+     "word": "Emmanuel"
+    },
+    {
+     "t": 21.1,
+     "word": "the"
+    },
+    {
+     "t": 21.497,
+     "word": "Second,"
+    },
+    {
+     "t": 22.773,
+     "word": "1861."
+    }
+   ]
+  },
+  {
+   "t": 24.783,
+   "end": 28.033,
+   "section": "hook",
+   "line": "Heart, brain, sword, crown.",
+   "parts": [],
+   "words": [
+    {
+     "t": 24.783,
+     "word": "Heart,"
+    },
+    {
+     "t": 25.593,
+     "word": "brain,"
+    },
+    {
+     "t": 26.463,
+     "word": "sword,"
+    },
+    {
+     "t": 27.383,
+     "word": "crown."
+    }
+   ]
+  },
+  {
+   "t": 28.483,
+   "end": 43.003,
+   "section": "scene",
+   "line": "Four portraits: Mazzini with a hand on his heart, Cavour thinking at a negotiating table, Garibaldi raising a sword with his Red Shirts, Victor Emmanuel II crowned in 1861.",
+   "parts": [],
+   "words": [
+    {
+     "t": 28.483,
+     "word": "Four"
+    },
+    {
+     "t": 28.943,
+     "word": "portraits:"
+    },
+    {
+     "t": 29.933,
+     "word": "Mazzini"
+    },
+    {
+     "t": 30.483,
+     "word": "with"
+    },
+    {
+     "t": 30.843,
+     "word": "a"
+    },
+    {
+     "t": 31.203,
+     "word": "hand"
+    },
+    {
+     "t": 31.283,
+     "word": "on"
+    },
+    {
+     "t": 31.463,
+     "word": "his"
+    },
+    {
+     "t": 31.683,
+     "word": "heart,"
+    },
+    {
+     "t": 32.046,
+     "word": "Cavour"
+    },
+    {
+     "t": 32.883,
+     "word": "thinking"
+    },
+    {
+     "t": 33.663,
+     "word": "at"
+    },
+    {
+     "t": 33.883,
+     "word": "a"
+    },
+    {
+     "t": 34.103,
+     "word": "negotiating"
+    },
+    {
+     "t": 34.583,
+     "word": "table,"
+    },
+    {
+     "t": 35.623,
+     "word": "Garibaldi"
+    },
+    {
+     "t": 36.483,
+     "word": "raising"
+    },
+    {
+     "t": 37.103,
+     "word": "a"
+    },
+    {
+     "t": 37.193,
+     "word": "sword"
+    },
+    {
+     "t": 37.643,
+     "word": "with"
+    },
+    {
+     "t": 37.843,
+     "word": "his"
+    },
+    {
+     "t": 38.063,
+     "word": "Red"
+    },
+    {
+     "t": 38.323,
+     "word": "Shirts,"
+    },
+    {
+     "t": 39.203,
+     "word": "Victor"
+    },
+    {
+     "t": 39.663,
+     "word": "Emmanuel"
+    },
+    {
+     "t": 40.063,
+     "word": "II"
+    },
+    {
+     "t": 40.703,
+     "word": "crowned"
+    },
+    {
+     "t": 41.483,
+     "word": "in"
+    },
+    {
+     "t": 41.663,
+     "word": "1861."
+    }
+   ]
+  },
+  {
+   "t": 43.453,
+   "end": 55.063,
+   "section": "explain",
+   "line": "Walk the portraits: Mazzini dreamed of Italy, Cavour negotiated it, Garibaldi fought for it, and Victor Emmanuel II was crowned its king.",
+   "parts": [],
+   "words": [
+    {
+     "t": 43.453,
+     "word": "Walk"
+    },
+    {
+     "t": 43.993,
+     "word": "the"
+    },
+    {
+     "t": 44.533,
+     "word": "portraits:"
+    },
+    {
+     "t": 45.353,
+     "word": "Mazzini"
+    },
+    {
+     "t": 46.273,
+     "word": "dreamed"
+    },
+    {
+     "t": 46.773,
+     "word": "of"
+    },
+    {
+     "t": 47.145,
+     "word": "Italy,"
+    },
+    {
+     "t": 47.813,
+     "word": "Cavour"
+    },
+    {
+     "t": 48.273,
+     "word": "negotiated"
+    },
+    {
+     "t": 49.053,
+     "word": "it,"
+    },
+    {
+     "t": 49.783,
+     "word": "Garibaldi"
+    },
+    {
+     "t": 50.693,
+     "word": "fought"
+    },
+    {
+     "t": 50.993,
+     "word": "for"
+    },
+    {
+     "t": 51.293,
+     "word": "it,"
+    },
+    {
+     "t": 51.773,
+     "word": "and"
+    },
+    {
+     "t": 52.193,
+     "word": "Victor"
+    },
+    {
+     "t": 52.433,
+     "word": "Emmanuel"
+    },
+    {
+     "t": 52.893,
+     "word": "II"
+    },
+    {
+     "t": 53.513,
+     "word": "was"
+    },
+    {
+     "t": 54.093,
+     "word": "crowned"
+    },
+    {
+     "t": 54.453,
+     "word": "its"
+    },
+    {
+     "t": 54.713,
+     "word": "king."
+    }
+   ]
+  }
+ ]
+}

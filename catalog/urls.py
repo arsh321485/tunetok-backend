@@ -12,5 +12,7 @@ urlpatterns = [
     path("items/<int:item_id>/", views.item_detail),
     path("items/<int:item_id>/star/", views.toggle_star),
     path("library/", views.library),
+    path("palaces/", views.palaces),
     path("palaces/request/", views.request_palace),
+    path("palaces/<slug:slug>/", views.palace_detail),
 ]
