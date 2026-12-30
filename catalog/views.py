@@ -31,6 +31,7 @@ def item_card(item, user=None):
         "chapter_id": item.chapter_id,
         "starred": starred,
         "has_audio": bool(item.audio),
+        "has_video": bool(item.video),
         "hook": next((line.strip() for line in (item.lyrics or "").splitlines() if line.strip()), "")[:160],
         "genre": item.genre,
         "genre_label": describe(item.genre)["name"],
@@ -87,7 +88,7 @@ def subject_detail(request, slug):
     counted = subject.chapters.annotate(
         item_count=Count("items"),
         song_count=Count("items", filter=Q(items__audio__gt="")),
-    )
+    ).order_by("number")
     for chapter in counted:
         chapters.append(
             {
@@ -144,10 +145,11 @@ def item_detail(request, item_id):
             **item_card(item, user),
             "lyrics": item.lyrics,
             "study_notes": item.study_notes,
-            "words": item.words,
+            "words": item.video_words or item.words,
             "full_play": full,
             "sample_seconds": None if full else 30,
             "audio_url": absolute_media_url(request, item.audio),
+            "video_url": absolute_media_url(request, item.video),
             "premium": bool(user and user.plan == "premium"),
             "plan": user.plan if user else "free",
             "mnemonic": mnemonic_payload(item),
@@ -168,7 +170,7 @@ def mnemonic_payload(item):
     at = next(index for index, stop in enumerate(walk) if stop.pk == row.pk)
     fields = [
         "code", "wing", "station", "hook", "remember", "decode_key", "pairs", "understand", "explain", "gaps",
-        "reference", "spot", "scene", "builds_on", "hook_type", "priority", "priority_basis", "example",
+        "reference", "spot", "scene", "walk", "builds_on", "hook_type", "priority", "priority_basis", "example",
     ]
     return {
         **{field: getattr(row, field) for field in fields},
@@ -192,6 +194,7 @@ def _stop(row):
         "hook": row.hook,
         "priority": row.priority,
         "has_audio": bool(row.item.audio),
+        "has_video": bool(row.item.video),
     }
 
 
@@ -201,7 +204,7 @@ def palaces(request):
     counted = Palace.objects.annotate(
         stops=Count("mnemonics"),
         recorded=Count("mnemonics", filter=Q(mnemonics__item__audio__gt="")),
-    )
+    ).order_by("order")  # Django drops the default order on counted queries.
     return Response(
         {
             "palaces": [

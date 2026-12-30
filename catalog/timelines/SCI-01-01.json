@@ -1,74 +1,47 @@
 {
- "lyrics": "Join, split, kick out, swap, give-and-take.\nJoin: combination,\nSplit: decomposition,\nKick out: displacement,\nSwap: double displacement,\nGive-and-take: redox.\nJoin, split, kick out, swap, give-and-take.",
- "duration": 53.606,
+ "lyrics": "Join, split, kick out, swap, give-and-take.\nJoin is combination, two become one,\nSplit is decomposition, one comes undone,\nKick out is displacement, the stronger takes the seat,\nSwap is double displacement, partners trade and meet,\nGive-and-take is redox, oxygen moves on,\nOne side gains it, the other side's is gone.\nJoin, split, kick out, swap, give-and-take.",
+ "duration": 43.3,
+ "bpm": 100,
+ "groove": "pop",
  "marks": [
   {
-   "t": 0.0,
-   "end": 3.34,
-   "section": "place",
-   "line": "School. Bench 1, five trays.",
-   "parts": [],
-   "words": [
-    {
-     "t": 0.0,
-     "word": "School."
-    },
-    {
-     "t": 0.99,
-     "word": "Bench"
-    },
-    {
-     "t": 1.56,
-     "word": "1,"
-    },
-    {
-     "t": 2.27,
-     "word": "five"
-    },
-    {
-     "t": 2.76,
-     "word": "trays."
-    }
-   ]
-  },
-  {
-   "t": 3.913,
-   "end": 8.233,
+   "t": 2.4,
+   "end": 6.9,
    "section": "hook",
    "line": "Join, split, kick out, swap, give-and-take.",
    "parts": [],
    "words": [
     {
-     "t": 3.913,
+     "t": 2.4,
      "word": "Join,"
     },
     {
-     "t": 4.131,
+     "t": 3.3,
      "word": "split,"
     },
     {
-     "t": 4.763,
+     "t": 4.2,
      "word": "kick"
     },
     {
-     "t": 5.096,
+     "t": 4.5,
      "word": "out,"
     },
     {
-     "t": 5.793,
+     "t": 5.1,
      "word": "swap,"
     },
     {
-     "t": 6.663,
+     "t": 5.7,
      "word": "give-and-take."
     }
    ]
   },
   {
-   "t": 9.13,
-   "end": 11.03,
+   "t": 7.2,
+   "end": 11.7,
    "section": "verse",
-   "line": "Join: combination,",
+   "line": "Join is combination, two become one,",
    "parts": [
     {
      "from": 0,
@@ -79,20 +52,36 @@
    ],
    "words": [
     {
-     "t": 9.13,
-     "word": "Join:"
+     "t": 7.2,
+     "word": "Join"
     },
     {
-     "t": 9.77,
+     "t": 7.5,
+     "word": "is"
+    },
+    {
+     "t": 7.8,
      "word": "combination,"
+    },
+    {
+     "t": 9.9,
+     "word": "two"
+    },
+    {
+     "t": 10.2,
+     "word": "become"
+    },
+    {
+     "t": 10.8,
+     "word": "one,"
     }
    ]
   },
   {
-   "t": 11.739,
-   "end": 13.839,
+   "t": 12.0,
+   "end": 16.5,
    "section": "verse",
-   "line": "Split: decomposition,",
+   "line": "Split is decomposition, one comes undone,",
    "parts": [
     {
      "from": 0,
@@ -103,20 +92,36 @@
    ],
    "words": [
     {
-     "t": 11.739,
-     "word": "Split:"
+     "t": 12.0,
+     "word": "Split"
     },
     {
-     "t": 12.739,
+     "t": 12.3,
+     "word": "is"
+    },
+    {
+     "t": 12.6,
      "word": "decomposition,"
+    },
+    {
+     "t": 14.7,
+     "word": "one"
+    },
+    {
+     "t": 15.0,
+     "word": "comes"
+    },
+    {
+     "t": 15.3,
+     "word": "undone,"
     }
    ]
   },
   {
-   "t": 14.348,
-   "end": 16.408,
+   "t": 16.8,
+   "end": 21.3,
    "section": "verse",
-   "line": "Kick out: displacement,",
+   "line": "Kick out is displacement, the stronger takes the seat,",
    "parts": [
     {
      "from": 0,
@@ -127,24 +132,48 @@
    ],
    "words": [
     {
-     "t": 14.348,
+     "t": 16.8,
      "word": "Kick"
     },
     {
-     "t": 14.648,
-     "word": "out:"
+     "t": 17.1,
+     "word": "out"
     },
     {
-     "t": 15.028,
+     "t": 17.4,
+     "word": "is"
+    },
+    {
+     "t": 17.7,
      "word": "displacement,"
+    },
+    {
+     "t": 19.2,
+     "word": "the"
+    },
+    {
+     "t": 19.5,
+     "word": "stronger"
+    },
+    {
+     "t": 20.1,
+     "word": "takes"
+    },
+    {
+     "t": 20.4,
+     "word": "the"
+    },
+    {
+     "t": 20.7,
+     "word": "seat,"
     }
    ]
   },
   {
-   "t": 16.956,
-   "end": 19.056,
+   "t": 21.6,
+   "end": 26.1,
    "section": "verse",
-   "line": "Swap: double displacement,",
+   "line": "Swap is double displacement, partners trade and meet,",
    "parts": [
     {
      "from": 0,
@@ -155,24 +184,44 @@
    ],
    "words": [
     {
-     "t": 16.956,
-     "word": "Swap:"
+     "t": 21.6,
+     "word": "Swap"
     },
     {
-     "t": 17.796,
+     "t": 21.9,
+     "word": "is"
+    },
+    {
+     "t": 22.2,
      "word": "double"
     },
     {
-     "t": 18.256,
+     "t": 22.8,
      "word": "displacement,"
+    },
+    {
+     "t": 24.3,
+     "word": "partners"
+    },
+    {
+     "t": 24.9,
+     "word": "trade"
+    },
+    {
+     "t": 25.2,
+     "word": "and"
+    },
+    {
+     "t": 25.5,
+     "word": "meet,"
     }
    ]
   },
   {
-   "t": 19.565,
-   "end": 21.855,
+   "t": 26.4,
+   "end": 30.9,
    "section": "verse",
-   "line": "Give-and-take: redox.",
+   "line": "Give-and-take is redox, oxygen moves on,",
    "parts": [
     {
      "from": 0,
@@ -183,267 +232,106 @@
    ],
    "words": [
     {
-     "t": 19.565,
-     "word": "Give-and-take:"
+     "t": 26.4,
+     "word": "Give-and-take"
     },
     {
-     "t": 21.105,
-     "word": "redox."
+     "t": 27.3,
+     "word": "is"
+    },
+    {
+     "t": 27.6,
+     "word": "redox,"
+    },
+    {
+     "t": 28.8,
+     "word": "oxygen"
+    },
+    {
+     "t": 29.7,
+     "word": "moves"
+    },
+    {
+     "t": 30.0,
+     "word": "on,"
     }
    ]
   },
   {
-   "t": 22.826,
-   "end": 27.146,
+   "t": 31.2,
+   "end": 35.7,
+   "section": "verse",
+   "line": "One side gains it, the other side's is gone.",
+   "parts": [],
+   "words": [
+    {
+     "t": 31.2,
+     "word": "One"
+    },
+    {
+     "t": 31.5,
+     "word": "side"
+    },
+    {
+     "t": 31.8,
+     "word": "gains"
+    },
+    {
+     "t": 32.1,
+     "word": "it,"
+    },
+    {
+     "t": 33.3,
+     "word": "the"
+    },
+    {
+     "t": 33.6,
+     "word": "other"
+    },
+    {
+     "t": 34.2,
+     "word": "side's"
+    },
+    {
+     "t": 34.5,
+     "word": "is"
+    },
+    {
+     "t": 34.8,
+     "word": "gone."
+    }
+   ]
+  },
+  {
+   "t": 36.0,
+   "end": 40.5,
    "section": "hook",
    "line": "Join, split, kick out, swap, give-and-take.",
    "parts": [],
    "words": [
     {
-     "t": 22.826,
+     "t": 36.0,
      "word": "Join,"
     },
     {
-     "t": 23.044,
+     "t": 36.9,
      "word": "split,"
     },
     {
-     "t": 23.676,
+     "t": 37.8,
      "word": "kick"
     },
     {
-     "t": 24.009,
+     "t": 38.1,
      "word": "out,"
     },
     {
-     "t": 24.706,
+     "t": 38.7,
      "word": "swap,"
     },
     {
-     "t": 25.576,
+     "t": 39.3,
      "word": "give-and-take."
-    }
-   ]
-  },
-  {
-   "t": 27.596,
-   "end": 44.196,
-   "section": "scene",
-   "line": "Five trays: magnesium joins oxygen (combination), limestone splits (decomposition), iron kicks out copper (displacement), two solutions swap partners and a yellow solid forms (double displacement), copper oxide gives up its oxygen to hydrogen (redox).",
-   "parts": [],
-   "words": [
-    {
-     "t": 27.596,
-     "word": "Five"
-    },
-    {
-     "t": 28.036,
-     "word": "trays:"
-    },
-    {
-     "t": 28.736,
-     "word": "magnesium"
-    },
-    {
-     "t": 29.436,
-     "word": "joins"
-    },
-    {
-     "t": 29.756,
-     "word": "oxygen"
-    },
-    {
-     "t": 30.656,
-     "word": "(combination),"
-    },
-    {
-     "t": 31.536,
-     "word": "limestone"
-    },
-    {
-     "t": 32.116,
-     "word": "splits"
-    },
-    {
-     "t": 33.036,
-     "word": "(decomposition),"
-    },
-    {
-     "t": 33.657,
-     "word": "iron"
-    },
-    {
-     "t": 34.296,
-     "word": "kicks"
-    },
-    {
-     "t": 34.536,
-     "word": "out"
-    },
-    {
-     "t": 35.013,
-     "word": "copper"
-    },
-    {
-     "t": 35.716,
-     "word": "(displacement),"
-    },
-    {
-     "t": 36.356,
-     "word": "two"
-    },
-    {
-     "t": 36.6,
-     "word": "solutions"
-    },
-    {
-     "t": 37.211,
-     "word": "swap"
-    },
-    {
-     "t": 37.517,
-     "word": "partners"
-    },
-    {
-     "t": 38.067,
-     "word": "and"
-    },
-    {
-     "t": 38.311,
-     "word": "a"
-    },
-    {
-     "t": 38.433,
-     "word": "yellow"
-    },
-    {
-     "t": 38.861,
-     "word": "solid"
-    },
-    {
-     "t": 39.228,
-     "word": "forms"
-    },
-    {
-     "t": 39.594,
-     "word": "(double"
-    },
-    {
-     "t": 40.022,
-     "word": "displacement),"
-    },
-    {
-     "t": 40.976,
-     "word": "copper"
-    },
-    {
-     "t": 41.256,
-     "word": "oxide"
-    },
-    {
-     "t": 41.736,
-     "word": "gives"
-    },
-    {
-     "t": 42.036,
-     "word": "up"
-    },
-    {
-     "t": 42.216,
-     "word": "its"
-    },
-    {
-     "t": 42.456,
-     "word": "oxygen"
-    },
-    {
-     "t": 42.636,
-     "word": "to"
-    },
-    {
-     "t": 42.976,
-     "word": "hydrogen"
-    },
-    {
-     "t": 43.716,
-     "word": "(redox)."
-    }
-   ]
-  },
-  {
-   "t": 44.646,
-   "end": 52.806,
-   "section": "explain",
-   "line": "At each bench ask: did things join, split, push one out, swap partners, or pass oxygen along?",
-   "parts": [],
-   "words": [
-    {
-     "t": 44.646,
-     "word": "At"
-    },
-    {
-     "t": 44.883,
-     "word": "each"
-    },
-    {
-     "t": 45.278,
-     "word": "bench"
-    },
-    {
-     "t": 45.752,
-     "word": "ask:"
-    },
-    {
-     "t": 46.068,
-     "word": "did"
-    },
-    {
-     "t": 46.384,
-     "word": "things"
-    },
-    {
-     "t": 46.937,
-     "word": "join,"
-    },
-    {
-     "t": 47.332,
-     "word": "split,"
-    },
-    {
-     "t": 48.006,
-     "word": "push"
-    },
-    {
-     "t": 49.166,
-     "word": "one"
-    },
-    {
-     "t": 49.426,
-     "word": "out,"
-    },
-    {
-     "t": 49.996,
-     "word": "swap"
-    },
-    {
-     "t": 50.406,
-     "word": "partners,"
-    },
-    {
-     "t": 51.296,
-     "word": "or"
-    },
-    {
-     "t": 51.546,
-     "word": "pass"
-    },
-    {
-     "t": 51.906,
-     "word": "oxygen"
-    },
-    {
-     "t": 52.366,
-     "word": "along?"
     }
    ]
   }

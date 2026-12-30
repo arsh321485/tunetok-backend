@@ -1,82 +1,47 @@
 {
- "lyrics": "All Black Rocks Lie Across Fields.\nAll: alluvial, most widespread, northern plains,\nBlack: black soil, regur, cotton; Rocks: red and yellow,\nLie: laterite, heavy rain leaches it,\nAcross: arid; Fields: forest soil.\nAll Black Rocks Lie Across Fields.",
- "duration": 57.482,
+ "lyrics": "All black rocks lie across fields.\nAll: alluvial, the river's gift,\nBlack: black soil, cotton's lift,\nRocks: red and yellow, iron in the grain,\nLie: laterite, leached by rain,\nAcross: arid, sandy and dry,\nFields: forest soil, on hills up high.\nAll black rocks lie across fields.",
+ "duration": 43.3,
+ "bpm": 100,
+ "groove": "pop",
  "marks": [
   {
-   "t": 0.0,
-   "end": 3.93,
-   "section": "place",
-   "line": "Bus stand. Rural route board, soil map.",
-   "parts": [],
-   "words": [
-    {
-     "t": 0.0,
-     "word": "Bus"
-    },
-    {
-     "t": 0.28,
-     "word": "stand."
-    },
-    {
-     "t": 1.33,
-     "word": "Rural"
-    },
-    {
-     "t": 1.86,
-     "word": "route"
-    },
-    {
-     "t": 2.18,
-     "word": "board,"
-    },
-    {
-     "t": 3.02,
-     "word": "soil"
-    },
-    {
-     "t": 3.52,
-     "word": "map."
-    }
-   ]
-  },
-  {
-   "t": 4.565,
-   "end": 8.065,
+   "t": 2.4,
+   "end": 6.9,
    "section": "hook",
-   "line": "All Black Rocks Lie Across Fields.",
+   "line": "All black rocks lie across fields.",
    "parts": [],
    "words": [
     {
-     "t": 4.565,
+     "t": 2.4,
      "word": "All"
     },
     {
-     "t": 5.025,
-     "word": "Black"
+     "t": 3.0,
+     "word": "black"
     },
     {
-     "t": 5.405,
-     "word": "Rocks"
+     "t": 3.6,
+     "word": "rocks"
     },
     {
-     "t": 5.985,
-     "word": "Lie"
+     "t": 4.2,
+     "word": "lie"
     },
     {
-     "t": 6.765,
-     "word": "Across"
+     "t": 4.8,
+     "word": "across"
     },
     {
-     "t": 7.425,
-     "word": "Fields."
+     "t": 6.0,
+     "word": "fields."
     }
    ]
   },
   {
-   "t": 9.13,
-   "end": 13.84,
+   "t": 7.2,
+   "end": 11.7,
    "section": "verse",
-   "line": "All: alluvial, most widespread, northern plains,",
+   "line": "All: alluvial, the river's gift,",
    "parts": [
     {
      "from": 0,
@@ -87,45 +52,71 @@
    ],
    "words": [
     {
-     "t": 9.13,
+     "t": 7.2,
      "word": "All:"
     },
     {
-     "t": 9.82,
+     "t": 8.1,
      "word": "alluvial,"
     },
     {
-     "t": 10.65,
-     "word": "most"
+     "t": 9.9,
+     "word": "the"
     },
     {
-     "t": 11.51,
-     "word": "widespread,"
+     "t": 10.2,
+     "word": "river's"
     },
     {
-     "t": 12.65,
-     "word": "northern"
-    },
-    {
-     "t": 13.19,
-     "word": "plains,"
+     "t": 10.8,
+     "word": "gift,"
     }
    ]
   },
   {
-   "t": 14.348,
-   "end": 20.898,
+   "t": 12.0,
+   "end": 16.5,
    "section": "verse",
-   "line": "Black: black soil, regur, cotton; Rocks: red and yellow,",
+   "line": "Black: black soil, cotton's lift,",
    "parts": [
     {
      "from": 0,
      "pairs": [
       1
      ]
+    }
+   ],
+   "words": [
+    {
+     "t": 12.0,
+     "word": "Black:"
     },
     {
-     "from": 5,
+     "t": 12.9,
+     "word": "black"
+    },
+    {
+     "t": 13.5,
+     "word": "soil,"
+    },
+    {
+     "t": 14.4,
+     "word": "cotton's"
+    },
+    {
+     "t": 15.6,
+     "word": "lift,"
+    }
+   ]
+  },
+  {
+   "t": 16.8,
+   "end": 21.3,
+   "section": "verse",
+   "line": "Rocks: red and yellow, iron in the grain,",
+   "parts": [
+    {
+     "from": 0,
      "pairs": [
       2
      ]
@@ -133,48 +124,44 @@
    ],
    "words": [
     {
-     "t": 14.348,
-     "word": "Black:"
-    },
-    {
-     "t": 15.328,
-     "word": "black"
-    },
-    {
-     "t": 15.928,
-     "word": "soil,"
-    },
-    {
-     "t": 16.718,
-     "word": "regur,"
-    },
-    {
-     "t": 17.698,
-     "word": "cotton;"
-    },
-    {
-     "t": 18.738,
+     "t": 16.8,
      "word": "Rocks:"
     },
     {
-     "t": 19.668,
+     "t": 17.7,
      "word": "red"
     },
     {
-     "t": 20.068,
+     "t": 18.0,
      "word": "and"
     },
     {
-     "t": 20.528,
+     "t": 18.3,
      "word": "yellow,"
+    },
+    {
+     "t": 19.5,
+     "word": "iron"
+    },
+    {
+     "t": 20.1,
+     "word": "in"
+    },
+    {
+     "t": 20.4,
+     "word": "the"
+    },
+    {
+     "t": 20.7,
+     "word": "grain,"
     }
    ]
   },
   {
-   "t": 21.522,
-   "end": 25.692,
+   "t": 21.6,
+   "end": 26.1,
    "section": "verse",
-   "line": "Lie: laterite, heavy rain leaches it,",
+   "line": "Lie: laterite, leached by rain,",
    "parts": [
     {
      "from": 0,
@@ -185,45 +172,71 @@
    ],
    "words": [
     {
-     "t": 21.522,
+     "t": 21.6,
      "word": "Lie:"
     },
     {
-     "t": 22.772,
+     "t": 22.5,
      "word": "laterite,"
     },
     {
-     "t": 24.042,
-     "word": "heavy"
+     "t": 24.6,
+     "word": "leached"
     },
     {
-     "t": 24.442,
-     "word": "rain"
+     "t": 24.9,
+     "word": "by"
     },
     {
-     "t": 24.902,
-     "word": "leaches"
-    },
-    {
-     "t": 25.322,
-     "word": "it,"
+     "t": 25.2,
+     "word": "rain,"
     }
    ]
   },
   {
-   "t": 26.087,
-   "end": 30.157,
+   "t": 26.4,
+   "end": 30.9,
    "section": "verse",
-   "line": "Across: arid; Fields: forest soil.",
+   "line": "Across: arid, sandy and dry,",
    "parts": [
     {
      "from": 0,
      "pairs": [
       4
      ]
+    }
+   ],
+   "words": [
+    {
+     "t": 26.4,
+     "word": "Across:"
     },
     {
-     "from": 2,
+     "t": 27.9,
+     "word": "arid,"
+    },
+    {
+     "t": 29.1,
+     "word": "sandy"
+    },
+    {
+     "t": 29.7,
+     "word": "and"
+    },
+    {
+     "t": 30.0,
+     "word": "dry,"
+    }
+   ]
+  },
+  {
+   "t": 31.2,
+   "end": 35.7,
+   "section": "verse",
+   "line": "Fields: forest soil, on hills up high.",
+   "parts": [
+    {
+     "from": 0,
      "pairs": [
       5
      ]
@@ -231,260 +244,65 @@
    ],
    "words": [
     {
-     "t": 26.087,
-     "word": "Across:"
-    },
-    {
-     "t": 27.087,
-     "word": "arid;"
-    },
-    {
-     "t": 28.267,
+     "t": 31.2,
      "word": "Fields:"
     },
     {
-     "t": 29.167,
+     "t": 32.1,
      "word": "forest"
     },
     {
-     "t": 29.687,
-     "word": "soil."
+     "t": 33.0,
+     "word": "soil,"
+    },
+    {
+     "t": 33.9,
+     "word": "on"
+    },
+    {
+     "t": 34.2,
+     "word": "hills"
+    },
+    {
+     "t": 34.5,
+     "word": "up"
+    },
+    {
+     "t": 34.8,
+     "word": "high."
     }
    ]
   },
   {
-   "t": 30.652,
-   "end": 34.152,
+   "t": 36.0,
+   "end": 40.5,
    "section": "hook",
-   "line": "All Black Rocks Lie Across Fields.",
+   "line": "All black rocks lie across fields.",
    "parts": [],
    "words": [
     {
-     "t": 30.652,
+     "t": 36.0,
      "word": "All"
     },
     {
-     "t": 31.112,
-     "word": "Black"
-    },
-    {
-     "t": 31.492,
-     "word": "Rocks"
-    },
-    {
-     "t": 32.072,
-     "word": "Lie"
-    },
-    {
-     "t": 32.852,
-     "word": "Across"
-    },
-    {
-     "t": 33.512,
-     "word": "Fields."
-    }
-   ]
-  },
-  {
-   "t": 34.602,
-   "end": 44.362,
-   "section": "scene",
-   "line": "Soil zones along each route: alluvial (river plains), black (cotton), red and yellow, laterite, arid, forest.",
-   "parts": [],
-   "words": [
-    {
-     "t": 34.602,
-     "word": "Soil"
-    },
-    {
-     "t": 35.262,
-     "word": "zones"
-    },
-    {
-     "t": 35.622,
-     "word": "along"
-    },
-    {
-     "t": 36.022,
-     "word": "each"
-    },
-    {
-     "t": 36.462,
-     "word": "route:"
-    },
-    {
-     "t": 37.252,
-     "word": "alluvial"
-    },
-    {
-     "t": 38.282,
-     "word": "(river"
-    },
-    {
-     "t": 38.522,
-     "word": "plains),"
-    },
-    {
-     "t": 39.492,
+     "t": 36.6,
      "word": "black"
     },
     {
-     "t": 40.076,
-     "word": "(cotton),"
-    },
-    {
-     "t": 40.902,
-     "word": "red"
-    },
-    {
-     "t": 41.202,
-     "word": "and"
-    },
-    {
-     "t": 41.422,
-     "word": "yellow,"
-    },
-    {
-     "t": 42.052,
-     "word": "laterite,"
-    },
-    {
-     "t": 42.464,
-     "word": "arid,"
-    },
-    {
-     "t": 43.042,
-     "word": "forest."
-    }
-   ]
-  },
-  {
-   "t": 44.812,
-   "end": 48.762,
-   "section": "scene",
-   "line": "In the photos, black rocks lie across fields.",
-   "parts": [],
-   "words": [
-    {
-     "t": 44.812,
-     "word": "In"
-    },
-    {
-     "t": 45.012,
-     "word": "the"
-    },
-    {
-     "t": 45.232,
-     "word": "photos,"
-    },
-    {
-     "t": 46.132,
-     "word": "black"
-    },
-    {
-     "t": 46.632,
+     "t": 37.2,
      "word": "rocks"
     },
     {
-     "t": 47.052,
+     "t": 37.8,
      "word": "lie"
     },
     {
-     "t": 47.652,
+     "t": 38.4,
      "word": "across"
     },
     {
-     "t": 48.192,
+     "t": 39.6,
      "word": "fields."
-    }
-   ]
-  },
-  {
-   "t": 49.212,
-   "end": 56.682,
-   "section": "explain",
-   "line": "The soil map shows each soil coming from its rock, rainfall and climate, which is why it suits certain crops.",
-   "parts": [],
-   "words": [
-    {
-     "t": 49.212,
-     "word": "The"
-    },
-    {
-     "t": 49.492,
-     "word": "soil"
-    },
-    {
-     "t": 49.772,
-     "word": "map"
-    },
-    {
-     "t": 50.112,
-     "word": "shows"
-    },
-    {
-     "t": 50.672,
-     "word": "each"
-    },
-    {
-     "t": 51.132,
-     "word": "soil"
-    },
-    {
-     "t": 51.512,
-     "word": "coming"
-    },
-    {
-     "t": 51.952,
-     "word": "from"
-    },
-    {
-     "t": 52.172,
-     "word": "its"
-    },
-    {
-     "t": 52.472,
-     "word": "rock,"
-    },
-    {
-     "t": 53.082,
-     "word": "rainfall"
-    },
-    {
-     "t": 53.612,
-     "word": "and"
-    },
-    {
-     "t": 53.912,
-     "word": "climate,"
-    },
-    {
-     "t": 54.822,
-     "word": "which"
-    },
-    {
-     "t": 54.992,
-     "word": "is"
-    },
-    {
-     "t": 55.252,
-     "word": "why"
-    },
-    {
-     "t": 55.392,
-     "word": "it"
-    },
-    {
-     "t": 55.672,
-     "word": "suits"
-    },
-    {
-     "t": 55.812,
-     "word": "certain"
-    },
-    {
-     "t": 56.212,
-     "word": "crops."
     }
    ]
   }

@@ -1,66 +1,43 @@
 {
- "lyrics": "Will Grandpa please bake bread?\nWill: washing soda, ten waters,\nGrandpa: gypsum, two waters,\nPlease: plaster of Paris, half a water,\nBake: baking soda; bread: bleaching powder.\nWill Grandpa please bake bread?",
- "duration": 48.21,
+ "lyrics": "Will Grandpa please bake bread?\nWill: washing soda, ten waters inside,\nGrandpa: gypsum, with two to hide,\nPlease: plaster of Paris, only a half,\nBake: baking soda, the baker's craft,\nBread: bleaching powder, keeps water clean,\nFive useful salts, now you have seen.\nWill Grandpa please bake bread?",
+ "duration": 47.833,
+ "bpm": 90,
+ "groove": "hiphop",
  "marks": [
   {
-   "t": 0.0,
-   "end": 2.63,
-   "section": "place",
-   "line": "School. Store cupboard jars.",
-   "parts": [],
-   "words": [
-    {
-     "t": 0.0,
-     "word": "School."
-    },
-    {
-     "t": 0.682,
-     "word": "Store"
-    },
-    {
-     "t": 1.266,
-     "word": "cupboard"
-    },
-    {
-     "t": 2.143,
-     "word": "jars."
-    }
-   ]
-  },
-  {
-   "t": 3.261,
-   "end": 5.691,
+   "t": 2.667,
+   "end": 7.667,
    "section": "hook",
    "line": "Will Grandpa please bake bread?",
    "parts": [],
    "words": [
     {
-     "t": 3.261,
+     "t": 2.667,
      "word": "Will"
     },
     {
-     "t": 3.681,
+     "t": 3.667,
      "word": "Grandpa"
     },
     {
-     "t": 4.361,
+     "t": 5.0,
      "word": "please"
     },
     {
-     "t": 4.901,
+     "t": 5.667,
      "word": "bake"
     },
     {
-     "t": 5.281,
+     "t": 6.333,
      "word": "bread?"
     }
    ]
   },
   {
-   "t": 6.522,
-   "end": 10.202,
+   "t": 8.0,
+   "end": 13.0,
    "section": "verse",
-   "line": "Will: washing soda, ten waters,",
+   "line": "Will: washing soda, ten waters inside,",
    "parts": [
     {
      "from": 0,
@@ -71,32 +48,36 @@
    ],
    "words": [
     {
-     "t": 6.522,
+     "t": 8.0,
      "word": "Will:"
     },
     {
-     "t": 7.062,
+     "t": 9.0,
      "word": "washing"
     },
     {
-     "t": 7.902,
+     "t": 9.667,
      "word": "soda,"
     },
     {
-     "t": 8.912,
+     "t": 11.0,
      "word": "ten"
     },
     {
-     "t": 9.622,
-     "word": "waters,"
+     "t": 11.333,
+     "word": "waters"
+    },
+    {
+     "t": 12.0,
+     "word": "inside,"
     }
    ]
   },
   {
-   "t": 10.435,
-   "end": 13.605,
+   "t": 13.333,
+   "end": 18.333,
    "section": "verse",
-   "line": "Grandpa: gypsum, two waters,",
+   "line": "Grandpa: gypsum, with two to hide,",
    "parts": [
     {
      "from": 0,
@@ -107,28 +88,36 @@
    ],
    "words": [
     {
-     "t": 10.435,
+     "t": 13.333,
      "word": "Grandpa:"
     },
     {
-     "t": 11.565,
+     "t": 15.0,
      "word": "gypsum,"
     },
     {
-     "t": 12.655,
+     "t": 16.333,
+     "word": "with"
+    },
+    {
+     "t": 16.667,
      "word": "two"
     },
     {
-     "t": 13.015,
-     "word": "waters,"
+     "t": 17.0,
+     "word": "to"
+    },
+    {
+     "t": 17.333,
+     "word": "hide,"
     }
    ]
   },
   {
-   "t": 14.348,
-   "end": 18.348,
+   "t": 18.667,
+   "end": 23.667,
    "section": "verse",
-   "line": "Please: plaster of Paris, half a water,",
+   "line": "Please: plaster of Paris, only a half,",
    "parts": [
     {
      "from": 0,
@@ -139,49 +128,83 @@
    ],
    "words": [
     {
-     "t": 14.348,
+     "t": 18.667,
      "word": "Please:"
     },
     {
-     "t": 15.708,
+     "t": 19.667,
      "word": "plaster"
     },
     {
-     "t": 16.208,
+     "t": 20.333,
      "word": "of"
     },
     {
-     "t": 16.468,
+     "t": 20.667,
      "word": "Paris,"
     },
     {
-     "t": 17.528,
-     "word": "half"
+     "t": 22.0,
+     "word": "only"
     },
     {
-     "t": 17.868,
+     "t": 22.667,
      "word": "a"
     },
     {
-     "t": 18.048,
-     "word": "water,"
+     "t": 23.0,
+     "word": "half,"
     }
    ]
   },
   {
-   "t": 18.913,
-   "end": 23.063,
+   "t": 24.0,
+   "end": 29.0,
    "section": "verse",
-   "line": "Bake: baking soda; bread: bleaching powder.",
+   "line": "Bake: baking soda, the baker's craft,",
    "parts": [
     {
      "from": 0,
      "pairs": [
       3
      ]
+    }
+   ],
+   "words": [
+    {
+     "t": 24.0,
+     "word": "Bake:"
     },
     {
-     "from": 3,
+     "t": 25.0,
+     "word": "baking"
+    },
+    {
+     "t": 25.667,
+     "word": "soda,"
+    },
+    {
+     "t": 27.0,
+     "word": "the"
+    },
+    {
+     "t": 27.333,
+     "word": "baker's"
+    },
+    {
+     "t": 28.0,
+     "word": "craft,"
+    }
+   ]
+  },
+  {
+   "t": 29.333,
+   "end": 34.333,
+   "section": "verse",
+   "line": "Bread: bleaching powder, keeps water clean,",
+   "parts": [
+    {
+     "from": 0,
      "pairs": [
       4
      ]
@@ -189,216 +212,94 @@
    ],
    "words": [
     {
-     "t": 18.913,
-     "word": "Bake:"
+     "t": 29.333,
+     "word": "Bread:"
     },
     {
-     "t": 19.613,
-     "word": "baking"
-    },
-    {
-     "t": 20.133,
-     "word": "soda;"
-    },
-    {
-     "t": 20.797,
-     "word": "bread:"
-    },
-    {
-     "t": 22.023,
+     "t": 30.333,
      "word": "bleaching"
     },
     {
-     "t": 22.573,
-     "word": "powder."
+     "t": 31.0,
+     "word": "powder,"
+    },
+    {
+     "t": 32.333,
+     "word": "keeps"
+    },
+    {
+     "t": 32.667,
+     "word": "water"
+    },
+    {
+     "t": 33.333,
+     "word": "clean,"
     }
    ]
   },
   {
-   "t": 24.13,
-   "end": 26.56,
+   "t": 34.667,
+   "end": 39.667,
+   "section": "verse",
+   "line": "Five useful salts, now you have seen.",
+   "parts": [],
+   "words": [
+    {
+     "t": 34.667,
+     "word": "Five"
+    },
+    {
+     "t": 35.333,
+     "word": "useful"
+    },
+    {
+     "t": 36.667,
+     "word": "salts,"
+    },
+    {
+     "t": 37.667,
+     "word": "now"
+    },
+    {
+     "t": 38.0,
+     "word": "you"
+    },
+    {
+     "t": 38.333,
+     "word": "have"
+    },
+    {
+     "t": 38.667,
+     "word": "seen."
+    }
+   ]
+  },
+  {
+   "t": 40.0,
+   "end": 45.0,
    "section": "hook",
    "line": "Will Grandpa please bake bread?",
    "parts": [],
    "words": [
     {
-     "t": 24.13,
+     "t": 40.0,
      "word": "Will"
     },
     {
-     "t": 24.55,
+     "t": 41.0,
      "word": "Grandpa"
     },
     {
-     "t": 25.23,
+     "t": 42.333,
      "word": "please"
     },
     {
-     "t": 25.77,
+     "t": 43.0,
      "word": "bake"
     },
     {
-     "t": 26.15,
+     "t": 43.667,
      "word": "bread?"
-    }
-   ]
-  },
-  {
-   "t": 27.01,
-   "end": 37.71,
-   "section": "scene",
-   "line": "Washing soda (10 H₂O), gypsum (2 H₂O), plaster of Paris (½ H₂O), baking soda, bleaching powder.",
-   "parts": [],
-   "words": [
-    {
-     "t": 27.01,
-     "word": "Washing"
-    },
-    {
-     "t": 27.55,
-     "word": "soda"
-    },
-    {
-     "t": 28.39,
-     "word": "(10"
-    },
-    {
-     "t": 28.89,
-     "word": "H₂O),"
-    },
-    {
-     "t": 30.35,
-     "word": "gypsum"
-    },
-    {
-     "t": 31.13,
-     "word": "(2"
-    },
-    {
-     "t": 31.575,
-     "word": "H₂O),"
-    },
-    {
-     "t": 32.243,
-     "word": "plaster"
-    },
-    {
-     "t": 33.134,
-     "word": "of"
-    },
-    {
-     "t": 33.468,
-     "word": "Paris"
-    },
-    {
-     "t": 34.136,
-     "word": "(½"
-    },
-    {
-     "t": 34.692,
-     "word": "H₂O),"
-    },
-    {
-     "t": 35.82,
-     "word": "baking"
-    },
-    {
-     "t": 36.23,
-     "word": "soda,"
-    },
-    {
-     "t": 36.541,
-     "word": "bleaching"
-    },
-    {
-     "t": 37.31,
-     "word": "powder."
-    }
-   ]
-  },
-  {
-   "t": 38.16,
-   "end": 41.48,
-   "section": "scene",
-   "line": "Grandpa bakes bread beside the jars.",
-   "parts": [],
-   "words": [
-    {
-     "t": 38.16,
-     "word": "Grandpa"
-    },
-    {
-     "t": 38.8,
-     "word": "bakes"
-    },
-    {
-     "t": 39.34,
-     "word": "bread"
-    },
-    {
-     "t": 39.8,
-     "word": "beside"
-    },
-    {
-     "t": 40.62,
-     "word": "the"
-    },
-    {
-     "t": 40.9,
-     "word": "jars."
-    }
-   ]
-  },
-  {
-   "t": 41.93,
-   "end": 47.41,
-   "section": "explain",
-   "line": "Each jar's formula counts the water molecules locked inside its crystals.",
-   "parts": [],
-   "words": [
-    {
-     "t": 41.93,
-     "word": "Each"
-    },
-    {
-     "t": 42.39,
-     "word": "jar's"
-    },
-    {
-     "t": 43.203,
-     "word": "formula"
-    },
-    {
-     "t": 43.43,
-     "word": "counts"
-    },
-    {
-     "t": 43.91,
-     "word": "the"
-    },
-    {
-     "t": 44.21,
-     "word": "water"
-    },
-    {
-     "t": 44.49,
-     "word": "molecules"
-    },
-    {
-     "t": 45.13,
-     "word": "locked"
-    },
-    {
-     "t": 45.93,
-     "word": "inside"
-    },
-    {
-     "t": 46.57,
-     "word": "its"
-    },
-    {
-     "t": 46.85,
-     "word": "crystals."
     }
    ]
   }

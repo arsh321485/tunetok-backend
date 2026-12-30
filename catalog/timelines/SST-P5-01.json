@@ -1,66 +1,43 @@
 {
- "lyrics": "A gentle island draws friends.\nA: accountable government,\nGentle: growth,\nIsland: inequality reduced,\nDraws: diversity accommodated,\nFriends: freedom and dignity.\nA gentle island draws friends.",
- "duration": 53.665,
+ "lyrics": "A gentle island draws friends.\nA: accountable rulers, answering all,\nGentle: growth of the economy, large and small,\nIsland: inequality cut down,\nDraws: diversity, room in every town,\nFriends: freedom and dignity for each one,\nThat's how a democracy's judged when it's done.\nA gentle island draws friends.",
+ "duration": 51.071,
+ "bpm": 84,
+ "groove": "lofi",
  "marks": [
   {
-   "t": 0.0,
-   "end": 3.29,
-   "section": "place",
-   "line": "University campus. Convocation hall.",
-   "parts": [],
-   "words": [
-    {
-     "t": 0.0,
-     "word": "University"
-    },
-    {
-     "t": 0.82,
-     "word": "campus."
-    },
-    {
-     "t": 2.14,
-     "word": "Convocation"
-    },
-    {
-     "t": 2.96,
-     "word": "hall."
-    }
-   ]
-  },
-  {
-   "t": 3.913,
-   "end": 8.373,
+   "t": 2.857,
+   "end": 8.214,
    "section": "hook",
    "line": "A gentle island draws friends.",
    "parts": [],
    "words": [
     {
-     "t": 3.913,
+     "t": 2.857,
      "word": "A"
     },
     {
-     "t": 4.233,
+     "t": 3.571,
      "word": "gentle"
     },
     {
-     "t": 4.653,
+     "t": 5.0,
      "word": "island"
     },
     {
-     "t": 5.213,
+     "t": 6.429,
      "word": "draws"
     },
     {
-     "t": 6.113,
+     "t": 7.143,
      "word": "friends."
     }
    ]
   },
   {
-   "t": 9.13,
-   "end": 11.22,
+   "t": 8.571,
+   "end": 13.929,
    "section": "verse",
-   "line": "A: accountable government,",
+   "line": "A: accountable rulers, answering all,",
    "parts": [
     {
      "from": 0,
@@ -71,24 +48,32 @@
    ],
    "words": [
     {
-     "t": 9.13,
+     "t": 8.571,
      "word": "A:"
     },
     {
-     "t": 9.85,
+     "t": 9.643,
      "word": "accountable"
     },
     {
-     "t": 10.63,
-     "word": "government,"
+     "t": 11.071,
+     "word": "rulers,"
+    },
+    {
+     "t": 12.143,
+     "word": "answering"
+    },
+    {
+     "t": 13.214,
+     "word": "all,"
     }
    ]
   },
   {
-   "t": 11.739,
-   "end": 13.679,
+   "t": 14.286,
+   "end": 19.643,
    "section": "verse",
-   "line": "Gentle: growth,",
+   "line": "Gentle: growth of the economy, large and small,",
    "parts": [
     {
      "from": 0,
@@ -99,20 +84,44 @@
    ],
    "words": [
     {
-     "t": 11.739,
+     "t": 14.286,
      "word": "Gentle:"
     },
     {
-     "t": 12.499,
-     "word": "growth,"
+     "t": 15.357,
+     "word": "growth"
+    },
+    {
+     "t": 15.714,
+     "word": "of"
+    },
+    {
+     "t": 16.071,
+     "word": "the"
+    },
+    {
+     "t": 16.429,
+     "word": "economy,"
+    },
+    {
+     "t": 18.214,
+     "word": "large"
+    },
+    {
+     "t": 18.571,
+     "word": "and"
+    },
+    {
+     "t": 18.929,
+     "word": "small,"
     }
    ]
   },
   {
-   "t": 14.348,
-   "end": 17.168,
+   "t": 20.0,
+   "end": 25.357,
    "section": "verse",
-   "line": "Island: inequality reduced,",
+   "line": "Island: inequality cut down,",
    "parts": [
     {
      "from": 0,
@@ -123,24 +132,28 @@
    ],
    "words": [
     {
-     "t": 14.348,
+     "t": 20.0,
      "word": "Island:"
     },
     {
-     "t": 15.298,
+     "t": 21.786,
      "word": "inequality"
     },
     {
-     "t": 16.088,
-     "word": "reduced,"
+     "t": 23.571,
+     "word": "cut"
+    },
+    {
+     "t": 23.929,
+     "word": "down,"
     }
    ]
   },
   {
-   "t": 17.609,
-   "end": 20.769,
+   "t": 25.714,
+   "end": 31.071,
    "section": "verse",
-   "line": "Draws: diversity accommodated,",
+   "line": "Draws: diversity, room in every town,",
    "parts": [
     {
      "from": 0,
@@ -151,24 +164,36 @@
    ],
    "words": [
     {
-     "t": 17.609,
+     "t": 25.714,
      "word": "Draws:"
     },
     {
-     "t": 18.469,
-     "word": "diversity"
+     "t": 26.786,
+     "word": "diversity,"
     },
     {
-     "t": 19.809,
-     "word": "accommodated,"
+     "t": 28.571,
+     "word": "room"
+    },
+    {
+     "t": 28.929,
+     "word": "in"
+    },
+    {
+     "t": 29.286,
+     "word": "every"
+    },
+    {
+     "t": 30.357,
+     "word": "town,"
     }
    ]
   },
   {
-   "t": 21.522,
-   "end": 24.472,
+   "t": 31.429,
+   "end": 36.786,
    "section": "verse",
-   "line": "Friends: freedom and dignity.",
+   "line": "Friends: freedom and dignity for each one,",
    "parts": [
     {
      "from": 0,
@@ -179,216 +204,102 @@
    ],
    "words": [
     {
-     "t": 21.522,
+     "t": 31.429,
      "word": "Friends:"
     },
     {
-     "t": 22.199,
+     "t": 32.857,
      "word": "freedom"
     },
     {
-     "t": 23.222,
+     "t": 33.571,
      "word": "and"
     },
     {
-     "t": 24.022,
-     "word": "dignity."
+     "t": 33.929,
+     "word": "dignity"
+    },
+    {
+     "t": 35.0,
+     "word": "for"
+    },
+    {
+     "t": 35.357,
+     "word": "each"
+    },
+    {
+     "t": 35.714,
+     "word": "one,"
     }
    ]
   },
   {
-   "t": 25.435,
-   "end": 29.895,
+   "t": 37.143,
+   "end": 42.5,
+   "section": "verse",
+   "line": "That's how a democracy's judged when it's done.",
+   "parts": [],
+   "words": [
+    {
+     "t": 37.143,
+     "word": "That's"
+    },
+    {
+     "t": 37.5,
+     "word": "how"
+    },
+    {
+     "t": 37.857,
+     "word": "a"
+    },
+    {
+     "t": 38.214,
+     "word": "democracy's"
+    },
+    {
+     "t": 39.643,
+     "word": "judged"
+    },
+    {
+     "t": 40.0,
+     "word": "when"
+    },
+    {
+     "t": 40.357,
+     "word": "it's"
+    },
+    {
+     "t": 40.714,
+     "word": "done."
+    }
+   ]
+  },
+  {
+   "t": 42.857,
+   "end": 48.214,
    "section": "hook",
    "line": "A gentle island draws friends.",
    "parts": [],
    "words": [
     {
-     "t": 25.435,
+     "t": 42.857,
      "word": "A"
     },
     {
-     "t": 25.755,
+     "t": 43.571,
      "word": "gentle"
     },
     {
-     "t": 26.175,
+     "t": 45.0,
      "word": "island"
     },
     {
-     "t": 26.735,
+     "t": 46.429,
      "word": "draws"
     },
     {
-     "t": 27.635,
+     "t": 47.143,
      "word": "friends."
-    }
-   ]
-  },
-  {
-   "t": 30.345,
-   "end": 39.505,
-   "section": "scene",
-   "line": "Banners: accountable government, economic growth, less inequality, diversity accommodated, freedom and dignity.",
-   "parts": [],
-   "words": [
-    {
-     "t": 30.345,
-     "word": "Banners:"
-    },
-    {
-     "t": 31.027,
-     "word": "accountable"
-    },
-    {
-     "t": 32.051,
-     "word": "government,"
-    },
-    {
-     "t": 32.99,
-     "word": "economic"
-    },
-    {
-     "t": 33.758,
-     "word": "growth,"
-    },
-    {
-     "t": 34.725,
-     "word": "less"
-    },
-    {
-     "t": 35.165,
-     "word": "inequality,"
-    },
-    {
-     "t": 35.871,
-     "word": "diversity"
-    },
-    {
-     "t": 37.045,
-     "word": "accommodated,"
-    },
-    {
-     "t": 38.165,
-     "word": "freedom"
-    },
-    {
-     "t": 38.625,
-     "word": "and"
-    },
-    {
-     "t": 39.145,
-     "word": "dignity."
-    }
-   ]
-  },
-  {
-   "t": 39.955,
-   "end": 44.425,
-   "section": "scene",
-   "line": "A gentle island scene draws friends on the backdrop.",
-   "parts": [],
-   "words": [
-    {
-     "t": 39.955,
-     "word": "A"
-    },
-    {
-     "t": 40.275,
-     "word": "gentle"
-    },
-    {
-     "t": 40.795,
-     "word": "island"
-    },
-    {
-     "t": 41.395,
-     "word": "scene"
-    },
-    {
-     "t": 41.935,
-     "word": "draws"
-    },
-    {
-     "t": 42.755,
-     "word": "friends"
-    },
-    {
-     "t": 43.335,
-     "word": "on"
-    },
-    {
-     "t": 43.655,
-     "word": "the"
-    },
-    {
-     "t": 43.775,
-     "word": "backdrop."
-    }
-   ]
-  },
-  {
-   "t": 44.875,
-   "end": 52.865,
-   "section": "explain",
-   "line": "The banners judge a democracy by accountability, growth, less inequality, accepting differences, and dignity.",
-   "parts": [],
-   "words": [
-    {
-     "t": 44.875,
-     "word": "The"
-    },
-    {
-     "t": 45.135,
-     "word": "banners"
-    },
-    {
-     "t": 45.535,
-     "word": "judge"
-    },
-    {
-     "t": 46.075,
-     "word": "a"
-    },
-    {
-     "t": 46.275,
-     "word": "democracy"
-    },
-    {
-     "t": 46.795,
-     "word": "by"
-    },
-    {
-     "t": 47.195,
-     "word": "accountability,"
-    },
-    {
-     "t": 48.085,
-     "word": "growth,"
-    },
-    {
-     "t": 49.175,
-     "word": "less"
-    },
-    {
-     "t": 49.555,
-     "word": "inequality,"
-    },
-    {
-     "t": 50.505,
-     "word": "accepting"
-    },
-    {
-     "t": 51.135,
-     "word": "differences,"
-    },
-    {
-     "t": 52.115,
-     "word": "and"
-    },
-    {
-     "t": 52.535,
-     "word": "dignity."
     }
    ]
   }

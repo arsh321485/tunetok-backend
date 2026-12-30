@@ -1,16 +1,13 @@
-"""Read every sheet of Rule.xlsx and work out which hook word each lyric line decodes."""
+"""Read every tab of the memory palaces workbook and work out which hook word each lyric line decodes."""
 
 import re
 from pathlib import Path
 
 import openpyxl
-from django.conf import settings
 
-SHEET = Path(settings.BASE_DIR) / "media/syllabus/06-Class-10/Rule.xlsx"
+SHEET = Path(__file__).parents[1] / "media/syllabus/06-Class-10/Class 10 memory palaces - all in one.xlsx"
 
 STOP = {"a", "an", "the", "and", "of", "in", "on", "to", "is", "it", "or", "i", "my", "me", "for", "with", "by"}
-CODE = re.compile(r"(?:(SCI|SST)-)?([A-Z]?\d+)-(\d+)")
-STEP = re.compile(r"\s*(.+?)\s*\(([^()]*\d+-\d+[^()]*)\)\s*$")
 
 
 def words_of(text):
@@ -49,16 +46,23 @@ def decode_pairs(decode_key):
     return pairs
 
 
+def _stem(word):
+    return word[:-1] if len(word) > 3 and word.endswith("s") else word
+
+
 def _matches(pairs, cue_words):
-    found = []
+    """Pairs whose cue is in these words. A cue that only shares a word gives way to a better match."""
+    heard = {_stem(word) for word in cue_words}
+    scores = {}
     for index, pair in enumerate(pairs):
-        wanted = words_of(pair["cue"])
-        if not wanted:
-            continue
-        shared = set(wanted) & set(cue_words)
-        if set(wanted) <= set(cue_words) or shared - STOP:
-            found.append(index)
-    return found
+        wanted = {_stem(word) for word in words_of(pair["cue"])}
+        shared = wanted & heard
+        if wanted <= STOP and cue_words[0] not in words_of(pair["cue"]):
+            continue  # A cue such as "A" or "In" only counts as the first word.
+        if wanted and (wanted == shared or shared - STOP):
+            scores[index] = len(shared) / len(wanted)
+    best = max(scores.values(), default=0)
+    return [index for index, score in scores.items() if score == best]
 
 
 def line_marks(lyrics, pairs):
@@ -96,69 +100,40 @@ def hook_tokens(pairs, hook_line):
     return pairs
 
 
-def _codes(text):
-    """"SST-H2-01 to H2-05" and "SST-H5-01, H5-02" as full IDs."""
-    prefix, codes = "", []
-    for chunk in text.split(","):
-        ends = []
-        for found in CODE.finditer(chunk):
-            prefix = found.group(1) or prefix
-            ends.append((found.group(2), int(found.group(3))))
-        if " to " in chunk and len(ends) == 2 and ends[0][0] == ends[1][0]:
-            ends = [(ends[0][0], n) for n in range(ends[0][1], ends[1][1] + 1)]
-        codes += [f"{prefix}-{unit}-{n:02d}" for unit, n in ends]
-    return codes
-
-
-def route_stops(route):
-    """{ID: (wing, station, order)} from a "Palaces" route."""
-    stops, wing, order = {}, "", 0
-    for piece in re.split(r"→|\.\s+(?=[A-Z][a-z]+ wing:)", route):
-        found = STEP.match(piece.strip().rstrip("."))
-        if not found:
-            raise ValueError(f"Cannot read route step: {piece!r}")
-        name = found.group(1)
-        head = re.match(r"([A-Z][a-z]+ wing):\s*(.+)", name)
-        if head:
-            wing, name = head.groups()
-        for code in _codes(found.group(2)):
-            order += 1
-            stops[code] = (wing, name, order)
-    return stops
-
-
 def _table(sheet):
     rows = [[str(c).strip() if c is not None else "" for c in r] for r in sheet.iter_rows(values_only=True)]
     return [dict(zip(rows[0], row)) for row in rows[1:] if row[0] and row[0] != "Total"]
 
 
+def _wing(row):
+    """The campus has a History wing and a Politics wing, and a walk never mixes them."""
+    if row["Memory palace"] != "University campus":
+        return ""
+    return "History wing" if row["Chapter"].startswith("History") else "Politics wing"
+
+
 def load_book(path=SHEET):
-    book = openpyxl.load_workbook(path)
-    rules = [str(row[0]).strip() for row in book["Rule"].iter_rows(values_only=True) if row[0]]
-    places = {row["Environment"]: row for row in _table(book["Environments"])}
-    palaces, stops = [], {}
-    for row in _table(book["Palaces"]):
-        name = row["Memory palace"]
-        place = places[name]
-        route = row["Route (stations in walking order, with mnemonic IDs)"]
-        palaces.append({
-            "name": name,
-            "subjects": place["Subjects and chapters"],
-            "spine": place["Spine (what carries the chapters)"],
-            "route": place["Walking route"],
-            "landmarks": place["Must-have landmarks"],
-            "walk": row["How to walk it"],
-        })
-        for code, stop in route_stops(route).items():
-            stops[code] = (name, *stop)
-    mnemonics = _table(book["Mnemonics"])
-    problems = []
-    for row in mnemonics:
-        stop = stops.get(row["ID"])
-        if not stop:
-            problems.append(f"{row['ID']} is on no palace route")
-        elif stop[0] != row["Memory palace"]:
-            problems.append(f"{row['ID']} is in {row['Memory palace']} but on the {stop[0]} route")
-    known = {row["ID"] for row in mnemonics}
-    problems += [f"{code} is on a route but has no mnemonic" for code in stops if code not in known]
-    return {"rules": rules, "palaces": palaces, "stops": stops, "mnemonics": mnemonics, "problems": problems}
+    """Overview, Rules and key, then one tab per palace with its mnemonics in walking order."""
+    book = openpyxl.load_workbook(path, data_only=True)
+    palaces = _table(book["Overview"])
+    rules = [str(row[0]).strip() for row in book["Rules and key"].iter_rows(min_row=2, values_only=True) if row[0]]
+    mnemonics, problems = [], []
+    tabs = set(book.sheetnames) - {"Overview", "Rules and key"}
+    for palace in palaces:
+        name = palace["Memory palace"]
+        if name not in tabs:
+            problems.append(f"There is no tab for {name}")
+            continue
+        tabs.discard(name)
+        stops = _table(book[name])
+        if [int(row["Stop"]) for row in stops] != list(range(1, len(stops) + 1)):
+            problems.append(f"The stops in {name} are not numbered 1 to {len(stops)}")
+        for row in stops:
+            row["Memory palace"] = name
+            row["Wing"] = _wing(row)
+            problems += [f"{row['ID']} has no {column}" for column, value in row.items() if not value and column != "Wing"]
+        mnemonics += stops
+    problems += [f"The tab {name} is not on the Overview" for name in tabs]
+    codes = [row["ID"] for row in mnemonics]
+    problems += [f"{code} is used twice" for code in set(codes) if codes.count(code) > 1]
+    return {"rules": rules, "palaces": palaces, "mnemonics": mnemonics, "problems": problems}

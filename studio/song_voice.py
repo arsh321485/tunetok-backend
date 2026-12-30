@@ -1,35 +1,21 @@
-"""Record a mnemonic as audio study notes with an exact clock.
-
-The track goes: where you are, hook, verse, hook, then the scene and the plain explanation.
-OpenAI speaks each line and Whisper times its words. Line starts and pauses are then set from
-the sound itself. Lyric lines start on the beat of a quiet backing loop.
-"""
+"""Say one lyric line with the OpenAI voice and find when each word starts."""
 
 import array
 import difflib
-import math
-import random
 import re
-import subprocess
 import tempfile
 import wave
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-
-from django.conf import settings
-from openai import OpenAI
 
 VOICES = {"Science": "coral", "Social Science": "ash"}
 SPEECH_MODEL = "gpt-4o-mini-tts"
-STYLES = {
-    "song": "An Indian English teacher chanting a memory hook to a class. Rhythmic, crisp and upbeat, with a short pause at each comma and colon. Read the words exactly as written.",
-    "notes": "A warm Indian English teacher explaining to one student. Clear, natural and unhurried. Read the words exactly as written.",
-}
+WHISPER = "whisper-1"
+STYLE = (
+    "An Indian English singer saying song lyrics slowly and evenly for a class. Bright and open, every word clear and "
+    "separate, vowels held a little long, a short pause at each comma and colon. Read the words exactly as written."
+)
 RATE = 24000
 BLOCK = RATE // 100
-BPM = 92
-BEAT = 60 / BPM
-SONG = {"hook", "verse"}
 
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "x x twenty thirty forty fifty sixty seventy eighty ninety".split()
@@ -63,31 +49,20 @@ def spoken_line(line):
     return text.rstrip(",;:"), starts
 
 
-def script_for(item):
-    """[(section, line, parts)] in playing order."""
-    mnemonic = item.mnemonic
-    place = f"{mnemonic.palace.name}. {mnemonic.spot}."
-    rows = [("place", place, [])]
-    rows += [(mark["section"], mark["line"], mark["parts"]) for mark in item.words]
-    for section, text in (("scene", mnemonic.scene), ("explain", mnemonic.explain)):
-        rows += [(section, sentence, []) for sentence in re.split(r"(?<=[.?!])\s+", text) if sentence]
-    return rows
-
-
 def _letters(text):
     """Sounds to compare: lower case, numbers as words, nothing else."""
     text = re.sub(r"\d{1,2}(?!\d)", lambda m: _two(int(m.group())), spoken(text))
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
-def speak(client, line, voice, style):
+def speak(client, line, voice):
     """Say one line. Returns how well it was heard, the samples, and the start of each word."""
     text, _ = spoken_line(line)
     wanted = _letters(line)
     best = None
     for _attempt in range(4):
         pcm = client.audio.speech.create(
-            model=SPEECH_MODEL, voice=voice, input=text, instructions=STYLES[style], response_format="pcm",
+            model=SPEECH_MODEL, voice=voice, input=text, instructions=STYLE, response_format="pcm",
         ).content
         samples = array.array("h", pcm)
         samples, loud = _trim(samples)
@@ -109,7 +84,7 @@ def _listen(client, samples, text):
         _write_wav(path, samples, RATE)
         with path.open("rb") as audio:
             result = client.audio.transcriptions.create(
-                model=settings.OPENAI_WHISPER_MODEL, file=audio, language="en", prompt=text,
+                model=WHISPER, file=audio, language="en", prompt=text,
                 response_format="verbose_json", timestamp_granularities=["word"],
             )
     return [(w.word, w.start, w.end) for w in result.words or []]
@@ -198,73 +173,3 @@ def _write_wav(path, samples, rate):
         out.setsampwidth(2)
         out.setframerate(rate)
         out.writeframes(samples.tobytes())
-
-
-def backing_loop(path, rate=22050):
-    """Four quiet bars: soft chords, bass, kick, and a light shaker."""
-    noise = random.Random(7)
-    total = int(rate * BEAT * 16)
-    mix = [0.0] * total
-    chords = [(220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (130.81 * 2, 329.63, 392.0), (196.0, 246.94, 293.66)]
-
-    def add(start, seconds, sound):
-        begin = int(start * rate)
-        for i in range(int(seconds * rate)):
-            mix[(begin + i) % total] += sound(i / rate)
-
-    for bar, chord in enumerate(chords):
-        at = bar * 4 * BEAT
-        for note in chord:
-            add(at, 4 * BEAT, lambda t, f=note: 0.07 * math.sin(2 * math.pi * f * t) * min(1, t * 4) * math.exp(-0.7 * t))
-        for beat in (0, 2):
-            add(at + beat * BEAT, 0.5, lambda t, f=chord[0] / 2: 0.2 * math.sin(2 * math.pi * f * t) * math.exp(-5 * t))
-            add(at + beat * BEAT, 0.2, lambda t: 0.4 * math.sin(2 * math.pi * (50 * t + 4 * (1 - math.exp(-30 * t)))) * math.exp(-18 * t))
-        for half in range(8):
-            add(at + half * BEAT / 2, 0.05, lambda t: 0.05 * noise.uniform(-1, 1) * math.exp(-70 * t))
-    _write_wav(path, array.array("h", (int(max(-1, min(1, s)) * 32000) for s in mix)), rate)
-
-
-def record(item, dest):
-    """Write the MP3. Returns its marks, its length and how well the least clear line was heard."""
-    rows = script_for(item)
-    unique = dict.fromkeys((line, "song" if section in SONG else "notes") for section, line, _ in rows)
-    client = OpenAI(api_key=settings.OPENAI_API_KEY, timeout=60, max_retries=4)
-    voice = VOICES[item.chapter.subject.name]
-    with ThreadPoolExecutor(4) as pool:
-        clips = dict(zip(unique, pool.map(lambda key: speak(client, key[0], voice, key[1]), unique)))
-    with tempfile.TemporaryDirectory() as temp:
-        folder = Path(temp)
-        track, marks, clock, before = array.array("h"), [], 0.0, None
-        for section, line, parts in rows:
-            _, samples, starts = clips[(line, "song" if section in SONG else "notes")]
-            gap = 0.0 if before is None else 0.12 if section in SONG and before == section else 0.45
-            begin = clock + gap
-            if section in SONG:
-                # The first word lands on the next beat.
-                begin = math.ceil(begin / BEAT) * BEAT
-            track.extend([0] * (int(begin * RATE) - len(track)))
-            begin = len(track) / RATE
-            track.extend(samples)
-            clock = len(track) / RATE
-            tokens = line.split()
-            marks.append({
-                "t": round(begin, 3), "end": round(clock, 3), "section": section, "line": line, "parts": parts,
-                "words": [{"t": round(begin + start, 3), "word": token} for start, token in zip(starts, tokens)],
-            })
-            before = section
-        track.extend([0] * int(0.8 * RATE))
-        _write_wav(folder / "voice.wav", track, RATE)
-        backing_loop(folder / "loop.wav")
-        length = len(track) / RATE
-        song = [mark for mark in marks if mark["section"] in SONG]
-        level = f"if(between(t,{max(0, song[0]['t'] - BEAT):.2f},{song[-1]['end']:.2f}),0.5,0.16)"
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(
-            ["ffmpeg", "-v", "error", "-y", "-i", str(folder / "voice.wav"), "-stream_loop", "-1", "-i", str(folder / "loop.wav"),
-             "-filter_complex",
-             f"[0]loudnorm=I=-17:TP=-2:LRA=11,aresample=44100[v];[1]aresample=44100,volume='{level}':eval=frame[b];"
-             f"[v][b]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={length - 0.8:.2f}:d=0.8,alimiter=limit=0.95:level=0[out]",
-             "-map", "[out]", "-ac", "1", "-b:a", "96k", str(dest)],
-            check=True, capture_output=True, text=True, timeout=180,
-        )
-    return marks, length, min(clip[0] for clip in clips.values())

@@ -54,6 +54,9 @@ class Item(models.Model):
     study_notes = models.TextField(blank=True)
     words = models.JSONField(default=list, blank=True)
     audio = models.FileField(upload_to="audio/", blank=True)
+    # The sung lyrics with the scene as pictures. video_words is its clock, line by line and word by word.
+    video = models.FileField(upload_to="video/", blank=True)
+    video_words = models.JSONField(default=list, blank=True)
     source_key = models.CharField(max_length=40, blank=True, db_index=True)
     genre = models.CharField(max_length=40, blank=True)
     genre_bpm = models.PositiveSmallIntegerField(null=True, blank=True)
@@ -99,7 +102,7 @@ class PalaceRequest(models.Model):
 
 
 class HookRule(models.Model):
-    """One line of the "Rule" sheet: how a memory hook has to be written."""
+    """One line of the "Rules and key" tab: how a memory hook has to be written."""
 
     order = models.PositiveIntegerField(unique=True)
     text = models.TextField()
@@ -109,7 +112,7 @@ class HookRule(models.Model):
 
 
 class Palace(models.Model):
-    """A row of the "Palaces" sheet joined with its row in "Environments"."""
+    """A row of the "Overview" tab. Its stops come from the tab with its name."""
 
     slug = models.SlugField(max_length=80, unique=True)
     name = models.CharField(max_length=80)
@@ -143,6 +146,7 @@ class Mnemonic(models.Model):
     reference = models.TextField(blank=True)
     spot = models.CharField(max_length=160, blank=True)
     scene = models.TextField(blank=True)
+    walk = models.TextField(blank=True)
     builds_on = models.TextField(blank=True)
     hook_type = models.CharField(max_length=40, blank=True)
     priority = models.CharField(max_length=20, blank=True)

@@ -1,83 +1,90 @@
 {
- "lyrics": "My old sister sells lovely apples.\nMy: mouth; old: oesophagus,\nSister: stomach,\nSells: small intestine; lovely: large intestine,\nApples: anus.\nMy old sister sells lovely apples.",
- "duration": 55.402,
+ "lyrics": "My old sister sells lovely apples.\nMy is mouth, the chewing's begun,\nOld: oesophagus, pushing it on,\nSister: stomach, churning it round,\nSells: small intestine, where the goodness is found,\nLovely: large intestine, water drawn back,\nApples: anus, the end of the track.\nMy old sister sells lovely apples.",
+ "duration": 43.3,
+ "bpm": 100,
+ "groove": "pop",
  "marks": [
   {
-   "t": 0.0,
-   "end": 3.03,
-   "section": "place",
-   "line": "Hotel. Service corridor route map.",
-   "parts": [],
-   "words": [
-    {
-     "t": 0.0,
-     "word": "Hotel."
-    },
-    {
-     "t": 0.551,
-     "word": "Service"
-    },
-    {
-     "t": 1.285,
-     "word": "corridor"
-    },
-    {
-     "t": 2.112,
-     "word": "route"
-    },
-    {
-     "t": 2.663,
-     "word": "map."
-    }
-   ]
-  },
-  {
-   "t": 3.913,
-   "end": 6.813,
+   "t": 2.4,
+   "end": 6.3,
    "section": "hook",
    "line": "My old sister sells lovely apples.",
    "parts": [],
    "words": [
     {
-     "t": 3.913,
+     "t": 2.4,
      "word": "My"
     },
     {
-     "t": 4.333,
+     "t": 2.7,
      "word": "old"
     },
     {
-     "t": 4.793,
+     "t": 3.0,
      "word": "sister"
     },
     {
-     "t": 5.193,
+     "t": 3.6,
      "word": "sells"
     },
     {
-     "t": 5.613,
+     "t": 3.9,
      "word": "lovely"
     },
     {
-     "t": 6.193,
+     "t": 4.5,
      "word": "apples."
     }
    ]
   },
   {
-   "t": 7.826,
-   "end": 11.506,
+   "t": 7.2,
+   "end": 11.7,
    "section": "verse",
-   "line": "My: mouth; old: oesophagus,",
+   "line": "My is mouth, the chewing's begun,",
    "parts": [
     {
      "from": 0,
      "pairs": [
       0
      ]
+    }
+   ],
+   "words": [
+    {
+     "t": 7.2,
+     "word": "My"
     },
     {
-     "from": 2,
+     "t": 7.8,
+     "word": "is"
+    },
+    {
+     "t": 8.4,
+     "word": "mouth,"
+    },
+    {
+     "t": 9.3,
+     "word": "the"
+    },
+    {
+     "t": 9.9,
+     "word": "chewing's"
+    },
+    {
+     "t": 10.5,
+     "word": "begun,"
+    }
+   ]
+  },
+  {
+   "t": 12.0,
+   "end": 16.5,
+   "section": "verse",
+   "line": "Old: oesophagus, pushing it on,",
+   "parts": [
+    {
+     "from": 0,
      "pairs": [
       1
      ]
@@ -85,28 +92,32 @@
    ],
    "words": [
     {
-     "t": 7.826,
-     "word": "My:"
+     "t": 12.0,
+     "word": "Old:"
     },
     {
-     "t": 8.486,
-     "word": "mouth;"
-    },
-    {
-     "t": 9.226,
-     "word": "old:"
-    },
-    {
-     "t": 10.516,
+     "t": 12.9,
      "word": "oesophagus,"
+    },
+    {
+     "t": 14.7,
+     "word": "pushing"
+    },
+    {
+     "t": 15.3,
+     "word": "it"
+    },
+    {
+     "t": 15.6,
+     "word": "on,"
     }
    ]
   },
   {
-   "t": 11.739,
-   "end": 13.229,
+   "t": 16.8,
+   "end": 21.3,
    "section": "verse",
-   "line": "Sister: stomach,",
+   "line": "Sister: stomach, churning it round,",
    "parts": [
     {
      "from": 0,
@@ -117,29 +128,83 @@
    ],
    "words": [
     {
-     "t": 11.739,
+     "t": 16.8,
      "word": "Sister:"
     },
     {
-     "t": 12.619,
+     "t": 18.3,
      "word": "stomach,"
+    },
+    {
+     "t": 19.5,
+     "word": "churning"
+    },
+    {
+     "t": 20.1,
+     "word": "it"
+    },
+    {
+     "t": 20.4,
+     "word": "round,"
     }
    ]
   },
   {
-   "t": 13.696,
-   "end": 18.286,
+   "t": 21.6,
+   "end": 26.1,
    "section": "verse",
-   "line": "Sells: small intestine; lovely: large intestine,",
+   "line": "Sells: small intestine, where the goodness is found,",
    "parts": [
     {
      "from": 0,
      "pairs": [
       3
      ]
+    }
+   ],
+   "words": [
+    {
+     "t": 21.6,
+     "word": "Sells:"
     },
     {
-     "from": 3,
+     "t": 22.5,
+     "word": "small"
+    },
+    {
+     "t": 22.8,
+     "word": "intestine,"
+    },
+    {
+     "t": 24.0,
+     "word": "where"
+    },
+    {
+     "t": 24.3,
+     "word": "the"
+    },
+    {
+     "t": 24.6,
+     "word": "goodness"
+    },
+    {
+     "t": 25.2,
+     "word": "is"
+    },
+    {
+     "t": 25.5,
+     "word": "found,"
+    }
+   ]
+  },
+  {
+   "t": 26.4,
+   "end": 30.9,
+   "section": "verse",
+   "line": "Lovely: large intestine, water drawn back,",
+   "parts": [
+    {
+     "from": 0,
      "pairs": [
       4
      ]
@@ -147,36 +212,36 @@
    ],
    "words": [
     {
-     "t": 13.696,
-     "word": "Sells:"
+     "t": 26.4,
+     "word": "Lovely:"
     },
     {
-     "t": 14.636,
-     "word": "small"
-    },
-    {
-     "t": 14.917,
-     "word": "intestine;"
-    },
-    {
-     "t": 15.387,
-     "word": "lovely:"
-    },
-    {
-     "t": 16.306,
+     "t": 27.6,
      "word": "large"
     },
     {
-     "t": 17.656,
+     "t": 27.9,
      "word": "intestine,"
+    },
+    {
+     "t": 29.4,
+     "word": "water"
+    },
+    {
+     "t": 30.0,
+     "word": "drawn"
+    },
+    {
+     "t": 30.3,
+     "word": "back,"
     }
    ]
   },
   {
-   "t": 18.913,
-   "end": 20.493,
+   "t": 31.2,
+   "end": 35.7,
    "section": "verse",
-   "line": "Apples: anus.",
+   "line": "Apples: anus, the end of the track.",
    "parts": [
     {
      "from": 0,
@@ -187,320 +252,65 @@
    ],
    "words": [
     {
-     "t": 18.913,
+     "t": 31.2,
      "word": "Apples:"
     },
     {
-     "t": 19.913,
-     "word": "anus."
+     "t": 32.4,
+     "word": "anus,"
+    },
+    {
+     "t": 33.6,
+     "word": "the"
+    },
+    {
+     "t": 33.9,
+     "word": "end"
+    },
+    {
+     "t": 34.2,
+     "word": "of"
+    },
+    {
+     "t": 34.5,
+     "word": "the"
+    },
+    {
+     "t": 34.8,
+     "word": "track."
     }
    ]
   },
   {
-   "t": 21.522,
-   "end": 24.422,
+   "t": 36.0,
+   "end": 39.9,
    "section": "hook",
    "line": "My old sister sells lovely apples.",
    "parts": [],
    "words": [
     {
-     "t": 21.522,
+     "t": 36.0,
      "word": "My"
     },
     {
-     "t": 21.942,
+     "t": 36.3,
      "word": "old"
     },
     {
-     "t": 22.402,
+     "t": 36.6,
      "word": "sister"
     },
     {
-     "t": 22.802,
+     "t": 37.2,
      "word": "sells"
     },
     {
-     "t": 23.222,
+     "t": 37.5,
      "word": "lovely"
     },
     {
-     "t": 23.802,
+     "t": 38.1,
      "word": "apples."
-    }
-   ]
-  },
-  {
-   "t": 24.872,
-   "end": 40.852,
-   "section": "scene",
-   "line": "Food enters (mouth), rides the conveyor (oesophagus), churns in the big mixer with a lemon marinade (stomach), is taken in at the buffet (small intestine), wrung dry (large intestine), leaves (anus).",
-   "parts": [],
-   "words": [
-    {
-     "t": 24.872,
-     "word": "Food"
-    },
-    {
-     "t": 25.352,
-     "word": "enters"
-    },
-    {
-     "t": 25.892,
-     "word": "(mouth),"
-    },
-    {
-     "t": 26.192,
-     "word": "rides"
-    },
-    {
-     "t": 27.552,
-     "word": "the"
-    },
-    {
-     "t": 27.852,
-     "word": "conveyor"
-    },
-    {
-     "t": 28.362,
-     "word": "(oesophagus),"
-    },
-    {
-     "t": 29.642,
-     "word": "churns"
-    },
-    {
-     "t": 30.152,
-     "word": "in"
-    },
-    {
-     "t": 30.292,
-     "word": "the"
-    },
-    {
-     "t": 30.412,
-     "word": "big"
-    },
-    {
-     "t": 30.692,
-     "word": "mixer"
-    },
-    {
-     "t": 30.952,
-     "word": "with"
-    },
-    {
-     "t": 31.212,
-     "word": "a"
-    },
-    {
-     "t": 31.282,
-     "word": "lemon"
-    },
-    {
-     "t": 31.632,
-     "word": "marinade"
-    },
-    {
-     "t": 32.239,
-     "word": "(stomach),"
-    },
-    {
-     "t": 33.622,
-     "word": "is"
-    },
-    {
-     "t": 33.932,
-     "word": "taken"
-    },
-    {
-     "t": 34.132,
-     "word": "in"
-    },
-    {
-     "t": 34.492,
-     "word": "at"
-    },
-    {
-     "t": 34.652,
-     "word": "the"
-    },
-    {
-     "t": 35.092,
-     "word": "buffet"
-    },
-    {
-     "t": 35.732,
-     "word": "(small"
-    },
-    {
-     "t": 36.012,
-     "word": "intestine),"
-    },
-    {
-     "t": 37.152,
-     "word": "wrung"
-    },
-    {
-     "t": 37.492,
-     "word": "dry"
-    },
-    {
-     "t": 38.452,
-     "word": "(large"
-    },
-    {
-     "t": 38.592,
-     "word": "intestine),"
-    },
-    {
-     "t": 39.183,
-     "word": "leaves"
-    },
-    {
-     "t": 40.492,
-     "word": "(anus)."
-    }
-   ]
-  },
-  {
-   "t": 41.302,
-   "end": 44.612,
-   "section": "scene",
-   "line": "My old sister sells lovely apples at the door.",
-   "parts": [],
-   "words": [
-    {
-     "t": 41.302,
-     "word": "My"
-    },
-    {
-     "t": 41.562,
-     "word": "old"
-    },
-    {
-     "t": 42.022,
-     "word": "sister"
-    },
-    {
-     "t": 42.402,
-     "word": "sells"
-    },
-    {
-     "t": 42.842,
-     "word": "lovely"
-    },
-    {
-     "t": 43.402,
-     "word": "apples"
-    },
-    {
-     "t": 43.822,
-     "word": "at"
-    },
-    {
-     "t": 44.182,
-     "word": "the"
-    },
-    {
-     "t": 44.302,
-     "word": "door."
-    }
-   ]
-  },
-  {
-   "t": 45.062,
-   "end": 54.602,
-   "section": "explain",
-   "line": "Food follows one route through the hotel: chopped, pushed along, churned in acid, taken in at the buffet, wrung dry, then out.",
-   "parts": [],
-   "words": [
-    {
-     "t": 45.062,
-     "word": "Food"
-    },
-    {
-     "t": 45.34,
-     "word": "follows"
-    },
-    {
-     "t": 45.785,
-     "word": "one"
-    },
-    {
-     "t": 46.007,
-     "word": "route"
-    },
-    {
-     "t": 46.341,
-     "word": "through"
-    },
-    {
-     "t": 46.786,
-     "word": "the"
-    },
-    {
-     "t": 47.008,
-     "word": "hotel:"
-    },
-    {
-     "t": 47.932,
-     "word": "chopped,"
-    },
-    {
-     "t": 48.521,
-     "word": "pushed"
-    },
-    {
-     "t": 49.142,
-     "word": "along,"
-    },
-    {
-     "t": 49.882,
-     "word": "churned"
-    },
-    {
-     "t": 50.302,
-     "word": "in"
-    },
-    {
-     "t": 50.622,
-     "word": "acid,"
-    },
-    {
-     "t": 50.872,
-     "word": "taken"
-    },
-    {
-     "t": 51.522,
-     "word": "in"
-    },
-    {
-     "t": 51.722,
-     "word": "at"
-    },
-    {
-     "t": 51.822,
-     "word": "the"
-    },
-    {
-     "t": 52.194,
-     "word": "buffet,"
-    },
-    {
-     "t": 52.672,
-     "word": "wrung"
-    },
-    {
-     "t": 53.062,
-     "word": "dry,"
-    },
-    {
-     "t": 53.852,
-     "word": "then"
-    },
-    {
-     "t": 54.162,
-     "word": "out."
     }
    ]
   }

@@ -7,3 +7,6 @@ media/*
 !media/audio/*.mp3
 staticfiles/
 .env
+.song-cache/
+!media/video/
+!media/video/*.mp4

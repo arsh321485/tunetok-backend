@@ -1,70 +1,47 @@
 {
- "lyrics": "Crabs in pyjamas love reading overnight.\nCrabs: cornea lets light in,\nIn pyjamas: iris sets the pupil,\nLove: the lens focuses,\nReading: retina catches the image,\nOvernight: optic nerve to the brain.\nCrabs in pyjamas love reading overnight.",
- "duration": 51.55,
+ "lyrics": "Crabs in pyjamas love reading overnight.\nCrabs: cornea, where light comes through,\nIn: the iris, sizing the view,\nPyjamas: pupil, the opening small,\nLove: the lens, focusing all,\nReading: retina, the image lands,\nOvernight: optic nerve, the brain understands.\nCrabs in pyjamas love reading overnight.",
+ "duration": 43.3,
+ "bpm": 100,
+ "groove": "pop",
  "marks": [
   {
-   "t": 0.0,
-   "end": 2.67,
-   "section": "place",
-   "line": "Metro. Optician's eye model.",
-   "parts": [],
-   "words": [
-    {
-     "t": 0.0,
-     "word": "Metro."
-    },
-    {
-     "t": 1.22,
-     "word": "Optician's"
-    },
-    {
-     "t": 2.18,
-     "word": "eye"
-    },
-    {
-     "t": 2.34,
-     "word": "model."
-    }
-   ]
-  },
-  {
-   "t": 3.261,
-   "end": 6.531,
+   "t": 2.4,
+   "end": 6.9,
    "section": "hook",
    "line": "Crabs in pyjamas love reading overnight.",
    "parts": [],
    "words": [
     {
-     "t": 3.261,
+     "t": 2.4,
      "word": "Crabs"
     },
     {
-     "t": 3.841,
+     "t": 2.7,
      "word": "in"
     },
     {
-     "t": 4.221,
+     "t": 3.0,
      "word": "pyjamas"
     },
     {
-     "t": 4.801,
+     "t": 3.9,
      "word": "love"
     },
     {
-     "t": 5.421,
+     "t": 4.2,
      "word": "reading"
     },
     {
-     "t": 5.801,
+     "t": 4.8,
      "word": "overnight."
     }
    ]
   },
   {
-   "t": 7.174,
-   "end": 10.044,
+   "t": 7.2,
+   "end": 11.7,
    "section": "verse",
-   "line": "Crabs: cornea lets light in,",
+   "line": "Crabs: cornea, where light comes through,",
    "parts": [
     {
      "from": 0,
@@ -75,73 +52,112 @@
    ],
    "words": [
     {
-     "t": 7.174,
+     "t": 7.2,
      "word": "Crabs:"
     },
     {
-     "t": 8.454,
-     "word": "cornea"
+     "t": 8.1,
+     "word": "cornea,"
     },
     {
-     "t": 8.954,
-     "word": "lets"
+     "t": 9.6,
+     "word": "where"
     },
     {
-     "t": 9.474,
+     "t": 10.2,
      "word": "light"
     },
     {
-     "t": 9.774,
-     "word": "in,"
+     "t": 10.5,
+     "word": "comes"
+    },
+    {
+     "t": 10.8,
+     "word": "through,"
     }
    ]
   },
   {
-   "t": 10.435,
-   "end": 13.725,
+   "t": 12.0,
+   "end": 16.5,
    "section": "verse",
-   "line": "In pyjamas: iris sets the pupil,",
+   "line": "In: the iris, sizing the view,",
    "parts": [
     {
      "from": 0,
      "pairs": [
-      1,
+      1
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 12.0,
+     "word": "In:"
+    },
+    {
+     "t": 12.9,
+     "word": "the"
+    },
+    {
+     "t": 13.5,
+     "word": "iris,"
+    },
+    {
+     "t": 14.7,
+     "word": "sizing"
+    },
+    {
+     "t": 15.3,
+     "word": "the"
+    },
+    {
+     "t": 15.6,
+     "word": "view,"
+    }
+   ]
+  },
+  {
+   "t": 16.8,
+   "end": 21.3,
+   "section": "verse",
+   "line": "Pyjamas: pupil, the opening small,",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
       2
      ]
     }
    ],
    "words": [
     {
-     "t": 10.435,
-     "word": "In"
+     "t": 16.8,
+     "word": "Pyjamas:"
     },
     {
-     "t": 10.815,
-     "word": "pyjamas:"
+     "t": 18.3,
+     "word": "pupil,"
     },
     {
-     "t": 12.015,
-     "word": "iris"
-    },
-    {
-     "t": 12.615,
-     "word": "sets"
-    },
-    {
-     "t": 13.135,
+     "t": 19.5,
      "word": "the"
     },
     {
-     "t": 13.375,
-     "word": "pupil,"
+     "t": 19.8,
+     "word": "opening"
+    },
+    {
+     "t": 20.7,
+     "word": "small,"
     }
    ]
   },
   {
-   "t": 14.348,
-   "end": 17.388,
+   "t": 21.6,
+   "end": 26.1,
    "section": "verse",
-   "line": "Love: the lens focuses,",
+   "line": "Love: the lens, focusing all,",
    "parts": [
     {
      "from": 0,
@@ -152,28 +168,32 @@
    ],
    "words": [
     {
-     "t": 14.348,
+     "t": 21.6,
      "word": "Love:"
     },
     {
-     "t": 15.408,
+     "t": 22.5,
      "word": "the"
     },
     {
-     "t": 15.988,
-     "word": "lens"
+     "t": 23.1,
+     "word": "lens,"
     },
     {
-     "t": 16.148,
-     "word": "focuses,"
+     "t": 24.0,
+     "word": "focusing"
+    },
+    {
+     "t": 25.2,
+     "word": "all,"
     }
    ]
   },
   {
-   "t": 17.609,
-   "end": 20.399,
+   "t": 26.4,
+   "end": 30.9,
    "section": "verse",
-   "line": "Reading: retina catches the image,",
+   "line": "Reading: retina, the image lands,",
    "parts": [
     {
      "from": 0,
@@ -184,32 +204,32 @@
    ],
    "words": [
     {
-     "t": 17.609,
+     "t": 26.4,
      "word": "Reading:"
     },
     {
-     "t": 18.229,
-     "word": "retina"
+     "t": 27.6,
+     "word": "retina,"
     },
     {
-     "t": 19.169,
-     "word": "catches"
-    },
-    {
-     "t": 19.629,
+     "t": 29.1,
      "word": "the"
     },
     {
-     "t": 19.989,
-     "word": "image,"
+     "t": 29.4,
+     "word": "image"
+    },
+    {
+     "t": 30.0,
+     "word": "lands,"
     }
    ]
   },
   {
-   "t": 20.87,
-   "end": 23.54,
+   "t": 31.2,
+   "end": 35.7,
    "section": "verse",
-   "line": "Overnight: optic nerve to the brain.",
+   "line": "Overnight: optic nerve, the brain understands.",
    "parts": [
     {
      "from": 0,
@@ -220,300 +240,61 @@
    ],
    "words": [
     {
-     "t": 20.87,
+     "t": 31.2,
      "word": "Overnight:"
     },
     {
-     "t": 22.06,
+     "t": 32.7,
      "word": "optic"
     },
     {
-     "t": 22.47,
-     "word": "nerve"
+     "t": 33.3,
+     "word": "nerve,"
     },
     {
-     "t": 22.79,
-     "word": "to"
-    },
-    {
-     "t": 22.99,
+     "t": 33.9,
      "word": "the"
     },
     {
-     "t": 23.303,
-     "word": "brain."
+     "t": 34.2,
+     "word": "brain"
+    },
+    {
+     "t": 34.5,
+     "word": "understands."
     }
    ]
   },
   {
-   "t": 24.13,
-   "end": 27.4,
+   "t": 36.0,
+   "end": 40.5,
    "section": "hook",
    "line": "Crabs in pyjamas love reading overnight.",
    "parts": [],
    "words": [
     {
-     "t": 24.13,
+     "t": 36.0,
      "word": "Crabs"
     },
     {
-     "t": 24.71,
+     "t": 36.3,
      "word": "in"
     },
     {
-     "t": 25.09,
+     "t": 36.6,
      "word": "pyjamas"
     },
     {
-     "t": 25.67,
+     "t": 37.5,
      "word": "love"
     },
     {
-     "t": 26.29,
+     "t": 37.8,
      "word": "reading"
     },
     {
-     "t": 26.67,
+     "t": 38.4,
      "word": "overnight."
-    }
-   ]
-  },
-  {
-   "t": 27.85,
-   "end": 37.51,
-   "section": "scene",
-   "line": "The optician's window model: cornea, iris around the pupil, lens with ciliary muscles, retina, optic nerve to the brain.",
-   "parts": [],
-   "words": [
-    {
-     "t": 27.85,
-     "word": "The"
-    },
-    {
-     "t": 28.07,
-     "word": "optician's"
-    },
-    {
-     "t": 29.03,
-     "word": "window"
-    },
-    {
-     "t": 29.25,
-     "word": "model:"
-    },
-    {
-     "t": 30.36,
-     "word": "cornea,"
-    },
-    {
-     "t": 31.34,
-     "word": "iris"
-    },
-    {
-     "t": 31.75,
-     "word": "around"
-    },
-    {
-     "t": 32.05,
-     "word": "the"
-    },
-    {
-     "t": 32.43,
-     "word": "pupil,"
-    },
-    {
-     "t": 33.06,
-     "word": "lens"
-    },
-    {
-     "t": 33.45,
-     "word": "with"
-    },
-    {
-     "t": 34.06,
-     "word": "ciliary"
-    },
-    {
-     "t": 34.23,
-     "word": "muscles,"
-    },
-    {
-     "t": 35.23,
-     "word": "retina,"
-    },
-    {
-     "t": 36.13,
-     "word": "optic"
-    },
-    {
-     "t": 36.51,
-     "word": "nerve"
-    },
-    {
-     "t": 36.85,
-     "word": "to"
-    },
-    {
-     "t": 37.09,
-     "word": "the"
-    },
-    {
-     "t": 37.338,
-     "word": "brain."
-    }
-   ]
-  },
-  {
-   "t": 37.96,
-   "end": 41.63,
-   "section": "scene",
-   "line": "Beside it, a crab in pyjamas reads overnight.",
-   "parts": [],
-   "words": [
-    {
-     "t": 37.96,
-     "word": "Beside"
-    },
-    {
-     "t": 38.44,
-     "word": "it,"
-    },
-    {
-     "t": 38.9,
-     "word": "a"
-    },
-    {
-     "t": 39.22,
-     "word": "crab"
-    },
-    {
-     "t": 39.52,
-     "word": "in"
-    },
-    {
-     "t": 39.78,
-     "word": "pyjamas"
-    },
-    {
-     "t": 40.3,
-     "word": "reads"
-    },
-    {
-     "t": 41.02,
-     "word": "overnight."
-    }
-   ]
-  },
-  {
-   "t": 42.08,
-   "end": 50.75,
-   "section": "explain",
-   "line": "Light comes in the front window, through an adjustable hole and a focusing lens, onto a screen at the back that sends pictures to the brain.",
-   "parts": [],
-   "words": [
-    {
-     "t": 42.08,
-     "word": "Light"
-    },
-    {
-     "t": 42.54,
-     "word": "comes"
-    },
-    {
-     "t": 42.98,
-     "word": "in"
-    },
-    {
-     "t": 43.16,
-     "word": "the"
-    },
-    {
-     "t": 43.34,
-     "word": "front"
-    },
-    {
-     "t": 43.54,
-     "word": "window,"
-    },
-    {
-     "t": 44.54,
-     "word": "through"
-    },
-    {
-     "t": 44.72,
-     "word": "an"
-    },
-    {
-     "t": 44.94,
-     "word": "adjustable"
-    },
-    {
-     "t": 45.32,
-     "word": "hole"
-    },
-    {
-     "t": 45.8,
-     "word": "and"
-    },
-    {
-     "t": 46.02,
-     "word": "a"
-    },
-    {
-     "t": 46.24,
-     "word": "focusing"
-    },
-    {
-     "t": 46.56,
-     "word": "lens,"
-    },
-    {
-     "t": 47.55,
-     "word": "onto"
-    },
-    {
-     "t": 47.8,
-     "word": "a"
-    },
-    {
-     "t": 48.12,
-     "word": "screen"
-    },
-    {
-     "t": 48.32,
-     "word": "at"
-    },
-    {
-     "t": 48.48,
-     "word": "the"
-    },
-    {
-     "t": 48.8,
-     "word": "back"
-    },
-    {
-     "t": 48.88,
-     "word": "that"
-    },
-    {
-     "t": 49.46,
-     "word": "sends"
-    },
-    {
-     "t": 49.66,
-     "word": "pictures"
-    },
-    {
-     "t": 50.04,
-     "word": "to"
-    },
-    {
-     "t": 50.28,
-     "word": "the"
-    },
-    {
-     "t": 50.4,
-     "word": "brain."
     }
    ]
   }
