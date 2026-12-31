@@ -1,39 +1,127 @@
 {
  "lyrics": "I can do repayments.\nI: interest rate, the price of the loan,\nCan: collateral, something you own,\nDo: documents, papers to show,\nRepayments: how you return what you owe.\nI can do repayments.",
- "duration": 39.643,
- "bpm": 84,
- "groove": "lofi",
+ "duration": 31.53,
+ "bpm": 112,
+ "groove": "pop",
  "marks": [
   {
-   "t": 2.857,
-   "end": 8.214,
    "section": "hook",
    "line": "I can do repayments.",
    "parts": [],
    "words": [
     {
-     "t": 2.857,
+     "t": 0.0,
      "word": "I"
     },
     {
-     "t": 3.929,
+     "t": 0.26,
      "word": "can"
     },
     {
-     "t": 4.643,
+     "t": 0.56,
      "word": "do"
     },
     {
-     "t": 5.357,
+     "t": 0.91,
      "word": "repayments."
     }
-   ]
+   ],
+   "t": 0.0,
+   "end": 3.225
   },
   {
-   "t": 8.571,
-   "end": 13.929,
+   "section": "hook",
+   "line": "I can, I can, I can do repayments!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 3.225,
+     "word": "I"
+    },
+    {
+     "t": 3.5,
+     "word": "can,"
+    },
+    {
+     "t": 3.82,
+     "word": "I"
+    },
+    {
+     "t": 4.06,
+     "word": "can,"
+    },
+    {
+     "t": 4.42,
+     "word": "I"
+    },
+    {
+     "t": 4.58,
+     "word": "can"
+    },
+    {
+     "t": 4.97,
+     "word": "do"
+    },
+    {
+     "t": 5.32,
+     "word": "repayments!"
+    }
+   ],
+   "t": 3.225,
+   "end": 7.105
+  },
+  {
    "section": "verse",
-   "line": "I: interest rate, the price of the loan,",
+   "line": "I: interest rate, interest rate, the price of the loan,",
    "parts": [
     {
      "from": 0,
@@ -44,44 +132,52 @@
    ],
    "words": [
     {
-     "t": 8.571,
+     "t": 7.105,
      "word": "I:"
     },
     {
-     "t": 9.643,
+     "t": 7.38,
      "word": "interest"
     },
     {
-     "t": 10.714,
+     "t": 7.96,
      "word": "rate,"
     },
     {
-     "t": 11.786,
+     "t": 8.34,
+     "word": "interest"
+    },
+    {
+     "t": 8.74,
+     "word": "rate,"
+    },
+    {
+     "t": 8.98,
      "word": "the"
     },
     {
-     "t": 12.143,
+     "t": 9.12,
      "word": "price"
     },
     {
-     "t": 12.5,
+     "t": 9.3,
      "word": "of"
     },
     {
-     "t": 12.857,
+     "t": 9.44,
      "word": "the"
     },
     {
-     "t": 13.214,
+     "t": 10.96,
      "word": "loan,"
     }
-   ]
+   ],
+   "t": 7.105,
+   "end": 11.755
   },
   {
-   "t": 14.286,
-   "end": 19.643,
    "section": "verse",
-   "line": "Can: collateral, something you own,",
+   "line": "Can: collateral, collateral, something you own,",
    "parts": [
     {
      "from": 0,
@@ -92,32 +188,86 @@
    ],
    "words": [
     {
-     "t": 14.286,
+     "t": 11.755,
      "word": "Can:"
     },
     {
-     "t": 15.357,
+     "t": 12.18,
      "word": "collateral,"
     },
     {
-     "t": 17.5,
+     "t": 12.72,
+     "word": "collateral,"
+    },
+    {
+     "t": 13.28,
      "word": "something"
     },
     {
-     "t": 18.571,
+     "t": 13.66,
      "word": "you"
     },
     {
-     "t": 18.929,
+     "t": 14.035,
      "word": "own,"
     }
-   ]
+   ],
+   "t": 11.755,
+   "end": 14.924
   },
   {
-   "t": 20.0,
-   "end": 25.357,
+   "section": "hook",
+   "line": "I can do repayments!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 14.924,
+     "word": "I"
+    },
+    {
+     "t": 15.199,
+     "word": "can"
+    },
+    {
+     "t": 15.579,
+     "word": "do"
+    },
+    {
+     "t": 15.879,
+     "word": "repayments!"
+    }
+   ],
+   "t": 14.924,
+   "end": 18.706
+  },
+  {
    "section": "verse",
-   "line": "Do: documents, papers to show,",
+   "line": "Do: documents, documents, papers to show,",
    "parts": [
     {
      "from": 0,
@@ -128,32 +278,36 @@
    ],
    "words": [
     {
-     "t": 20.0,
+     "t": 18.706,
      "word": "Do:"
     },
     {
-     "t": 21.071,
+     "t": 20.319,
      "word": "documents,"
     },
     {
-     "t": 23.214,
+     "t": 20.919,
+     "word": "documents,"
+    },
+    {
+     "t": 21.388,
      "word": "papers"
     },
     {
-     "t": 23.929,
+     "t": 21.739,
      "word": "to"
     },
     {
-     "t": 24.286,
+     "t": 21.919,
      "word": "show,"
     }
-   ]
+   ],
+   "t": 18.706,
+   "end": 22.239
   },
   {
-   "t": 25.714,
-   "end": 31.071,
    "section": "verse",
-   "line": "Repayments: how you return what you owe.",
+   "line": "Repayments: how you return, return what you owe.",
    "parts": [
     {
      "from": 0,
@@ -164,59 +318,180 @@
    ],
    "words": [
     {
-     "t": 25.714,
+     "t": 22.239,
      "word": "Repayments:"
     },
     {
-     "t": 27.857,
+     "t": 22.959,
      "word": "how"
     },
     {
-     "t": 28.214,
+     "t": 23.099,
      "word": "you"
     },
     {
-     "t": 28.571,
+     "t": 23.239,
+     "word": "return,"
+    },
+    {
+     "t": 23.479,
      "word": "return"
     },
     {
-     "t": 29.286,
+     "t": 23.719,
      "word": "what"
     },
     {
-     "t": 29.643,
+     "t": 23.879,
      "word": "you"
     },
     {
-     "t": 30.0,
+     "t": 24.074,
      "word": "owe."
     }
-   ]
+   ],
+   "t": 22.239,
+   "end": 24.764
   },
   {
-   "t": 31.429,
-   "end": 36.786,
    "section": "hook",
-   "line": "I can do repayments.",
-   "parts": [],
+   "line": "I can, I can, I can do repayments!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      3
+     ]
+    }
+   ],
    "words": [
     {
-     "t": 31.429,
+     "t": 24.764,
      "word": "I"
     },
     {
-     "t": 32.5,
+     "t": 25.039,
+     "word": "can,"
+    },
+    {
+     "t": 25.279,
+     "word": "I"
+    },
+    {
+     "t": 25.439,
+     "word": "can,"
+    },
+    {
+     "t": 25.819,
+     "word": "I"
+    },
+    {
+     "t": 25.999,
      "word": "can"
     },
     {
-     "t": 33.214,
+     "t": 26.369,
      "word": "do"
     },
     {
-     "t": 33.929,
-     "word": "repayments."
+     "t": 26.719,
+     "word": "repayments!"
     }
-   ]
+   ],
+   "t": 24.764,
+   "end": 27.844
+  },
+  {
+   "section": "hook",
+   "line": "I can do repayments!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 27.844,
+     "word": "I"
+    },
+    {
+     "t": 28.119,
+     "word": "can"
+    },
+    {
+     "t": 28.509,
+     "word": "do"
+    },
+    {
+     "t": 28.859,
+     "word": "repayments!"
+    }
+   ],
+   "t": 27.844,
+   "end": 31.53
   }
  ]
 }

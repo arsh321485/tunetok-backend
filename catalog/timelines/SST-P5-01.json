@@ -1,41 +1,159 @@
 {
  "lyrics": "A gentle island draws friends.\nA: accountable rulers, answering all,\nGentle: growth of the economy, large and small,\nIsland: inequality cut down,\nDraws: diversity, room in every town,\nFriends: freedom and dignity for each one,\nThat's how a democracy's judged when it's done.\nA gentle island draws friends.",
- "duration": 51.071,
- "bpm": 84,
- "groove": "lofi",
+ "duration": 39.21,
+ "bpm": 112,
+ "groove": "pop",
  "marks": [
   {
-   "t": 2.857,
-   "end": 8.214,
    "section": "hook",
    "line": "A gentle island draws friends.",
    "parts": [],
    "words": [
     {
-     "t": 2.857,
+     "t": 0.165,
      "word": "A"
     },
     {
-     "t": 3.571,
+     "t": 0.44,
      "word": "gentle"
     },
     {
-     "t": 5.0,
+     "t": 0.76,
      "word": "island"
     },
     {
-     "t": 6.429,
+     "t": 1.28,
      "word": "draws"
     },
     {
-     "t": 7.143,
+     "t": 1.975,
      "word": "friends."
     }
-   ]
+   ],
+   "t": 0.165,
+   "end": 3.245
   },
   {
-   "t": 8.571,
-   "end": 13.929,
+   "section": "hook",
+   "line": "A gentle island, a gentle island, a gentle island draws friends!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 9,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 10,
+     "pairs": [
+      4
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 3.245,
+     "word": "A"
+    },
+    {
+     "t": 3.52,
+     "word": "gentle"
+    },
+    {
+     "t": 4.02,
+     "word": "island,"
+    },
+    {
+     "t": 4.46,
+     "word": "a"
+    },
+    {
+     "t": 4.68,
+     "word": "gentle"
+    },
+    {
+     "t": 5.12,
+     "word": "island,"
+    },
+    {
+     "t": 5.56,
+     "word": "a"
+    },
+    {
+     "t": 5.74,
+     "word": "gentle"
+    },
+    {
+     "t": 6.18,
+     "word": "island"
+    },
+    {
+     "t": 6.585,
+     "word": "draws"
+    },
+    {
+     "t": 7.16,
+     "word": "friends!"
+    }
+   ],
+   "t": 3.245,
+   "end": 8.139
+  },
+  {
    "section": "verse",
    "line": "A: accountable rulers, answering all,",
    "parts": [
@@ -48,30 +166,30 @@
    ],
    "words": [
     {
-     "t": 8.571,
+     "t": 8.139,
      "word": "A:"
     },
     {
-     "t": 9.643,
+     "t": 8.579,
      "word": "accountable"
     },
     {
-     "t": 11.071,
+     "t": 9.379,
      "word": "rulers,"
     },
     {
-     "t": 12.143,
+     "t": 9.805,
      "word": "answering"
     },
     {
-     "t": 13.214,
+     "t": 10.834,
      "word": "all,"
     }
-   ]
+   ],
+   "t": 8.139,
+   "end": 12.259
   },
   {
-   "t": 14.286,
-   "end": 19.643,
    "section": "verse",
    "line": "Gentle: growth of the economy, large and small,",
    "parts": [
@@ -84,44 +202,44 @@
    ],
    "words": [
     {
-     "t": 14.286,
+     "t": 12.259,
      "word": "Gentle:"
     },
     {
-     "t": 15.357,
+     "t": 13.159,
      "word": "growth"
     },
     {
-     "t": 15.714,
+     "t": 13.299,
      "word": "of"
     },
     {
-     "t": 16.071,
+     "t": 13.634,
      "word": "the"
     },
     {
-     "t": 16.429,
+     "t": 14.059,
      "word": "economy,"
     },
     {
-     "t": 18.214,
+     "t": 14.179,
      "word": "large"
     },
     {
-     "t": 18.571,
+     "t": 14.479,
      "word": "and"
     },
     {
-     "t": 18.929,
+     "t": 14.759,
      "word": "small,"
     }
-   ]
+   ],
+   "t": 12.259,
+   "end": 15.319
   },
   {
-   "t": 20.0,
-   "end": 25.357,
    "section": "verse",
-   "line": "Island: inequality cut down,",
+   "line": "Island: inequality, cut down, cut down,",
    "parts": [
     {
      "from": 0,
@@ -132,26 +250,94 @@
    ],
    "words": [
     {
-     "t": 20.0,
+     "t": 15.319,
      "word": "Island:"
     },
     {
-     "t": 21.786,
-     "word": "inequality"
+     "t": 15.819,
+     "word": "inequality,"
     },
     {
-     "t": 23.571,
+     "t": 16.514,
      "word": "cut"
     },
     {
-     "t": 23.929,
+     "t": 16.939,
+     "word": "down,"
+    },
+    {
+     "t": 17.299,
+     "word": "cut"
+    },
+    {
+     "t": 17.419,
      "word": "down,"
     }
-   ]
+   ],
+   "t": 15.319,
+   "end": 18.244
   },
   {
-   "t": 25.714,
-   "end": 31.071,
+   "section": "hook",
+   "line": "A gentle island draws friends!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      4
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 18.244,
+     "word": "A"
+    },
+    {
+     "t": 18.519,
+     "word": "gentle"
+    },
+    {
+     "t": 18.939,
+     "word": "island"
+    },
+    {
+     "t": 19.479,
+     "word": "draws"
+    },
+    {
+     "t": 20.174,
+     "word": "friends!"
+    }
+   ],
+   "t": 18.244,
+   "end": 22.264
+  },
+  {
    "section": "verse",
    "line": "Draws: diversity, room in every town,",
    "parts": [
@@ -164,34 +350,34 @@
    ],
    "words": [
     {
-     "t": 25.714,
+     "t": 22.264,
      "word": "Draws:"
     },
     {
-     "t": 26.786,
+     "t": 22.839,
      "word": "diversity,"
     },
     {
-     "t": 28.571,
+     "t": 23.719,
      "word": "room"
     },
     {
-     "t": 28.929,
+     "t": 24.159,
      "word": "in"
     },
     {
-     "t": 29.286,
+     "t": 24.439,
      "word": "every"
     },
     {
-     "t": 30.357,
+     "t": 24.939,
      "word": "town,"
     }
-   ]
+   ],
+   "t": 22.264,
+   "end": 25.759
   },
   {
-   "t": 31.429,
-   "end": 36.786,
    "section": "verse",
    "line": "Friends: freedom and dignity for each one,",
    "parts": [
@@ -204,104 +390,257 @@
    ],
    "words": [
     {
-     "t": 31.429,
+     "t": 25.759,
      "word": "Friends:"
     },
     {
-     "t": 32.857,
+     "t": 26.239,
      "word": "freedom"
     },
     {
-     "t": 33.571,
+     "t": 26.239,
      "word": "and"
     },
     {
-     "t": 33.929,
+     "t": 26.559,
      "word": "dignity"
     },
     {
-     "t": 35.0,
+     "t": 26.914,
      "word": "for"
     },
     {
-     "t": 35.357,
+     "t": 27.339,
      "word": "each"
     },
     {
-     "t": 35.714,
+     "t": 27.739,
      "word": "one,"
     }
-   ]
+   ],
+   "t": 25.759,
+   "end": 28.039
   },
   {
-   "t": 37.143,
-   "end": 42.5,
    "section": "verse",
    "line": "That's how a democracy's judged when it's done.",
    "parts": [],
    "words": [
     {
-     "t": 37.143,
+     "t": 28.039,
      "word": "That's"
     },
     {
-     "t": 37.5,
+     "t": 28.239,
      "word": "how"
     },
     {
-     "t": 37.857,
+     "t": 28.499,
      "word": "a"
     },
     {
-     "t": 38.214,
+     "t": 28.729,
      "word": "democracy's"
     },
     {
-     "t": 39.643,
+     "t": 29.679,
      "word": "judged"
     },
     {
-     "t": 40.0,
+     "t": 29.719,
      "word": "when"
     },
     {
-     "t": 40.357,
+     "t": 30.194,
      "word": "it's"
     },
     {
-     "t": 40.714,
+     "t": 30.619,
      "word": "done."
     }
-   ]
+   ],
+   "t": 28.039,
+   "end": 32.184
   },
   {
-   "t": 42.857,
-   "end": 48.214,
    "section": "hook",
-   "line": "A gentle island draws friends.",
-   "parts": [],
+   "line": "A gentle island, a gentle island, a gentle island draws friends!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 9,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 10,
+     "pairs": [
+      4
+     ]
+    }
+   ],
    "words": [
     {
-     "t": 42.857,
+     "t": 32.184,
      "word": "A"
     },
     {
-     "t": 43.571,
+     "t": 32.459,
      "word": "gentle"
     },
     {
-     "t": 45.0,
+     "t": 32.919,
+     "word": "island,"
+    },
+    {
+     "t": 33.399,
+     "word": "a"
+    },
+    {
+     "t": 33.559,
+     "word": "gentle"
+    },
+    {
+     "t": 33.999,
+     "word": "island,"
+    },
+    {
+     "t": 34.419,
+     "word": "a"
+    },
+    {
+     "t": 34.659,
+     "word": "gentle"
+    },
+    {
+     "t": 35.099,
      "word": "island"
     },
     {
-     "t": 46.429,
+     "t": 35.559,
      "word": "draws"
     },
     {
-     "t": 47.143,
-     "word": "friends."
+     "t": 36.119,
+     "word": "friends!"
     }
-   ]
+   ],
+   "t": 32.184,
+   "end": 36.579
+  },
+  {
+   "section": "hook",
+   "line": "A gentle island draws friends!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      4
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 36.579,
+     "word": "A"
+    },
+    {
+     "t": 36.799,
+     "word": "gentle"
+    },
+    {
+     "t": 37.199,
+     "word": "island"
+    },
+    {
+     "t": 37.419,
+     "word": "draws"
+    },
+    {
+     "t": 37.759,
+     "word": "friends!"
+    }
+   ],
+   "t": 36.579,
+   "end": 39.21
   }
  ]
 }

@@ -1,39 +1,197 @@
 {
  "lyrics": "Vicky and Vani argue.\nVicky: a vein brings the blood back in,\nAnd: the atrium, where it waits to begin,\nVani: the ventricle pumps with might,\nArgue: an artery carries it out of sight,\nRight side to the lungs for air,\nLeft side to the body, everywhere.\nVicky and Vani argue.",
- "duration": 47.833,
- "bpm": 90,
- "groove": "hiphop",
+ "duration": 40.072,
+ "bpm": 112,
+ "groove": "pop",
  "marks": [
   {
-   "t": 2.667,
-   "end": 7.667,
    "section": "hook",
    "line": "Vicky and Vani argue.",
    "parts": [],
    "words": [
     {
-     "t": 2.667,
+     "t": 0.0,
      "word": "Vicky"
     },
     {
-     "t": 4.333,
+     "t": 0.3,
      "word": "and"
     },
     {
-     "t": 5.0,
+     "t": 0.6,
      "word": "Vani"
     },
     {
-     "t": 6.333,
+     "t": 1.0,
      "word": "argue."
     }
-   ]
+   ],
+   "t": 0.0,
+   "end": 2.1
   },
   {
-   "t": 8.0,
-   "end": 13.0,
+   "section": "hook",
+   "line": "Vicky and Vani argue!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 2.1,
+     "word": "Vicky"
+    },
+    {
+     "t": 2.4,
+     "word": "and"
+    },
+    {
+     "t": 2.7,
+     "word": "Vani"
+    },
+    {
+     "t": 3.2,
+     "word": "argue!"
+    }
+   ],
+   "t": 2.1,
+   "end": 4.085
+  },
+  {
+   "section": "hook",
+   "line": "Vicky and Vani, Vicky and Vani, Vicky and Vani argue!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 9,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 4.085,
+     "word": "Vicky"
+    },
+    {
+     "t": 4.695,
+     "word": "and"
+    },
+    {
+     "t": 5.12,
+     "word": "Vani,"
+    },
+    {
+     "t": 5.36,
+     "word": "Vicky"
+    },
+    {
+     "t": 5.66,
+     "word": "and"
+    },
+    {
+     "t": 5.98,
+     "word": "Vani,"
+    },
+    {
+     "t": 6.72,
+     "word": "Vicky"
+    },
+    {
+     "t": 6.835,
+     "word": "and"
+    },
+    {
+     "t": 7.26,
+     "word": "Vani"
+    },
+    {
+     "t": 7.38,
+     "word": "argue!"
+    }
+   ],
+   "t": 4.085,
+   "end": 8.399
+  },
+  {
    "section": "verse",
-   "line": "Vicky: a vein brings the blood back in,",
+   "line": "Vicky: a vein, a vein brings the blood back in,",
    "parts": [
     {
      "from": 0,
@@ -44,42 +202,50 @@
    ],
    "words": [
     {
-     "t": 8.0,
+     "t": 8.399,
      "word": "Vicky:"
     },
     {
-     "t": 9.667,
+     "t": 9.059,
      "word": "a"
     },
     {
-     "t": 10.0,
+     "t": 9.059,
+     "word": "vein,"
+    },
+    {
+     "t": 9.639,
+     "word": "a"
+    },
+    {
+     "t": 9.679,
      "word": "vein"
     },
     {
-     "t": 10.333,
+     "t": 9.859,
      "word": "brings"
     },
     {
-     "t": 10.667,
+     "t": 10.059,
      "word": "the"
     },
     {
-     "t": 11.0,
+     "t": 10.199,
      "word": "blood"
     },
     {
-     "t": 11.333,
+     "t": 10.399,
      "word": "back"
     },
     {
-     "t": 11.667,
+     "t": 11.189,
      "word": "in,"
     }
-   ]
+   ],
+   "t": 8.399,
+   "end": 11.539
   },
   {
-   "t": 13.333,
-   "end": 18.333,
    "section": "verse",
    "line": "And: the atrium, where it waits to begin,",
    "parts": [
@@ -92,44 +258,44 @@
    ],
    "words": [
     {
-     "t": 13.333,
+     "t": 11.539,
      "word": "And:"
     },
     {
-     "t": 14.333,
+     "t": 11.919,
      "word": "the"
     },
     {
-     "t": 14.667,
+     "t": 12.159,
      "word": "atrium,"
     },
     {
-     "t": 16.0,
+     "t": 12.619,
      "word": "where"
     },
     {
-     "t": 16.333,
+     "t": 12.759,
      "word": "it"
     },
     {
-     "t": 16.667,
+     "t": 12.879,
      "word": "waits"
     },
     {
-     "t": 17.0,
+     "t": 13.099,
      "word": "to"
     },
     {
-     "t": 17.333,
+     "t": 13.279,
      "word": "begin,"
     }
-   ]
+   ],
+   "t": 11.539,
+   "end": 14.199
   },
   {
-   "t": 18.667,
-   "end": 23.667,
    "section": "verse",
-   "line": "Vani: the ventricle pumps with might,",
+   "line": "Vani: the ventricle, pumps, pumps, pumps with might,",
    "parts": [
     {
      "from": 0,
@@ -140,34 +306,42 @@
    ],
    "words": [
     {
-     "t": 18.667,
+     "t": 14.199,
      "word": "Vani:"
     },
     {
-     "t": 20.333,
+     "t": 14.479,
      "word": "the"
     },
     {
-     "t": 20.667,
-     "word": "ventricle"
+     "t": 14.499,
+     "word": "ventricle,"
     },
     {
-     "t": 21.667,
+     "t": 15.139,
+     "word": "pumps,"
+    },
+    {
+     "t": 15.459,
+     "word": "pumps,"
+    },
+    {
+     "t": 15.779,
      "word": "pumps"
     },
     {
-     "t": 22.0,
+     "t": 15.779,
      "word": "with"
     },
     {
-     "t": 22.333,
+     "t": 16.059,
      "word": "might,"
     }
-   ]
+   ],
+   "t": 14.199,
+   "end": 17.219
   },
   {
-   "t": 24.0,
-   "end": 29.0,
    "section": "verse",
    "line": "Argue: an artery carries it out of sight,",
    "parts": [
@@ -180,133 +354,366 @@
    ],
    "words": [
     {
-     "t": 24.0,
+     "t": 17.219,
      "word": "Argue:"
     },
     {
-     "t": 25.0,
+     "t": 18.159,
      "word": "an"
     },
     {
-     "t": 25.333,
+     "t": 18.399,
      "word": "artery"
     },
     {
-     "t": 26.333,
+     "t": 18.839,
      "word": "carries"
     },
     {
-     "t": 27.0,
+     "t": 19.549,
      "word": "it"
     },
     {
-     "t": 27.333,
+     "t": 19.899,
      "word": "out"
     },
     {
-     "t": 27.667,
+     "t": 21.009,
      "word": "of"
     },
     {
-     "t": 28.0,
+     "t": 21.359,
      "word": "sight,"
     }
-   ]
+   ],
+   "t": 17.219,
+   "end": 22.34
   },
   {
-   "t": 29.333,
-   "end": 34.333,
-   "section": "verse",
-   "line": "Right side to the lungs for air,",
-   "parts": [],
-   "words": [
-    {
-     "t": 29.333,
-     "word": "Right"
-    },
-    {
-     "t": 30.0,
-     "word": "side"
-    },
-    {
-     "t": 30.667,
-     "word": "to"
-    },
-    {
-     "t": 31.333,
-     "word": "the"
-    },
-    {
-     "t": 32.0,
-     "word": "lungs"
-    },
-    {
-     "t": 32.667,
-     "word": "for"
-    },
-    {
-     "t": 33.333,
-     "word": "air,"
-    }
-   ]
-  },
-  {
-   "t": 34.667,
-   "end": 39.667,
-   "section": "verse",
-   "line": "Left side to the body, everywhere.",
-   "parts": [],
-   "words": [
-    {
-     "t": 34.667,
-     "word": "Left"
-    },
-    {
-     "t": 35.0,
-     "word": "side"
-    },
-    {
-     "t": 35.333,
-     "word": "to"
-    },
-    {
-     "t": 35.667,
-     "word": "the"
-    },
-    {
-     "t": 36.0,
-     "word": "body,"
-    },
-    {
-     "t": 37.667,
-     "word": "everywhere."
-    }
-   ]
-  },
-  {
-   "t": 40.0,
-   "end": 45.0,
    "section": "hook",
-   "line": "Vicky and Vani argue.",
-   "parts": [],
+   "line": "Vicky and Vani, Vicky and Vani argue!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      3
+     ]
+    }
+   ],
    "words": [
     {
-     "t": 40.0,
+     "t": 22.34,
      "word": "Vicky"
     },
     {
-     "t": 41.667,
+     "t": 22.955,
      "word": "and"
     },
     {
-     "t": 42.333,
+     "t": 23.38,
+     "word": "Vani,"
+    },
+    {
+     "t": 23.44,
+     "word": "Vicky"
+    },
+    {
+     "t": 24.095,
+     "word": "and"
+    },
+    {
+     "t": 24.52,
      "word": "Vani"
     },
     {
-     "t": 43.667,
-     "word": "argue."
+     "t": 24.585,
+     "word": "argue!"
     }
-   ]
+   ],
+   "t": 22.34,
+   "end": 25.384
+  },
+  {
+   "section": "verse",
+   "line": "Right side, right side, to the lungs for air,",
+   "parts": [],
+   "words": [
+    {
+     "t": 25.384,
+     "word": "Right"
+    },
+    {
+     "t": 25.959,
+     "word": "side,"
+    },
+    {
+     "t": 26.519,
+     "word": "right"
+    },
+    {
+     "t": 26.519,
+     "word": "side,"
+    },
+    {
+     "t": 26.779,
+     "word": "to"
+    },
+    {
+     "t": 27.059,
+     "word": "the"
+    },
+    {
+     "t": 27.299,
+     "word": "lungs"
+    },
+    {
+     "t": 27.579,
+     "word": "for"
+    },
+    {
+     "t": 27.934,
+     "word": "air,"
+    }
+   ],
+   "t": 25.384,
+   "end": 28.799
+  },
+  {
+   "section": "verse",
+   "line": "Left side, left side, to the body, everywhere.",
+   "parts": [],
+   "words": [
+    {
+     "t": 28.799,
+     "word": "Left"
+    },
+    {
+     "t": 29.159,
+     "word": "side,"
+    },
+    {
+     "t": 29.639,
+     "word": "left"
+    },
+    {
+     "t": 29.719,
+     "word": "side,"
+    },
+    {
+     "t": 29.999,
+     "word": "to"
+    },
+    {
+     "t": 30.414,
+     "word": "the"
+    },
+    {
+     "t": 30.839,
+     "word": "body,"
+    },
+    {
+     "t": 30.989,
+     "word": "everywhere."
+    }
+   ],
+   "t": 28.799,
+   "end": 32.985
+  },
+  {
+   "section": "hook",
+   "line": "Vicky and Vani, Vicky and Vani, Vicky and Vani argue!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 9,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 32.985,
+     "word": "Vicky"
+    },
+    {
+     "t": 33.56,
+     "word": "and"
+    },
+    {
+     "t": 33.84,
+     "word": "Vani,"
+    },
+    {
+     "t": 34.12,
+     "word": "Vicky"
+    },
+    {
+     "t": 34.52,
+     "word": "and"
+    },
+    {
+     "t": 34.92,
+     "word": "Vani,"
+    },
+    {
+     "t": 35.24,
+     "word": "Vicky"
+    },
+    {
+     "t": 35.795,
+     "word": "and"
+    },
+    {
+     "t": 36.22,
+     "word": "Vani"
+    },
+    {
+     "t": 36.445,
+     "word": "argue!"
+    }
+   ],
+   "t": 32.985,
+   "end": 37.165
+  },
+  {
+   "section": "hook",
+   "line": "Vicky and Vani argue!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 37.165,
+     "word": "Vicky"
+    },
+    {
+     "t": 38.015,
+     "word": "and"
+    },
+    {
+     "t": 38.44,
+     "word": "Vani"
+    },
+    {
+     "t": 38.485,
+     "word": "argue!"
+    }
+   ],
+   "t": 37.165,
+   "end": 40.072
   }
  ]
 }

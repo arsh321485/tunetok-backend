@@ -1,47 +1,145 @@
 {
  "lyrics": "My old sister sells lovely apples.\nMy is mouth, the chewing's begun,\nOld: oesophagus, pushing it on,\nSister: stomach, churning it round,\nSells: small intestine, where the goodness is found,\nLovely: large intestine, water drawn back,\nApples: anus, the end of the track.\nMy old sister sells lovely apples.",
- "duration": 43.3,
- "bpm": 100,
+ "duration": 37.433,
+ "bpm": 112,
  "groove": "pop",
  "marks": [
   {
-   "t": 2.4,
-   "end": 6.3,
    "section": "hook",
    "line": "My old sister sells lovely apples.",
    "parts": [],
    "words": [
     {
-     "t": 2.4,
+     "t": 0.29,
      "word": "My"
     },
     {
-     "t": 2.7,
+     "t": 0.64,
      "word": "old"
     },
     {
-     "t": 3.0,
+     "t": 0.84,
      "word": "sister"
     },
     {
-     "t": 3.6,
+     "t": 1.28,
      "word": "sells"
     },
     {
-     "t": 3.9,
+     "t": 1.6,
      "word": "lovely"
     },
     {
-     "t": 4.5,
+     "t": 1.9,
      "word": "apples."
     }
-   ]
+   ],
+   "t": 0.29,
+   "end": 2.42
   },
   {
-   "t": 7.2,
-   "end": 11.7,
+   "section": "hook",
+   "line": "My old sister, my old sister, sells lovely apples!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      5
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 2.42,
+     "word": "My"
+    },
+    {
+     "t": 2.72,
+     "word": "old"
+    },
+    {
+     "t": 2.96,
+     "word": "sister,"
+    },
+    {
+     "t": 3.58,
+     "word": "my"
+    },
+    {
+     "t": 3.835,
+     "word": "old"
+    },
+    {
+     "t": 4.26,
+     "word": "sister,"
+    },
+    {
+     "t": 4.36,
+     "word": "sells"
+    },
+    {
+     "t": 4.8,
+     "word": "lovely"
+    },
+    {
+     "t": 5.16,
+     "word": "apples!"
+    }
+   ],
+   "t": 2.42,
+   "end": 8.13
+  },
+  {
    "section": "verse",
-   "line": "My is mouth, the chewing's begun,",
+   "line": "My is mouth, mouth, the chewing's begun,",
    "parts": [
     {
      "from": 0,
@@ -52,34 +150,38 @@
    ],
    "words": [
     {
-     "t": 7.2,
+     "t": 8.13,
      "word": "My"
     },
     {
-     "t": 7.8,
+     "t": 8.49,
      "word": "is"
     },
     {
-     "t": 8.4,
+     "t": 8.84,
      "word": "mouth,"
     },
     {
-     "t": 9.3,
+     "t": 9.52,
+     "word": "mouth,"
+    },
+    {
+     "t": 9.84,
      "word": "the"
     },
     {
-     "t": 9.9,
+     "t": 10.04,
      "word": "chewing's"
     },
     {
-     "t": 10.5,
+     "t": 10.3,
      "word": "begun,"
     }
-   ]
+   ],
+   "t": 8.13,
+   "end": 11.18
   },
   {
-   "t": 12.0,
-   "end": 16.5,
    "section": "verse",
    "line": "Old: oesophagus, pushing it on,",
    "parts": [
@@ -92,32 +194,32 @@
    ],
    "words": [
     {
-     "t": 12.0,
+     "t": 11.18,
      "word": "Old:"
     },
     {
-     "t": 12.9,
+     "t": 11.313,
      "word": "oesophagus,"
     },
     {
-     "t": 14.7,
+     "t": 12.04,
      "word": "pushing"
     },
     {
-     "t": 15.3,
+     "t": 12.32,
      "word": "it"
     },
     {
-     "t": 15.6,
+     "t": 12.64,
      "word": "on,"
     }
-   ]
+   ],
+   "t": 11.18,
+   "end": 13.14
   },
   {
-   "t": 16.8,
-   "end": 21.3,
    "section": "verse",
-   "line": "Sister: stomach, churning it round,",
+   "line": "Sister: stomach, stomach, churning it round,",
    "parts": [
     {
      "from": 0,
@@ -128,30 +230,104 @@
    ],
    "words": [
     {
-     "t": 16.8,
+     "t": 13.14,
      "word": "Sister:"
     },
     {
-     "t": 18.3,
+     "t": 13.54,
      "word": "stomach,"
     },
     {
-     "t": 19.5,
+     "t": 14.66,
+     "word": "stomach,"
+    },
+    {
+     "t": 14.75,
      "word": "churning"
     },
     {
-     "t": 20.1,
+     "t": 15.01,
      "word": "it"
     },
     {
-     "t": 20.4,
+     "t": 15.965,
      "word": "round,"
     }
-   ]
+   ],
+   "t": 13.14,
+   "end": 17.39
   },
   {
-   "t": 21.6,
-   "end": 26.1,
+   "section": "hook",
+   "line": "My old sister sells lovely apples!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      5
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 17.39,
+     "word": "My"
+    },
+    {
+     "t": 17.74,
+     "word": "old"
+    },
+    {
+     "t": 18.0,
+     "word": "sister"
+    },
+    {
+     "t": 18.44,
+     "word": "sells"
+    },
+    {
+     "t": 18.76,
+     "word": "lovely"
+    },
+    {
+     "t": 19.08,
+     "word": "apples!"
+    }
+   ],
+   "t": 17.39,
+   "end": 21.0
+  },
+  {
    "section": "verse",
    "line": "Sells: small intestine, where the goodness is found,",
    "parts": [
@@ -164,42 +340,42 @@
    ],
    "words": [
     {
-     "t": 21.6,
+     "t": 21.0,
      "word": "Sells:"
     },
     {
-     "t": 22.5,
+     "t": 21.5,
      "word": "small"
     },
     {
-     "t": 22.8,
+     "t": 22.0,
      "word": "intestine,"
     },
     {
-     "t": 24.0,
+     "t": 22.44,
      "word": "where"
     },
     {
-     "t": 24.3,
+     "t": 22.66,
      "word": "the"
     },
     {
-     "t": 24.6,
+     "t": 22.86,
      "word": "goodness"
     },
     {
-     "t": 25.2,
+     "t": 23.13,
      "word": "is"
     },
     {
-     "t": 25.5,
+     "t": 23.48,
      "word": "found,"
     }
-   ]
+   ],
+   "t": 21.0,
+   "end": 23.72
   },
   {
-   "t": 26.4,
-   "end": 30.9,
    "section": "verse",
    "line": "Lovely: large intestine, water drawn back,",
    "parts": [
@@ -212,34 +388,34 @@
    ],
    "words": [
     {
-     "t": 26.4,
+     "t": 23.72,
      "word": "Lovely:"
     },
     {
-     "t": 27.6,
+     "t": 24.52,
      "word": "large"
     },
     {
-     "t": 27.9,
+     "t": 24.589,
      "word": "intestine,"
     },
     {
-     "t": 29.4,
+     "t": 24.92,
      "word": "water"
     },
     {
-     "t": 30.0,
+     "t": 25.18,
      "word": "drawn"
     },
     {
-     "t": 30.3,
+     "t": 25.42,
      "word": "back,"
     }
-   ]
+   ],
+   "t": 23.72,
+   "end": 26.12
   },
   {
-   "t": 31.2,
-   "end": 35.7,
    "section": "verse",
    "line": "Apples: anus, the end of the track.",
    "parts": [
@@ -252,67 +428,176 @@
    ],
    "words": [
     {
-     "t": 31.2,
+     "t": 26.12,
      "word": "Apples:"
     },
     {
-     "t": 32.4,
+     "t": 26.64,
      "word": "anus,"
     },
     {
-     "t": 33.6,
+     "t": 27.02,
      "word": "the"
     },
     {
-     "t": 33.9,
+     "t": 27.2,
      "word": "end"
     },
     {
-     "t": 34.2,
+     "t": 27.24,
      "word": "of"
     },
     {
-     "t": 34.5,
+     "t": 27.36,
      "word": "the"
     },
     {
-     "t": 34.8,
+     "t": 27.64,
      "word": "track."
     }
-   ]
+   ],
+   "t": 26.12,
+   "end": 28.2
   },
   {
-   "t": 36.0,
-   "end": 39.9,
    "section": "hook",
-   "line": "My old sister sells lovely apples.",
-   "parts": [],
+   "line": "My old sister sells lovely apples!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      5
+     ]
+    }
+   ],
    "words": [
     {
-     "t": 36.0,
+     "t": 32.41,
      "word": "My"
     },
     {
-     "t": 36.3,
+     "t": 32.76,
      "word": "old"
     },
     {
-     "t": 36.6,
+     "t": 32.98,
      "word": "sister"
     },
     {
-     "t": 37.2,
+     "t": 33.42,
      "word": "sells"
     },
     {
-     "t": 37.5,
+     "t": 33.76,
      "word": "lovely"
     },
     {
-     "t": 38.1,
-     "word": "apples."
+     "t": 34.08,
+     "word": "apples!"
     }
-   ]
+   ],
+   "t": 32.41,
+   "end": 34.68
+  },
+  {
+   "section": "hook",
+   "line": "My old sister sells lovely apples!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      5
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 34.68,
+     "word": "My"
+    },
+    {
+     "t": 34.995,
+     "word": "old"
+    },
+    {
+     "t": 35.42,
+     "word": "sister"
+    },
+    {
+     "t": 35.42,
+     "word": "sells"
+    },
+    {
+     "t": 35.94,
+     "word": "lovely"
+    },
+    {
+     "t": 36.24,
+     "word": "apples!"
+    }
+   ],
+   "t": 34.68,
+   "end": 37.433
   }
  ]
 }

@@ -1,47 +1,145 @@
 {
  "lyrics": "All black rocks lie across fields.\nAll: alluvial, the river's gift,\nBlack: black soil, cotton's lift,\nRocks: red and yellow, iron in the grain,\nLie: laterite, leached by rain,\nAcross: arid, sandy and dry,\nFields: forest soil, on hills up high.\nAll black rocks lie across fields.",
- "duration": 43.3,
- "bpm": 100,
+ "duration": 37.433,
+ "bpm": 112,
  "groove": "pop",
  "marks": [
   {
-   "t": 2.4,
-   "end": 6.9,
    "section": "hook",
    "line": "All black rocks lie across fields.",
    "parts": [],
    "words": [
     {
-     "t": 2.4,
+     "t": 2.475,
      "word": "All"
     },
     {
-     "t": 3.0,
+     "t": 2.9,
      "word": "black"
     },
     {
-     "t": 3.6,
+     "t": 3.22,
      "word": "rocks"
     },
     {
-     "t": 4.2,
+     "t": 3.72,
      "word": "lie"
     },
     {
-     "t": 4.8,
+     "t": 4.04,
      "word": "across"
     },
     {
-     "t": 6.0,
+     "t": 4.32,
      "word": "fields."
     }
-   ]
+   ],
+   "t": 2.475,
+   "end": 4.6
   },
   {
-   "t": 7.2,
-   "end": 11.7,
+   "section": "hook",
+   "line": "All black rocks, all black rocks, lie across fields!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      5
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 4.6,
+     "word": "All"
+    },
+    {
+     "t": 4.9,
+     "word": "black"
+    },
+    {
+     "t": 5.1,
+     "word": "rocks,"
+    },
+    {
+     "t": 5.44,
+     "word": "all"
+    },
+    {
+     "t": 5.66,
+     "word": "black"
+    },
+    {
+     "t": 5.8,
+     "word": "rocks,"
+    },
+    {
+     "t": 5.98,
+     "word": "lie"
+    },
+    {
+     "t": 6.2,
+     "word": "across"
+    },
+    {
+     "t": 6.42,
+     "word": "fields!"
+    }
+   ],
+   "t": 4.6,
+   "end": 6.975
+  },
+  {
    "section": "verse",
-   "line": "All: alluvial, the river's gift,",
+   "line": "All: alluvial, alluvial, the river's gift,",
    "parts": [
     {
      "from": 0,
@@ -52,32 +150,36 @@
    ],
    "words": [
     {
-     "t": 7.2,
+     "t": 6.975,
      "word": "All:"
     },
     {
-     "t": 8.1,
+     "t": 8.06,
      "word": "alluvial,"
     },
     {
-     "t": 9.9,
+     "t": 9.14,
+     "word": "alluvial,"
+    },
+    {
+     "t": 10.12,
      "word": "the"
     },
     {
-     "t": 10.2,
+     "t": 10.26,
      "word": "river's"
     },
     {
-     "t": 10.8,
+     "t": 10.74,
      "word": "gift,"
     }
-   ]
+   ],
+   "t": 6.975,
+   "end": 11.24
   },
   {
-   "t": 12.0,
-   "end": 16.5,
    "section": "verse",
-   "line": "Black: black soil, cotton's lift,",
+   "line": "Black: black soil, black soil, cotton's lift,",
    "parts": [
     {
      "from": 0,
@@ -88,30 +190,38 @@
    ],
    "words": [
     {
-     "t": 12.0,
+     "t": 11.24,
      "word": "Black:"
     },
     {
-     "t": 12.9,
+     "t": 11.5,
      "word": "black"
     },
     {
-     "t": 13.5,
+     "t": 11.82,
      "word": "soil,"
     },
     {
-     "t": 14.4,
+     "t": 12.02,
+     "word": "black"
+    },
+    {
+     "t": 12.38,
+     "word": "soil,"
+    },
+    {
+     "t": 12.58,
      "word": "cotton's"
     },
     {
-     "t": 15.6,
+     "t": 12.965,
      "word": "lift,"
     }
-   ]
+   ],
+   "t": 11.24,
+   "end": 13.62
   },
   {
-   "t": 16.8,
-   "end": 21.3,
    "section": "verse",
    "line": "Rocks: red and yellow, iron in the grain,",
    "parts": [
@@ -124,44 +234,114 @@
    ],
    "words": [
     {
-     "t": 16.8,
+     "t": 13.62,
      "word": "Rocks:"
     },
     {
-     "t": 17.7,
+     "t": 14.355,
      "word": "red"
     },
     {
-     "t": 18.0,
+     "t": 14.975,
      "word": "and"
     },
     {
-     "t": 18.3,
+     "t": 15.4,
      "word": "yellow,"
     },
     {
-     "t": 19.5,
+     "t": 15.82,
      "word": "iron"
     },
     {
-     "t": 20.1,
+     "t": 15.99,
      "word": "in"
     },
     {
-     "t": 20.4,
+     "t": 16.415,
      "word": "the"
     },
     {
-     "t": 20.7,
+     "t": 16.84,
      "word": "grain,"
     }
-   ]
+   ],
+   "t": 13.62,
+   "end": 16.915
   },
   {
-   "t": 21.6,
-   "end": 26.1,
+   "section": "hook",
+   "line": "All black rocks lie across fields!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      5
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 16.915,
+     "word": "All"
+    },
+    {
+     "t": 17.34,
+     "word": "black"
+    },
+    {
+     "t": 17.66,
+     "word": "rocks"
+    },
+    {
+     "t": 17.96,
+     "word": "lie"
+    },
+    {
+     "t": 18.3,
+     "word": "across"
+    },
+    {
+     "t": 18.74,
+     "word": "fields!"
+    }
+   ],
+   "t": 16.915,
+   "end": 21.66
+  },
+  {
    "section": "verse",
-   "line": "Lie: laterite, leached by rain,",
+   "line": "Lie: laterite, laterite, leached by rain,",
    "parts": [
     {
      "from": 0,
@@ -172,32 +352,36 @@
    ],
    "words": [
     {
-     "t": 21.6,
+     "t": 21.66,
      "word": "Lie:"
     },
     {
-     "t": 22.5,
+     "t": 23.46,
      "word": "laterite,"
     },
     {
-     "t": 24.6,
+     "t": 24.28,
+     "word": "laterite,"
+    },
+    {
+     "t": 24.8,
      "word": "leached"
     },
     {
-     "t": 24.9,
+     "t": 24.91,
      "word": "by"
     },
     {
-     "t": 25.2,
+     "t": 25.26,
      "word": "rain,"
     }
-   ]
+   ],
+   "t": 21.66,
+   "end": 25.5
   },
   {
-   "t": 26.4,
-   "end": 30.9,
    "section": "verse",
-   "line": "Across: arid, sandy and dry,",
+   "line": "Across: arid, arid, sandy and dry,",
    "parts": [
     {
      "from": 0,
@@ -208,30 +392,34 @@
    ],
    "words": [
     {
-     "t": 26.4,
+     "t": 25.5,
      "word": "Across:"
     },
     {
-     "t": 27.9,
+     "t": 26.0,
      "word": "arid,"
     },
     {
-     "t": 29.1,
+     "t": 26.72,
+     "word": "arid,"
+    },
+    {
+     "t": 27.06,
      "word": "sandy"
     },
     {
-     "t": 29.7,
+     "t": 27.06,
      "word": "and"
     },
     {
-     "t": 30.0,
+     "t": 27.38,
      "word": "dry,"
     }
-   ]
+   ],
+   "t": 25.5,
+   "end": 27.69
   },
   {
-   "t": 31.2,
-   "end": 35.7,
    "section": "verse",
    "line": "Fields: forest soil, on hills up high.",
    "parts": [
@@ -244,67 +432,206 @@
    ],
    "words": [
     {
-     "t": 31.2,
+     "t": 27.69,
      "word": "Fields:"
     },
     {
-     "t": 32.1,
+     "t": 28.7,
      "word": "forest"
     },
     {
-     "t": 33.0,
+     "t": 28.98,
      "word": "soil,"
     },
     {
-     "t": 33.9,
+     "t": 29.24,
      "word": "on"
     },
     {
-     "t": 34.2,
+     "t": 29.56,
      "word": "hills"
     },
     {
-     "t": 34.5,
+     "t": 29.75,
      "word": "up"
     },
     {
-     "t": 34.8,
+     "t": 30.48,
      "word": "high."
     }
-   ]
+   ],
+   "t": 27.69,
+   "end": 31.195
   },
   {
-   "t": 36.0,
-   "end": 40.5,
    "section": "hook",
-   "line": "All black rocks lie across fields.",
-   "parts": [],
+   "line": "All black rocks, all black rocks, lie across fields!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      5
+     ]
+    }
+   ],
    "words": [
     {
-     "t": 36.0,
+     "t": 31.195,
      "word": "All"
     },
     {
-     "t": 36.6,
+     "t": 31.531,
      "word": "black"
     },
     {
-     "t": 37.2,
-     "word": "rocks"
+     "t": 31.793,
+     "word": "rocks,"
     },
     {
-     "t": 37.8,
+     "t": 32.055,
+     "word": "all"
+    },
+    {
+     "t": 32.48,
+     "word": "black"
+    },
+    {
+     "t": 32.72,
+     "word": "rocks,"
+    },
+    {
+     "t": 32.94,
      "word": "lie"
     },
     {
-     "t": 38.4,
+     "t": 33.3,
      "word": "across"
     },
     {
-     "t": 39.6,
-     "word": "fields."
+     "t": 33.76,
+     "word": "fields!"
     }
-   ]
+   ],
+   "t": 31.195,
+   "end": 34.78
+  },
+  {
+   "section": "hook",
+   "line": "All black rocks lie across fields!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      4
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      5
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 34.78,
+     "word": "All"
+    },
+    {
+     "t": 35.159,
+     "word": "black"
+    },
+    {
+     "t": 36.72,
+     "word": "rocks"
+    },
+    {
+     "t": 37.234,
+     "word": "lie"
+    },
+    {
+     "t": 37.279,
+     "word": "across"
+    },
+    {
+     "t": 37.339,
+     "word": "fields!"
+    }
+   ],
+   "t": 34.78,
+   "end": 37.433
   }
  ]
 }

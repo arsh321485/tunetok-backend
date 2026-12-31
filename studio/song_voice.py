@@ -7,12 +7,12 @@ import tempfile
 import wave
 from pathlib import Path
 
-VOICES = {"Science": "coral", "Social Science": "ash"}
+VOICE = "coral"
 SPEECH_MODEL = "gpt-4o-mini-tts"
 WHISPER = "whisper-1"
 STYLE = (
-    "An Indian English singer saying song lyrics slowly and evenly for a class. Bright and open, every word clear and "
-    "separate, vowels held a little long, a short pause at each comma and colon. Read the words exactly as written."
+    "A young woman singing a catchy children's learning song. Bright, smiling and bouncy, on a quick steady beat, every "
+    "word crisp. No dragging. Read the words exactly as written."
 )
 RATE = 24000
 BLOCK = RATE // 100

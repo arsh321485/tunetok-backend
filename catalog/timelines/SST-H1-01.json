@@ -1,39 +1,127 @@
 {
  "lyrics": "Heart, brain, sword, crown.\nHeart is Mazzini, Young Italy's dream,\nBrain is Cavour, the diplomat's scheme,\nSword is Garibaldi, his Red Shirts won,\nCrown: Victor Emmanuel, eighteen sixty-one.\nHeart, brain, sword, crown.",
- "duration": 37.167,
- "bpm": 90,
- "groove": "hiphop",
+ "duration": 30.642,
+ "bpm": 112,
+ "groove": "pop",
  "marks": [
   {
-   "t": 2.667,
-   "end": 7.667,
    "section": "hook",
    "line": "Heart, brain, sword, crown.",
    "parts": [],
    "words": [
     {
-     "t": 2.667,
+     "t": 0.2,
      "word": "Heart,"
     },
     {
-     "t": 4.0,
+     "t": 0.9,
      "word": "brain,"
     },
     {
-     "t": 5.333,
+     "t": 1.45,
      "word": "sword,"
     },
     {
-     "t": 6.667,
+     "t": 1.9,
      "word": "crown."
     }
-   ]
+   ],
+   "t": 0.2,
+   "end": 2.4
   },
   {
-   "t": 8.0,
-   "end": 13.0,
+   "section": "hook",
+   "line": "Heart, brain, sword, crown! Heart, brain, sword, crown!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 2.4,
+     "word": "Heart,"
+    },
+    {
+     "t": 3.0,
+     "word": "brain,"
+    },
+    {
+     "t": 3.55,
+     "word": "sword,"
+    },
+    {
+     "t": 4.05,
+     "word": "crown!"
+    },
+    {
+     "t": 4.5,
+     "word": "Heart,"
+    },
+    {
+     "t": 5.2,
+     "word": "brain,"
+    },
+    {
+     "t": 5.65,
+     "word": "sword,"
+    },
+    {
+     "t": 6.2,
+     "word": "crown!"
+    }
+   ],
+   "t": 2.4,
+   "end": 6.685
+  },
+  {
    "section": "verse",
-   "line": "Heart is Mazzini, Young Italy's dream,",
+   "line": "Heart is Mazzini, Mazzini, Young Italy's dream,",
    "parts": [
     {
      "from": 0,
@@ -44,36 +132,40 @@
    ],
    "words": [
     {
-     "t": 8.0,
+     "t": 6.685,
      "word": "Heart"
     },
     {
-     "t": 8.333,
+     "t": 7.26,
      "word": "is"
     },
     {
-     "t": 8.667,
+     "t": 7.56,
      "word": "Mazzini,"
     },
     {
-     "t": 10.667,
+     "t": 8.32,
+     "word": "Mazzini,"
+    },
+    {
+     "t": 9.1,
      "word": "Young"
     },
     {
-     "t": 11.0,
+     "t": 9.42,
      "word": "Italy's"
     },
     {
-     "t": 12.0,
+     "t": 9.98,
      "word": "dream,"
     }
-   ]
+   ],
+   "t": 6.685,
+   "end": 10.24
   },
   {
-   "t": 13.333,
-   "end": 18.333,
    "section": "verse",
-   "line": "Brain is Cavour, the diplomat's scheme,",
+   "line": "Brain is Cavour, Cavour, the diplomat's scheme,",
    "parts": [
     {
      "from": 0,
@@ -84,34 +176,88 @@
    ],
    "words": [
     {
-     "t": 13.333,
+     "t": 10.24,
      "word": "Brain"
     },
     {
-     "t": 13.667,
+     "t": 10.89,
      "word": "is"
     },
     {
-     "t": 14.0,
+     "t": 11.24,
      "word": "Cavour,"
     },
     {
-     "t": 15.667,
+     "t": 11.46,
+     "word": "Cavour,"
+    },
+    {
+     "t": 12.0,
      "word": "the"
     },
     {
-     "t": 16.0,
+     "t": 12.22,
      "word": "diplomat's"
     },
     {
-     "t": 17.0,
+     "t": 12.8,
      "word": "scheme,"
     }
-   ]
+   ],
+   "t": 10.24,
+   "end": 13.905
   },
   {
-   "t": 18.667,
-   "end": 23.667,
+   "section": "hook",
+   "line": "Heart, brain, sword, crown!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 13.905,
+     "word": "Heart,"
+    },
+    {
+     "t": 15.08,
+     "word": "brain,"
+    },
+    {
+     "t": 15.52,
+     "word": "sword,"
+    },
+    {
+     "t": 16.9,
+     "word": "crown!"
+    }
+   ],
+   "t": 13.905,
+   "end": 17.365
+  },
+  {
    "section": "verse",
    "line": "Sword is Garibaldi, his Red Shirts won,",
    "parts": [
@@ -124,40 +270,40 @@
    ],
    "words": [
     {
-     "t": 18.667,
+     "t": 17.365,
      "word": "Sword"
     },
     {
-     "t": 19.0,
+     "t": 17.94,
      "word": "is"
     },
     {
-     "t": 19.333,
+     "t": 18.365,
      "word": "Garibaldi,"
     },
     {
-     "t": 21.667,
+     "t": 19.38,
      "word": "his"
     },
     {
-     "t": 22.0,
+     "t": 19.5,
      "word": "Red"
     },
     {
-     "t": 22.333,
+     "t": 19.82,
      "word": "Shirts"
     },
     {
-     "t": 22.667,
+     "t": 20.185,
      "word": "won,"
     }
-   ]
+   ],
+   "t": 17.365,
+   "end": 20.38
   },
   {
-   "t": 24.0,
-   "end": 29.0,
    "section": "verse",
-   "line": "Crown: Victor Emmanuel, eighteen sixty-one.",
+   "line": "Crown: Victor Emmanuel, eighteen sixty-one, eighteen sixty-one!",
    "parts": [
     {
      "from": 0,
@@ -168,51 +314,176 @@
    ],
    "words": [
     {
-     "t": 24.0,
+     "t": 20.38,
      "word": "Crown:"
     },
     {
-     "t": 25.0,
+     "t": 20.7,
      "word": "Victor"
     },
     {
-     "t": 25.667,
+     "t": 21.1,
      "word": "Emmanuel,"
     },
     {
-     "t": 27.0,
+     "t": 22.08,
      "word": "eighteen"
     },
     {
-     "t": 27.667,
-     "word": "sixty-one."
+     "t": 22.39,
+     "word": "sixty-one,"
+    },
+    {
+     "t": 23.04,
+     "word": "eighteen"
+    },
+    {
+     "t": 23.41,
+     "word": "sixty-one!"
     }
-   ]
+   ],
+   "t": 20.38,
+   "end": 23.94
   },
   {
-   "t": 29.333,
-   "end": 34.333,
    "section": "hook",
-   "line": "Heart, brain, sword, crown.",
-   "parts": [],
+   "line": "Heart, brain, sword, crown! Heart, brain, sword, crown!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 5,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 6,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 7,
+     "pairs": [
+      3
+     ]
+    }
+   ],
    "words": [
     {
-     "t": 29.333,
+     "t": 23.94,
      "word": "Heart,"
     },
     {
-     "t": 30.667,
+     "t": 24.54,
      "word": "brain,"
     },
     {
-     "t": 32.0,
+     "t": 25.04,
      "word": "sword,"
     },
     {
-     "t": 33.333,
-     "word": "crown."
+     "t": 25.74,
+     "word": "crown!"
+    },
+    {
+     "t": 26.04,
+     "word": "Heart,"
+    },
+    {
+     "t": 26.66,
+     "word": "brain,"
+    },
+    {
+     "t": 27.32,
+     "word": "sword,"
+    },
+    {
+     "t": 27.88,
+     "word": "crown!"
     }
-   ]
+   ],
+   "t": 23.94,
+   "end": 28.32
+  },
+  {
+   "section": "hook",
+   "line": "Heart, brain, sword, crown!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      2
+     ]
+    },
+    {
+     "from": 3,
+     "pairs": [
+      3
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 28.32,
+     "word": "Heart,"
+    },
+    {
+     "t": 28.94,
+     "word": "brain,"
+    },
+    {
+     "t": 29.5,
+     "word": "sword,"
+    },
+    {
+     "t": 30.04,
+     "word": "crown!"
+    }
+   ],
+   "t": 28.32,
+   "end": 30.642
   }
  ]
 }

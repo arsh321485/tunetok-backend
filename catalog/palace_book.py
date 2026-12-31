@@ -77,6 +77,11 @@ def line_marks(lyrics, pairs):
                 if found:
                     parts.append({"from": start, "pairs": found})
                 start += len(segment.split())
+        elif marks:
+            for index, token in enumerate(line.split()):
+                found = [n for n, pair in enumerate(pairs) if set(words_of(pair["cue"])) & set(words_of(token))]
+                if found and (not parts or parts[-1]["pairs"] != found):
+                    parts.append({"from": index, "pairs": found})
         marks.append({"section": section, "line": line, "parts": parts})
     return marks
 

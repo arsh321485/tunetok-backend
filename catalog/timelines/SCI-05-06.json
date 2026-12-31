@@ -1,45 +1,119 @@
 {
  "lyrics": "Catch light, split water, cook carbs.\nChlorophyll catches the light of the sun,\nLight splits water, the work has begun,\nHydrogen stays and oxygen's freed,\nCarbon dioxide becomes the sugar we need.\nCatch light, split water, cook carbs.",
- "duration": 39.643,
- "bpm": 84,
- "groove": "lofi",
+ "duration": 32.392,
+ "bpm": 112,
+ "groove": "pop",
  "marks": [
   {
-   "t": 2.857,
-   "end": 8.214,
    "section": "hook",
    "line": "Catch light, split water, cook carbs.",
    "parts": [],
    "words": [
     {
-     "t": 2.857,
+     "t": 0.0,
      "word": "Catch"
     },
     {
-     "t": 3.571,
+     "t": 0.52,
      "word": "light,"
     },
     {
-     "t": 4.643,
+     "t": 1.54,
      "word": "split"
     },
     {
-     "t": 5.357,
+     "t": 1.82,
      "word": "water,"
     },
     {
-     "t": 6.786,
+     "t": 2.48,
      "word": "cook"
     },
     {
-     "t": 7.143,
+     "t": 2.68,
      "word": "carbs."
     }
-   ]
+   ],
+   "t": 0.0,
+   "end": 3.3
   },
   {
-   "t": 8.571,
-   "end": 13.571,
+   "section": "hook",
+   "line": "Catch, catch, catch light! Split, split, split water! Cook, cook, cook carbs!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      2
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 3.3,
+     "word": "Catch,"
+    },
+    {
+     "t": 3.68,
+     "word": "catch,"
+    },
+    {
+     "t": 3.94,
+     "word": "catch"
+    },
+    {
+     "t": 3.96,
+     "word": "light!"
+    },
+    {
+     "t": 4.66,
+     "word": "Split,"
+    },
+    {
+     "t": 5.0,
+     "word": "split,"
+    },
+    {
+     "t": 5.36,
+     "word": "split"
+    },
+    {
+     "t": 5.36,
+     "word": "water!"
+    },
+    {
+     "t": 6.1,
+     "word": "Cook,"
+    },
+    {
+     "t": 6.44,
+     "word": "cook,"
+    },
+    {
+     "t": 6.98,
+     "word": "cook"
+    },
+    {
+     "t": 6.98,
+     "word": "carbs!"
+    }
+   ],
+   "t": 3.3,
+   "end": 7.939
+  },
+  {
    "section": "verse",
    "line": "Chlorophyll catches the light of the sun,",
    "parts": [
@@ -52,38 +126,38 @@
    ],
    "words": [
     {
-     "t": 8.571,
+     "t": 7.939,
      "word": "Chlorophyll"
     },
     {
-     "t": 9.643,
+     "t": 8.499,
      "word": "catches"
     },
     {
-     "t": 10.357,
+     "t": 8.919,
      "word": "the"
     },
     {
-     "t": 10.714,
+     "t": 9.119,
      "word": "light"
     },
     {
-     "t": 11.071,
+     "t": 9.339,
      "word": "of"
     },
     {
-     "t": 11.429,
+     "t": 9.459,
      "word": "the"
     },
     {
-     "t": 11.786,
+     "t": 9.994,
      "word": "sun,"
     }
-   ]
+   ],
+   "t": 7.939,
+   "end": 11.984
   },
   {
-   "t": 14.286,
-   "end": 19.643,
    "section": "verse",
    "line": "Light splits water, the work has begun,",
    "parts": [
@@ -96,133 +170,282 @@
    ],
    "words": [
     {
-     "t": 14.286,
+     "t": 11.984,
      "word": "Light"
     },
     {
-     "t": 14.643,
+     "t": 12.559,
      "word": "splits"
     },
     {
-     "t": 15.0,
+     "t": 12.839,
      "word": "water,"
     },
     {
-     "t": 16.786,
+     "t": 13.379,
      "word": "the"
     },
     {
-     "t": 17.143,
+     "t": 13.399,
      "word": "work"
     },
     {
-     "t": 17.5,
+     "t": 13.579,
      "word": "has"
     },
     {
-     "t": 17.857,
+     "t": 13.839,
      "word": "begun,"
     }
-   ]
+   ],
+   "t": 11.984,
+   "end": 14.384
   },
   {
-   "t": 20.0,
-   "end": 24.643,
+   "section": "hook",
+   "line": "Catch light, split water, cook carbs!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      2
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 14.384,
+     "word": "Catch"
+    },
+    {
+     "t": 14.964,
+     "word": "light,"
+    },
+    {
+     "t": 16.019,
+     "word": "split"
+    },
+    {
+     "t": 16.039,
+     "word": "water,"
+    },
+    {
+     "t": 17.119,
+     "word": "cook"
+    },
+    {
+     "t": 17.159,
+     "word": "carbs!"
+    }
+   ],
+   "t": 14.384,
+   "end": 17.859
+  },
+  {
    "section": "verse",
    "line": "Hydrogen stays and oxygen's freed,",
    "parts": [],
    "words": [
     {
-     "t": 20.0,
+     "t": 17.859,
      "word": "Hydrogen"
     },
     {
-     "t": 21.071,
+     "t": 18.659,
      "word": "stays"
     },
     {
-     "t": 21.429,
+     "t": 19.039,
      "word": "and"
     },
     {
-     "t": 21.786,
+     "t": 19.434,
      "word": "oxygen's"
     },
     {
-     "t": 22.857,
+     "t": 20.159,
      "word": "freed,"
     }
-   ]
+   ],
+   "t": 17.859,
+   "end": 21.179
   },
   {
-   "t": 25.714,
-   "end": 31.071,
    "section": "verse",
    "line": "Carbon dioxide becomes the sugar we need.",
    "parts": [],
    "words": [
     {
-     "t": 25.714,
+     "t": 21.179,
      "word": "Carbon"
     },
     {
-     "t": 26.429,
+     "t": 21.994,
      "word": "dioxide"
     },
     {
-     "t": 27.5,
+     "t": 22.719,
      "word": "becomes"
     },
     {
-     "t": 28.214,
+     "t": 23.279,
      "word": "the"
     },
     {
-     "t": 28.571,
+     "t": 23.619,
      "word": "sugar"
     },
     {
-     "t": 29.286,
+     "t": 24.049,
      "word": "we"
     },
     {
-     "t": 29.643,
+     "t": 24.399,
      "word": "need."
     }
-   ]
+   ],
+   "t": 21.179,
+   "end": 24.719
   },
   {
-   "t": 31.429,
-   "end": 36.786,
    "section": "hook",
-   "line": "Catch light, split water, cook carbs.",
-   "parts": [],
+   "line": "Catch, catch, catch light! Split, split, split water! Cook, cook, cook carbs!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 8,
+     "pairs": [
+      2
+     ]
+    }
+   ],
    "words": [
     {
-     "t": 31.429,
-     "word": "Catch"
+     "t": 24.719,
+     "word": "Catch,"
     },
     {
-     "t": 32.143,
-     "word": "light,"
+     "t": 25.399,
+     "word": "catch,"
     },
     {
-     "t": 33.214,
+     "t": 25.679,
+     "word": "catch"
+    },
+    {
+     "t": 25.799,
+     "word": "light!"
+    },
+    {
+     "t": 26.259,
+     "word": "Split,"
+    },
+    {
+     "t": 26.799,
+     "word": "split,"
+    },
+    {
+     "t": 27.579,
      "word": "split"
     },
     {
-     "t": 33.929,
-     "word": "water,"
+     "t": 27.639,
+     "word": "water!"
     },
     {
-     "t": 35.357,
+     "t": 28.359,
+     "word": "Cook,"
+    },
+    {
+     "t": 28.439,
+     "word": "cook,"
+    },
+    {
+     "t": 28.899,
      "word": "cook"
     },
     {
-     "t": 35.714,
-     "word": "carbs."
+     "t": 28.959,
+     "word": "carbs!"
     }
-   ]
+   ],
+   "t": 24.719,
+   "end": 29.259
+  },
+  {
+   "section": "hook",
+   "line": "Catch light, split water, cook carbs!",
+   "parts": [
+    {
+     "from": 0,
+     "pairs": [
+      0
+     ]
+    },
+    {
+     "from": 2,
+     "pairs": [
+      1
+     ]
+    },
+    {
+     "from": 4,
+     "pairs": [
+      2
+     ]
+    }
+   ],
+   "words": [
+    {
+     "t": 29.259,
+     "word": "Catch"
+    },
+    {
+     "t": 29.559,
+     "word": "light,"
+    },
+    {
+     "t": 29.799,
+     "word": "split"
+    },
+    {
+     "t": 30.019,
+     "word": "water,"
+    },
+    {
+     "t": 30.819,
+     "word": "cook"
+    },
+    {
+     "t": 31.259,
+     "word": "carbs!"
+    }
+   ],
+   "t": 29.259,
+   "end": 32.392
   }
  ]
 }

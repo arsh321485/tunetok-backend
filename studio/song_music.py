@@ -17,9 +17,7 @@ MAJOR = [0, 2, 4, 5, 7, 9, 11]
 # One chord a bar, as semitones above the tonic. A lyric line takes two bars.
 CHORDS = [(0, 4, 7), (7, 11, 14), (9, 12, 16), (5, 9, 12)]
 GROOVES = {
-    "pop": {"bpm": 100, "kick": [0, 3, 4], "snare": [2, 6], "hat": range(8), "swing": 0.0},
-    "hiphop": {"bpm": 90, "kick": [0, 3, 5], "snare": [2, 6], "hat": range(8), "swing": 0.12},
-    "lofi": {"bpm": 84, "kick": [0, 5], "snare": [2, 6], "hat": [1, 3, 5, 7], "swing": 0.16},
+    "pop": {"bpm": 126, "kick": [0, 3, 4], "snare": [2, 6], "hat": range(8), "swing": 0.0},
 }
 
 
@@ -50,15 +48,15 @@ def place_notes(counts, breaks):
         at += count
         if stop:
             ends.add(at - 1)
-    bars = 2
-    while bars * 8 - 1 < size + len(ends):
+    bars = 1
+    while bars * 8 < size + len(ends):
         bars += 1
-    room = bars * 8 - 1
+    room = bars * 8
     lengths = [2 if i in ends else 1 for i in range(size)]
     # Spare time goes to phrase ends first, then to single-word cues and strong syllables.
     order = sorted(ends) + [i for i in range(size) if i not in ends]
     limit = 2
-    while sum(lengths) < room and limit < 5:
+    while sum(lengths) < room and limit < 3:
         for i in order:
             if sum(lengths) < room and lengths[i] <= limit and (i in ends or size <= 8):
                 lengths[i] += 1
@@ -79,14 +77,14 @@ SHAPES = {
 }
 
 
-def melody(section, number, slots, bars, last):
+def melody(section, number, slots, bar, last):
     shape = (0, 4, 2, 0) if last else SHAPES[section][number % len(SHAPES[section])]
     scale = [n + 12 * o for o in (-1, 0, 1) for n in MAJOR]
     notes = []
     for i, slot in enumerate(slots):
         place = i / max(1, len(slots) - 1) * 3
         want = np.interp(place, range(4), shape) + (0.8 if i % 2 else 0)
-        chord = CHORDS[(number * 2 + slot // 8) % 4]
+        chord = CHORDS[(bar + slot // 8) % 4]
         tones = [n + 12 * o for o in (-1, 0, 1) for n in chord] if slot % 2 == 0 else scale
         # Stay near the voice: PSOLA sounds natural up to about eight semitones away.
         notes.append(min((n for n in tones if -3 <= n <= 12), key=lambda n: abs(n - want)))
@@ -188,14 +186,13 @@ def sing(samples, starts, counts, slots, lengths, notes, tonic, slot_time):
         silent = quiet[a:a + len(part)]
         part[silent] = 0.15
         if part.sum() < room:
-            grow = min((room - part.sum()) / max(weight.sum(), 1), 2.6)
+            grow = min((room - part.sum()) / max(weight.sum(), 1), 1.2)
             part = part + grow * weight
             rests[a + len(part) - 1] = max(0, room - part.sum())
         else:
             part = part * room / part.sum()
         spans[a:a + len(part)] = part
     clock = np.concatenate([[0], np.cumsum(spans + rests)]) / 100
-    first = slots[0] * slot_time
     beats = [LEAD + (s - slots[0]) * slot_time for s in slots]
     clock = clock + (LEAD - lead)
     out = np.zeros(int((clock[-1] + 0.3) * RATE))
@@ -234,7 +231,6 @@ def sing(samples, starts, counts, slots, lengths, notes, tonic, slot_time):
                 gain = min(1.0, step / period) if voiced else 1.0
                 out[begin:begin + 2 * half] += grain * gain
         time += step / RATE
-    del first
     return out
 
 
@@ -358,7 +354,7 @@ def compose(lines, groove_name):
         breaks = [token[-1] in ",;:.?!" for token in tokens]
         breaks[-1] = True
         slots, lengths, bars = place_notes(counts, breaks)
-        notes = melody(row["section"], number, slots, bars, last=bool(verses) and i == verses[-1])
+        notes = melody(row["section"], number, slots, bar - 1, last=bool(verses) and i == verses[-1])
         begin = bar * 4 * beat
         voice = sing(row["samples"], row["starts"], counts, slots, lengths, notes, tonic, slot_time)
         sung.append((begin - LEAD, voice, row["section"], notes, slots, lengths))
@@ -371,7 +367,7 @@ def compose(lines, groove_name):
             "t": round(begin, 3), "end": round(begin + (slots[-1] + lengths[-1]) * slot_time, 3),
             "section": row["section"], "line": row["line"], "parts": row["parts"], "words": words,
         })
-        bar_chords += [(number * 2 + b) % 4 for b in range(bars)]
+        bar_chords += [(bar - 1 + b) % 4 for b in range(bars)]
         chorus += [row["section"] == "hook"] * bars
         bar += bars
         number += 1

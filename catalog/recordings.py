@@ -7,7 +7,7 @@ from django.conf import settings
 
 TIMELINES = Path(__file__).with_name("timelines")
 # The groove each song was made with, as the name shown in the player.
-GENRES = {"pop": "classroom_pop", "hiphop": "boom_bap", "lofi": "lofi"}
+GENRES = {"pop": "classroom_pop"}
 
 
 def attach_recording(item):
@@ -22,9 +22,10 @@ def attach_recording(item):
         return False
     item.audio.name = audio
     item.words = data["marks"]
-    if (media / video).exists():
-        item.video.name = video
-        item.video_words = data["marks"]
+    # The app plays the video in place of the audio, so only link one when its file is there.
+    shown = (media / video).exists()
+    item.video.name = video if shown else ""
+    item.video_words = data["marks"] if shown else []
     item.genre = GENRES[data["groove"]]
     item.genre_bpm = data["bpm"]
     item.duration_seconds = round(data["duration"])
